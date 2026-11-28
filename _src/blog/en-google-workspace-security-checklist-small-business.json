@@ -1,0 +1,82 @@
+{
+  "lang": "en",
+  "slug": "google-workspace-security-checklist-small-business",
+  "pair": null,
+  "topic": "Google Workspace security checklist for small businesses",
+  "title": "Google Workspace Security Checklist for Small Businesses",
+  "h1": "Google Workspace Security Checklist for Small Businesses",
+  "description": "A practical Google Workspace security checklist for small businesses: MFA, admin roles, sharing rules, email authentication, logging and recovery.",
+  "date": "2026-11-28",
+  "updated": "2026-11-28",
+  "category": "Cybersecurity",
+  "readingMinutes": 7,
+  "intro": "<p>Google Workspace is where a lot of small businesses actually live: email, files, calendars, and sometimes the only copy of important documents. That makes it a high-value target. If someone gets into one account, they can read your email, reset other passwords, share your files, and send invoices that look like they came from you.</p><p>The good news is that most of the dangerous defaults in Google Workspace are fixable in an afternoon. This checklist walks through the settings that matter most, in the order you should do them. It is written for owners and managers, not IT specialists. If you want the wider context first, start with our guide on <a href=\"/en/cybersecurity-for-small-business/\">cybersecurity for small businesses</a>.</p>",
+  "sections": [
+    {
+      "h2": "1. Lock down sign-in first: MFA and strong recovery",
+      "html": "<p>Before you touch anything else, make sure a stolen password alone cannot get someone into your account. This is the single highest-value change you can make.</p><ul><li><strong>Turn on 2-Step Verification (2SV) for every user.</strong> In the Google Admin console, go to Security &gt; Authentication &gt; 2-step verification and enforce it for the whole organization. Do not rely on people opting in.</li><li><strong>Prefer security keys or passkeys over SMS.</strong> SMS codes can be intercepted or SIM-swapped. Google supports security keys and passkeys, which resist phishing far better.</li><li><strong>Set up backup codes and a recovery method</strong> for each account, stored somewhere safe and offline.</li><li><strong>Check recovery email and phone numbers</strong> on admin accounts. An attacker who controls the recovery phone can take over the account.</li><li><strong>Review active sessions and connected apps</strong> for each admin account and revoke anything unfamiliar.</li></ul><p>If you are not sure where to start with MFA across your tools, read <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">Multi-factor authentication: where a small business should turn it on first</a>.</p>"
+    },
+    {
+      "h2": "2. Fix your admin roles and who has super admin",
+      "html": "<p>Most small businesses have too many super admins. That is a problem: a super admin can change security settings, read data, and remove protections.</p><ul><li><strong>Limit super admin to one or two people.</strong> Everyone else should have a narrower role.</li><li><strong>Use delegated admin roles</strong> for helpdesk, user management, or device management instead of giving full control.</li><li><strong>Create a separate admin account</strong> for admin work, and use a normal account for daily email and browsing. Do not browse the web or open attachments while signed in as super admin.</li><li><strong>Review the admin list quarterly.</strong> Remove people who changed roles or left.</li><li><strong>Turn on admin email alerts</strong> so you get notified when settings change or a new admin is added.</li></ul><p>This is the same principle as limiting who has the keys to the building. Fewer keys, better records.</p>"
+    },
+    {
+      "h2": "3. Control file sharing and external access",
+      "html": "<p>Data leaks in Google Workspace are usually not dramatic hacks. They are files shared with “anyone with the link” and forgotten.</p><ul><li><strong>Set sharing defaults for your organization.</strong> In Apps &gt; Google Workspace &gt; Drive and Docs &gt; Sharing settings, restrict external sharing to what the business actually needs.</li><li><strong>Turn off “anyone with the link” by default</strong> unless you have a clear reason to allow it.</li><li><strong>Restrict sharing outside your domain</strong> for sensitive folders, or require approval.</li><li><strong>Audit existing shared files.</strong> Use the Drive audit log or a shared drive review to find files exposed publicly and fix them.</li><li><strong>Use shared drives for company data</strong> instead of personal My Drive, so access stays with the business when someone leaves.</li><li><strong>Set an offboarding checklist:</strong> suspend the account, transfer data, revoke sessions, and remove the device.</li></ul>"
+    },
+    {
+      "h2": "4. Harden Gmail against phishing and impersonation",
+      "html": "<p>Email is still the main way attackers get in. Google blocks a lot, but you have to configure the rest.</p><ul><li><strong>Turn on enhanced pre-delivery message scanning</strong> and other Gmail safety settings in the Admin console.</li><li><strong>Enable spoofing and authentication protections.</strong> Set up SPF, DKIM, and DMARC for your domain so nobody can send email as your business. Our step-by-step guide is here: <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">How to Set Up SPF, DKIM and DMARC Step by Step</a>.</li><li><strong>Add external sender warnings</strong> so staff see when an email comes from outside the company.</li><li><strong>Block or quarantine risky attachment types</strong> your business does not use.</li><li><strong>Turn on link and attachment protection</strong> in Gmail safety settings.</li><li><strong>Train people on invoice and payment-change requests.</strong> Attackers love to fake a supplier email and ask for a new bank account. See <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">Business Email Compromise: How Invoice and Wire Fraud Works and How to Stop It</a>.</li></ul>"
+    },
+    {
+      "h2": "5. Turn on logging, alerts, and device rules",
+      "html": "<p>You cannot fix what you cannot see. Logging is how you find out something happened, and how you prove what happened later.</p><ul><li><strong>Review the audit log</strong> for admin, login, and Drive activity. Know where it is before you need it.</li><li><strong>Set up alerts</strong> for suspicious logins, new admins, password changes, and mass file sharing.</li><li><strong>Enforce screen lock and basic device rules</strong> for phones and laptops that access company email.</li><li><strong>Require updated operating systems</strong> on devices that hold company data.</li><li><strong>Decide what happens when a device is lost:</strong> who wipes it, who is told, and how fast.</li></ul><p>If you use Microsoft 365 too, many of the same ideas apply. See <a href=\"/en/blog/microsoft-365-security-settings-small-businesses-rarely-turn-on/\">Microsoft 365 Security Settings Small Businesses Rarely Turn On</a>.</p>"
+    },
+    {
+      "h2": "6. Protect the data you cannot recreate",
+      "html": "<p>Google Workspace is reliable, but “reliable” is not the same as “backed up.” Accidental deletion, a malicious insider, or a compromised admin account can remove data that Google will not restore for you.</p><ul><li><strong>Use a third-party backup</strong> for Gmail, Drive, and Calendar, or export data on a schedule you actually follow.</li><li><strong>Test a restore</strong> at least once. A backup you have never restored is a guess.</li><li><strong>Keep an offline copy of critical documents</strong> and credentials.</li><li><strong>Document your recovery steps</strong> so anyone on the team can follow them.</li></ul><p>Our guide on <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups for small businesses</a> explains how to set this up and prove it works.</p>"
+    },
+    {
+      "h2": "7. Make this a monthly habit, not a one-time project",
+      "html": "<p>A checklist you run once decays. People leave, new apps get connected, sharing settings get loosened, and new phishing tricks appear. The businesses that stay safe are the ones that review these settings on a schedule.</p><ul><li><strong>Monthly:</strong> review admin accounts, new connected apps, and public file sharing.</li><li><strong>Quarterly:</strong> review MFA enforcement, offboarding records, and device rules.</li><li><strong>After any incident or staff change:</strong> re-check sign-in, sessions, and sharing.</li><li><strong>Keep a short written record</strong> of what you checked and what you changed.</li></ul><p>This is exactly the gap that continuous monitoring fills. Instead of waiting for an annual review or a costly pentest, monitoring watches for the signals that matter: new admins, unusual logins, exposed data, and configuration drift. You can see how we approach it on our <a href=\"/en/services/cybersecurity-monitoring/\">cybersecurity monitoring service</a> page, or compare approaches in <a href=\"/en/monitoring-vs-pentest/\">monitoring vs pentest</a>. If you want a plain-language starting point for your team, our <a href=\"/en/blog/\">blog</a> has more checklists like this one.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Google Workspace secure by default?",
+      "a": "It is secure in the sense that Google protects its infrastructure, but the settings that control your users, sharing, and email authentication are yours to configure. Defaults often favor convenience over strict security, so a small business should review admin roles, MFA enforcement, external sharing, and DMARC."
+    },
+    {
+      "q": "Do we need a pentest to secure Google Workspace?",
+      "a": "Usually not as a first step. Most small-business risk in Google Workspace comes from misconfiguration and account takeover, which a checklist and ongoing monitoring address. A pentest is more useful when you have a specific application or a compliance requirement. Fix the basics first."
+    },
+    {
+      "q": "How long does this checklist take?",
+      "a": "The core items, MFA enforcement, admin role cleanup, sharing defaults, and DMARC, can typically be done in a few hours by someone with admin access. The backup setup and testing take longer. The important part is scheduling a monthly review so the settings do not drift."
+    },
+    {
+      "q": "What should we do if we suspect an account was compromised?",
+      "a": "Reset the password, revoke active sessions and connected apps, check recovery email and phone, review recent admin and Drive activity, and check mail rules for forwarding. Then notify affected people and document what happened. Speed matters more than perfection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    },
+    {
+      "title": "NIST: Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "FTC: Cybersecurity for Small Business",
+      "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    },
+    {
+      "title": "Google Workspace Admin Help",
+      "url": "https://support.google.com/a/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
