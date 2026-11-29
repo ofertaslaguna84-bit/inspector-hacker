@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://inspectorhacker.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -101,6 +101,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/lfpdppp-ciberseguridad-pymes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/blog/lfpdppp-ciberseguridad-pymes/"/>
+  </url>
+  <url>
+    <loc>https://inspectorhacker.com/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/"/>
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/paro-de-vuelos-estados-unidos-no-fue-hackeo-lecciones-pymes/</loc>
@@ -1452,7 +1460,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>

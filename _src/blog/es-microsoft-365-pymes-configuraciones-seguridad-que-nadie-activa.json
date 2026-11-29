@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "slug": "microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa",
+  "pair": null,
+  "topic": "Microsoft 365 para pymes: configuraciones de seguridad que casi nadie activa",
+  "title": "Microsoft 365: seguridad que casi nadie activa",
+  "h1": "Microsoft 365 para pymes: configuraciones de seguridad que casi nadie activa",
+  "description": "Guía práctica para dueños de pymes: activa en Microsoft 365 la seguridad que casi nadie configura y cierra las puertas que usan los atacantes.",
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 8,
+  "intro": "<p>Si tu pyme usa Microsoft 365, ya tienes una base de seguridad bastante decente: correo, archivos, juntas y hasta el celular de la oficina pasan por ahí. El problema no es la herramienta, es que viene <strong>abierta de fábrica</strong> en muchas cosas que importan. Nadie las activa porque nadie te avisa que existen, porque están en menús que no visitas o porque el proveedor que te hizo la migración solo movió las cuentas y se fue.</p><p>Este artículo es una lista de lo que revisaría yo si entrara a tu tenant mañana. No necesitas ser experto en Microsoft: necesitas saber <em>qué</em> activar, <em>dónde</em> está y <em>por qué</em> importa. Si al terminar te queda la duda de si de verdad quedó bien, para eso existe la <a href=\"/vigilancia-vs-pentest/\">vigilancia continua frente a un pentest</a>.</p>",
+  "sections": [
+    {
+      "h2": "1. Empieza por lo básico: MFA y cuentas de administrador",
+      "html": "<p>La configuración que más ataques frena en Microsoft 365 es la verificación en dos pasos (MFA). Y es justo la que muchas pymes dejan \"para después\". Si tu contraseña se filtra —cosa que pasa más de lo que crees—, sin MFA el atacante entra directo a tu correo.</p><ul><li><strong>Activa MFA para todos</strong>, no solo para los jefes. En el centro de administración de Microsoft 365 ve a <em>Usuarios &gt; Usuarios activos &gt; Autenticación multifactor</em> y revisa quién está en \"Deshabilitado\".</li><li><strong>Separa las cuentas de administrador de las de uso diario.</strong> El dueño no debe leer su correo con la cuenta global admin. Crea una cuenta admin que solo se use para configurar y nada más.</li><li><strong>Limita cuántos administradores globales hay.</strong> Dos o tres máximo. Cada admin extra es una puerta más.</li><li><strong>Bloquea la autenticación por SMS si puedes</strong> y prefiere la app Microsoft Authenticator o llaves físicas. El SMS se intercepta.</li></ul><p>Si no sabes si tus contraseñas ya andan circulando, empieza por <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a> y luego regresa aquí a activar MFA.</p>"
+    },
+    {
+      "h2": "2. Cierra el acceso heredado y el correo viejo",
+      "html": "<p>Microsoft 365 todavía permite protocolos antiguos de correo (POP, IMAP, SMTP autenticado, Exchange ActiveSync) que <strong>no soportan MFA</strong>. Un atacante con tu contraseña puede entrar por ahí y saltarse toda la verificación en dos pasos. Esto se llama \"autenticación heredada\" y es una de las puertas más usadas en ataques de correo corporativo.</p><ol><li>Entra al <em>Centro de administración de Exchange</em>.</li><li>Ve a <em>Correo &gt; Políticas de correo &gt; Autenticación moderna</em> (o busca \"SMTP AUTH\" en la configuración).</li><li>Desactiva la autenticación básica y el SMTP AUTH para todos, salvo el buzón de un equipo que realmente lo necesite (impresoras, algún sistema viejo).</li><li>Documenta qué equipo quedó con excepción y por qué. Ese es tu punto débil a vigilar.</li></ol><p>Si tienes un servidor de correo propio o un VPS con panel, revisa también <a href=\"/blog/como-saber-si-tu-servidor-esta-expuesto/\">cómo saber si tu servidor está expuesto a internet</a>, porque el problema se suma.</p>"
+    },
+    {
+      "h2": "3. Reglas de reenvío y buzones ocultos: el truco favorito del atacante",
+      "html": "<p>Cuando alguien entra a tu correo, lo primero que hace no es leer: <strong>crea una regla de reenvío</strong> a una cuenta externa para seguir recibiendo tus correos aunque lo saquen. Tú no lo notas porque la regla se ejecuta en silencio.</p><ul><li>Revisa <em>Exchange &gt; Buzones de correo &gt; selecciona usuario &gt; Correo &gt; Reglas de flujo</em> y busca reenvíos automáticos a dominios que no reconozcas.</li><li>Haz lo mismo con las reglas creadas desde Outlook Web (\"Reglas de bandeja de entrada\").</li><li>Activa la alerta de <em>Regla de reenvío creada</em> en el centro de alertas de Microsoft 365 para que te avise cuando alguien la cree.</li><li>Revisa la lista de <em>contactos seguros</em> y <em>remitentes bloqueados</em>: los atacantes meten ahí a quien les conviene.</li></ul><p>Esto se conecta directo con el <a href=\"/blog/fraude-factura-otra-clabe-como-protegerte/\">fraude de la factura con otra CLABE</a>: si el atacante controla tu correo, intercepta la factura y cambia el número de cuenta. La regla de reenvío es el mecanismo que lo hace posible.</p>"
+    },
+    {
+      "h2": "4. Configura SPF, DKIM y DMARC en tu dominio",
+      "html": "<p>Sin estos tres registros, cualquiera puede mandar correos <em>como si fuera tu dominio</em>. Es la base del phishing que engaña a tus clientes y proveedores. Microsoft 365 te da DKIM casi listo, pero hay que activarlo a mano.</p><ol><li><strong>SPF:</strong> publica un registro TXT en tu DNS que incluya <em>include:spf.protection.outlook.com</em> y nada más que lo necesario.</li><li><strong>DKIM:</strong> en el centro de administración de Microsoft 365 ve a <em>Seguridad &gt; Directivas y reglas &gt; Amenazas &gt; DKIM</em> y activa la firma para tu dominio.</li><li><strong>DMARC:</strong> publica un registro TXT en <em>_dmarc.tudominio.com</em>. Empieza con <em>p=none</em> para observar, y cuando estés seguro, sube a <em>p=quarantine</em> o <em>p=reject</em>.</li></ol><p>Si nunca lo has hecho, tenemos la guía paso a paso: <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">cómo configurar SPF, DKIM y DMARC en tu dominio</a>. Es de las configuraciones con mejor relación esfuerzo/beneficio que existen.</p>"
+    },
+    {
+      "h2": "5. Filtros antiphishing y reglas de transporte que sí funcionan",
+      "html": "<p>Microsoft 365 trae filtros, pero los más útiles están apagados o en modo \"observar\". Actívalos:</p><ul><li><strong>Directiva anti-phishing:</strong> en <em>Seguridad &gt; Directivas de amenazas &gt; Anti-phishing</em>, activa la suplantación de usuarios y dominios protegidos. Agrega tu dominio y los de tus bancos y proveedores clave.</li><li><strong>Adjuntos seguros y vínculos seguros:</strong> si tu licencia los incluye (Business Premium o superior), actívalos. Revisan archivos y enlaces en el momento de abrirlos.</li><li><strong>Regla de transporte para bloquear dominios suplantados:</strong> crea una regla que rechace correos donde el remitente dice ser tu dominio pero viene de fuera.</li><li><strong>Bloquea extensiones peligrosas:</strong> .exe, .js, .scr, .iso, .lnk y .html adjuntos que nadie espera.</li></ul><p>El phishing ya no tiene faltas de ortografía. Si quieres entender cómo cambió, lee <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">phishing con IA: cómo reconocer correos falsos</a>. La configuración técnica es tu red de seguridad cuando el ojo humano falla.</p>"
+    },
+    {
+      "h2": "6. Respaldos y retención: lo que Microsoft no te cubre",
+      "html": "<p>Aquí hay un malentendido carísimo: Microsoft 365 <strong>no es un respaldo</strong>. Si alguien borra archivos, si un ransomware cifra SharePoint o si un empleado se va y borra su buzón, Microsoft te da una ventana corta de recuperación, no un respaldo histórico.</p><ul><li>Configura una solución de respaldo de terceros para Exchange, OneDrive, SharePoint y Teams.</li><li>Define retención de al menos 90 días y prueba una restauración real cada trimestre. Un respaldo que nunca se prueba no es respaldo.</li><li>Documenta quién puede restaurar y cómo. Si solo una persona sabe, es un riesgo.</li></ul><p>La lógica de los respaldos es la misma que en cualquier sistema: <a href=\"/blog/respaldos-3-2-1-pymes-como-hacerlos-y-probar-que-sirven/\">respaldos 3-2-1 para pymes</a>. Aplica igual para la nube.</p>"
+    },
+    {
+      "h2": "7. Registro de auditoría, alertas y accesos externos",
+      "html": "<p>El registro de auditoría de Microsoft 365 te dice quién hizo qué y cuándo. Muchas pymes lo tienen apagado o nunca lo revisan. Sin él, cuando pasa algo, no hay manera de reconstruir qué ocurrió.</p><ol><li>Activa el <em>registro de auditoría unificado</em> en <em>Cumplimiento &gt; Auditoría</em>.</li><li>Configura alertas para: inicio de sesión desde país inusual, creación de regla de reenvío, cambio de contraseña de admin, creación de usuario nuevo, acceso masivo a archivos.</li><li>Revisa los <em>accesos de invitados</em> en SharePoint y Teams. Un enlace \"compartir con cualquiera\" es una fuga esperando.</li><li>Revisa las <em>aplicaciones conectadas</em> a las cuentas: los atacantes autorizan apps para mantener acceso aunque cambies la contraseña.</li></ol><p>Si detectas algo raro, no lo borres: documenta y sigue el orden de <a href=\"/blog/ransomware-pymes-mexico/\">qué hacer en la primera hora de un ransomware</a> o de una <a href=\"/servicios/respuesta-a-incidentes/\">respuesta a incidentes</a>.</p>"
+    },
+    {
+      "h2": "Por qué esto no se resuelve una vez y ya",
+      "html": "<p>Configurar todo lo anterior te toma una tarde si sabes dónde buscar. El problema es que Microsoft 365 cambia: aparecen nuevas funciones, se activan valores por defecto distintos, alguien del equipo crea una regla, un proveedor conecta una app, un empleado comparte una carpeta con \"cualquiera con el enlace\". La configuración que hoy está bien, en tres meses tiene un hueco nuevo.</p><p>Por eso la seguridad de una pyme no es un proyecto que se termina: es una revisión constante. En Inspector Hacker hacemos <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo continuo de ciberseguridad</a> para pymes: revisamos configuraciones como las de esta lista, detectamos cambios y te avisamos cuando algo se abre. No es un pentest caro cada año; es vigilancia. Si quieres ver cómo encaja en tu operación, revisa los <a href=\"/planes/\">planes</a> o escríbenos. Y si tu equipo usa correo corporativo todos los días, empieza hoy por MFA y por DMARC: son dos horas que te ahorran un dolor de cabeza enorme.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito licencias premium de Microsoft 365 para tener seguridad decente?",
+      "a": "No todas las configuraciones requieren licencia premium. MFA, bloqueo de autenticación heredada, revisión de reglas de reenvío, SPF/DKIM/DMARC y alertas básicas están disponibles en planes como Business Basic o Business Standard. Funciones como Adjuntos seguros, Vínculos seguros y algunas directivas avanzadas de anti-phishing sí requieren Business Premium o superior. Lo importante es activar lo que ya tienes antes de pagar más."
+    },
+    {
+      "q": "¿Microsoft 365 ya incluye respaldo de mi correo y archivos?",
+      "a": "Microsoft ofrece retención y recuperación limitada, pero no un respaldo histórico completo e independiente. Si alguien borra archivos de forma masiva, si un ransomware cifra SharePoint o si un empleado elimina su buzón, la ventana de recuperación es corta. La recomendación es contratar un respaldo de terceros para Exchange, OneDrive, SharePoint y Teams, y probar restauraciones periódicamente."
+    },
+    {
+      "q": "¿Cómo sé si alguien ya entró a mi correo de Microsoft 365?",
+      "a": "Revisa el historial de inicios de sesión en el centro de administración (Usuarios &gt; usuario &gt; Inicios de sesión), busca ubicaciones o dispositivos que no reconozcas, revisa las reglas de reenvío creadas, las aplicaciones conectadas y los contactos seguros modificados. Si ves algo raro, cambia contraseñas, revoca sesiones, desactiva reglas y revisa qué correos salieron en ese periodo."
+    },
+    {
+      "q": "¿Cada cuánto debo revisar estas configuraciones?",
+      "a": "Una revisión completa al menos cada trimestre y una revisión rápida mensual de alertas, reglas de reenvío, accesos de invitados y aplicaciones conectadas. Si tu equipo crece, si contratas proveedores nuevos o si cambias de licencias, haz una revisión extra. La vigilancia continua automatiza buena parte de esto y te avisa cuando algo cambia sin que tú lo hayas autorizado."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft 365: activar la autenticación multifactor",
+      "url": "https://learn.microsoft.com/es-es/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication"
+    },
+    {
+      "title": "Microsoft 365: configurar DKIM para tu dominio",
+      "url": "https://learn.microsoft.com/es-es/microsoft-365/security/office-365-security/email-authentication-dkim-configure"
+    },
+    {
+      "title": "Microsoft 365: directivas anti-phishing",
+      "url": "https://learn.microsoft.com/es-es/microsoft-365/security/office-365-security/anti-phishing-policies-mdo-configure"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
