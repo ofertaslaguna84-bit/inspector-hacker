@@ -1,0 +1,78 @@
+{
+  "lang": "en",
+  "slug": "look-alike-domains-detect-impersonation",
+  "pair": null,
+  "topic": "Look-alike domains: how to detect them and what to do if someone impersonates your brand",
+  "title": "Look-Alike Domains: Detect Brand Impersonation",
+  "h1": "Look-alike domains: how to detect them and what to do if someone impersonates your brand",
+  "description": "Learn how look-alike domains impersonate small businesses, how to detect typosquatting and fake sites, and the exact steps to take if someone copies your brand.",
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "category": "Brand Protection",
+  "readingMinutes": 7,
+  "intro": "<p>Someone registers a domain that looks almost like yours: one letter swapped, a hyphen added, a different ending. They build a page that copies your logo, then email your customers from an address that reads like yours at a glance. This is <strong>brand impersonation through a look-alike domain</strong>, and for a small business it can turn into lost sales, angry customers, and payment fraud in your name.</p><p>The good news: look-alike domains are findable before they do real damage, and there are concrete steps to shut them down. This article explains how the trick works, how to check for it, and what to do when you find one. If you want ongoing coverage instead of a one-time check, see our <a href=\"/en/services/cybersecurity-monitoring/\">cybersecurity monitoring service</a>.</p>",
+  "sections": [
+    {
+      "h2": "What a look-alike domain is (and why attackers use it)",
+      "html": "<p>A look-alike domain is a web address designed to be confused with a real one. Attackers use it because it is cheap, fast, and exploits trust you already built. Common patterns:</p><ul><li><strong>Character swap:</strong> <em>examp1e.com</em> instead of <em>example.com</em> (the number 1 for the letter l).</li><li><strong>Letter substitution:</strong> <em>rn</em> for <em>m</em>, <em>vv</em> for <em>w</em>, <em>0</em> for <em>o</em>.</li><li><strong>Hyphen insertion:</strong> <em>your-brand.com</em> instead of <em>yourbrand.com</em>.</li><li><strong>Different ending:</strong> <em>yourbrand.net</em>, <em>.co</em>, <em>.shop</em>, or a country code you do not use.</li><li><strong>Added words:</strong> <em>yourbrand-support.com</em>, <em>yourbrand-invoices.com</em>, <em>yourbrand-login.com</em>.</li><li><strong>Homoglyphs:</strong> characters from other alphabets that render almost identically to Latin letters.</li></ul><p>Once the domain exists, the attacker can send email from it, host a fake login page to harvest passwords, or publish a fake storefront that takes orders and never ships. Two related threats are worth reading next: <a href=\"/en/blog/ai-powered-phishing-no-typos/\">AI-powered phishing that no longer has typos</a> and <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">business email compromise and invoice fraud</a>.</p>"
+    },
+    {
+      "h2": "How to detect look-alike domains",
+      "html": "<p>You do not need expensive tools to start. A disciplined manual check plus a few free or low-cost tools will catch most obvious cases.</p><h3>1. Build your list of protected names</h3><ul><li>Your exact domain and every domain you actually own.</li><li>Your brand name without spaces, with hyphens, and common misspellings.</li><li>Product names, app names, and the names customers use for you.</li><li>Your main email domain and any domain you send invoices from.</li></ul><h3>2. Run manual checks on the obvious variants</h3><ol><li>Swap each letter for a lookalike (o/0, l/1/I, m/rn, w/vv).</li><li>Add and remove hyphens.</li><li>Try common endings: .com, .net, .co, .io, .shop, .mx, .us.</li><li>Add words attackers use: <em>login</em>, <em>secure</em>, <em>support</em>, <em>invoice</em>, <em>pay</em>, <em>verify</em>, <em>account</em>.</li></ol><p>For each candidate, check whether it resolves and what it shows. A parked page is low risk today but can be activated later.</p><h3>3. Use domain and certificate data</h3><ul><li><strong>WHOIS / RDAP lookups:</strong> check registration date and registrar. Newly registered domains using your name are a red flag.</li><li><strong>Certificate Transparency logs:</strong> public logs record TLS certificates issued for domain names. Searching for your brand can reveal domains you did not know existed. This is free and does not require an account.</li><li><strong>Brand monitoring and takedown services:</strong> commercial tools automate the search and the reporting workflow.</li></ul><h3>4. Watch your own inbox and reports</h3><p>Your customers and staff are sensors. A single forwarded suspicious email is often the first signal. Make reporting easy: one address, one chat channel, and a promise that nothing is too small to report.</p>"
+    },
+    {
+      "h2": "What to do when you find an impersonating domain",
+      "html": "<p>Act in order. Do not confront the attacker directly, and do not visit the site from a work device with saved passwords.</p><ol><li><strong>Document everything first.</strong> Take full-page screenshots, save the URL, note the date and time, and capture any email headers. Evidence disappears fast.</li><li><strong>Do not log in or submit forms.</strong> If you need to see what the page does, use an isolated browser or a separate device.</li><li><strong>Report to the hosting provider and registrar.</strong> Most have abuse contacts. Include your trademark details, screenshots, and a clear statement that the site impersonates your business.</li><li><strong>Report phishing to the platform.</strong> Google Safe Browsing, Microsoft, and major email providers have phishing report forms. Cloudflare and other CDNs also accept abuse reports.</li><li><strong>File with the authorities.</strong> In the US, report to the FTC at <a href=\"https://reportfraud.ftc.gov\" target=\"_blank\" rel=\"noopener\">reportfraud.ftc.gov</a> and to the FBI's IC3 at <a href=\"https://www.ic3.gov\" target=\"_blank\" rel=\"noopener\">ic3.gov</a>. In Mexico, report to the corresponding state or federal cybercrime unit.</li><li><strong>Warn customers and staff.</strong> Publish a short notice on your real site and social channels, and tell your team what the fake domain looks like.</li><li><strong>Harden your own email.</strong> If the attacker is spoofing your domain, SPF, DKIM, and DMARC reduce the damage. Follow our <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">step-by-step SPF, DKIM and DMARC guide</a>.</li><li><strong>Consider legal action.</strong> A trademark attorney can send cease-and-desist letters and pursue domain disputes where applicable.</li></ol><p>If customer accounts or payments may have been exposed, treat it as an incident. Our <a href=\"/en/services/incident-response/\">incident response service</a> covers containment and recovery.</p>"
+    },
+    {
+      "h2": "Preventive steps that make impersonation harder",
+      "html": "<p>You cannot stop someone from registering a domain, but you can make the fake less convincing and the real one easier to verify.</p><ul><li><strong>Register the obvious variants yourself.</strong> Buy the hyphenated version, the main country codes you serve, and common misspellings. Redirect them to your real site.</li><li><strong>Publish DMARC at enforcement.</strong> Start at monitoring, then move to <em>p=quarantine</em> and <em>p=reject</em> once your legitimate senders are covered.</li><li><strong>Use consistent branding and a verified channel.</strong> Tell customers that you never change bank details by email, and give them a phone number to verify any payment request.</li><li><strong>Train staff on look-alike domains.</strong> Show real examples from your own brand, not generic ones.</li><li><strong>Protect accounts with MFA.</strong> Even a perfect fake login page fails if the stolen password cannot be used. See <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a>.</li><li><strong>Keep your public contact details accurate.</strong> Customers who can reach you quickly are less likely to trust a fake support page.</li></ul><p>For a broader baseline, read <a href=\"/en/cybersecurity-for-small-business/\">cybersecurity for small business</a> and our <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">plain-English FTC Safeguards Rule guide</a>.</p>"
+    },
+    {
+      "h2": "A simple monthly routine for a small team",
+      "html": "<p>You do not need a dedicated analyst. You need a repeatable checklist with an owner and a calendar reminder.</p><ol><li><strong>Week 1:</strong> run the manual variant checks and search certificate transparency logs for your brand.</li><li><strong>Week 2:</strong> review reported emails and messages from customers and staff.</li><li><strong>Week 3:</strong> check your DMARC reports for senders you do not recognize.</li><li><strong>Week 4:</strong> review your domain renewals, DNS records, and any new subdomains.</li></ol><p>Log what you find, even when the answer is nothing. A written record helps you spot patterns and proves diligence if a dispute arises. If you want a second set of eyes, our <a href=\"/en/services/website-security-audit/\">website security audit</a> reviews your public footprint, and <a href=\"/en/services/email-security-phishing-protection/\">email security and phishing protection</a> covers the sending side.</p>"
+    },
+    {
+      "h2": "Why continuous monitoring beats a one-time check",
+      "html": "<p>Look-alike domains appear and disappear constantly. A check you ran six months ago tells you nothing about a domain registered last week. Attackers also rotate infrastructure: a parked page today can become a working phishing site tomorrow, and a certificate issued today may point to a new fake login page next month.</p><p>Continuous monitoring means someone is watching the signals that matter: new domains resembling your brand, certificates issued in your name, changes to your DNS and email authentication, and suspicious activity around your public services. When something appears, you get a clear finding and a recommended action instead of a raw alert.</p><p>At Inspector Hacker, our <a href=\"/en/monitoring-vs-pentest/\">monitoring plans</a> are built for small businesses that need steady coverage without an expensive pentest. If you want to see what fits your size and budget, review <a href=\"/en/pricing/\">our plans</a> or start with <a href=\"/en/\">the overview</a>. The goal is simple: know early, act fast, and keep your customers' trust intact.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is registering a look-alike domain illegal?",
+      "a": "It depends on how the domain is used and where you operate. Registering a domain is generally allowed, but using it to impersonate a business, phish credentials, or commit fraud can violate trademark law, consumer protection rules, and criminal statutes. Report suspected fraud to the FTC at reportfraud.ftc.gov and to IC3 at ic3.gov in the US, and consult a trademark attorney for civil options."
+    },
+    {
+      "q": "How long does it take to get a fake domain taken down?",
+      "a": "There is no fixed timeline. It depends on the registrar, hosting provider, and platform, and on how clearly you can document the impersonation. Some abuse teams act within days; others take longer or decline. That is why you should report to multiple parties at once, warn customers, and keep evidence."
+    },
+    {
+      "q": "Should I buy every possible variant of my domain?",
+      "a": "You cannot buy them all, and you do not need to. Prioritize the hyphenated version, the main country codes you serve, common misspellings, and domains that include words like login, support, or invoice. Redirect the ones you own to your real site and monitor the rest."
+    },
+    {
+      "q": "What is the fastest way to tell if an email is from a fake domain?",
+      "a": "Check the full sender address, not just the display name. Expand the details in your email client, look at the domain after the @ symbol, and compare it character by character with your real domain. When in doubt, do not click links or open attachments; contact the person through a channel you already trust."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FTC — Report Fraud",
+      "url": "https://reportfraud.ftc.gov"
+    },
+    {
+      "title": "FBI Internet Crime Complaint Center (IC3)",
+      "url": "https://www.ic3.gov"
+    },
+    {
+      "title": "CISA — Cybersecurity Resources",
+      "url": "https://www.cisa.gov"
+    },
+    {
+      "title": "NIST — Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    }
+  ],
+  "related": [],
+  "generated": true
+}

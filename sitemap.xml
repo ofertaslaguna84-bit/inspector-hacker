@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://inspectorhacker.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -1460,7 +1460,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -1532,6 +1532,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://inspectorhacker.com/en/blog/how-to-check-if-your-company-passwords-were-leaked/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/en/blog/how-to-check-if-your-company-passwords-were-leaked/"/>
+  </url>
+  <url>
+    <loc>https://inspectorhacker.com/en/blog/look-alike-domains-detect-impersonation/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://inspectorhacker.com/en/blog/look-alike-domains-detect-impersonation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/en/blog/look-alike-domains-detect-impersonation/"/>
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/microsoft-365-security-settings-small-businesses-rarely-turn-on/</loc>
