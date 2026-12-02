@@ -1,0 +1,82 @@
+{
+  "lang": "en",
+  "slug": "what-to-do-if-your-business-facebook-or-instagram-page-gets-hacked",
+  "pair": null,
+  "topic": "What to do if your business Facebook or Instagram page gets hacked",
+  "title": "Facebook or Instagram Page Hacked: What to Do",
+  "h1": "What to Do If Your Business Facebook or Instagram Page Gets Hacked",
+  "description": "A step-by-step, plain-English guide for small businesses whose Facebook or Instagram page was hacked: recover access, stop the damage, and prevent a repeat.",
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "category": "Cybersecurity",
+  "readingMinutes": 7,
+  "intro": "<p>One morning your Facebook page has a new admin you never added. Your Instagram bio links to a crypto giveaway. Your ad account is spending money you did not approve. A hacked business page is not just embarrassing: it can cost you customers, ad budget and trust, and it can be used to scam your own followers.</p><p>This guide is a practical checklist for small-business owners and managers. Work through it in order. Do not panic-delete anything, and do not pay anyone who DMs you claiming they can \"recover\" your account for a fee.</p>",
+  "sections": [
+    {
+      "h2": "Step 1: Confirm what actually happened (and who still has access)",
+      "html": "<p>Before you change anything, write down what you see. Screenshots matter later when you report the problem.</p><ul><li><strong>Check admins and roles.</strong> In Meta Business Suite, review people with access to your Page, Instagram account, ad account and catalog. Look for names, emails or phone numbers you do not recognize.</li><li><strong>Check contact details.</strong> Look at the email and phone number on the account. Attackers often swap these first so recovery codes go to them.</li><li><strong>Check recent activity.</strong> Review recent posts, ads, payment methods, linked apps and login locations.</li><li><strong>Check linked accounts.</strong> Look at connected Instagram accounts, WhatsApp Business numbers and any third-party tools (schedulers, chatbots, review apps) that have permission.</li><li><strong>Ask your team.</strong> Find out who clicked what. A fake \"Meta copyright violation\" email or a fake login page is a common entry point.</li></ul><p>If your WhatsApp Business or Meta account is also involved, follow our companion guide: <a href=\"/en/blog/whatsapp-business-meta-account-hacked/\">Your WhatsApp Business or Meta account was hacked: what to check, in order</a>.</p>"
+    },
+    {
+      "h2": "Step 2: Recover access through Meta's official channels only",
+      "html": "<p>Meta's own help centers are the only legitimate recovery path. Anyone offering \"guaranteed recovery\" on social media or via DM is almost always a scammer targeting victims twice.</p><ol><li><strong>Go to the official help center.</strong> Use Meta's Business Help Center and the Facebook/Instagram help pages for hacked accounts. Start from the login screen's \"Forgot password\" and \"My account was hacked\" flows.</li><li><strong>Use a device and network you trust.</strong> Recover from a known computer and your office or home network, not from a public Wi-Fi network.</li><li><strong>Secure the email first.</strong> If the attacker controls the email address tied to the account, recover that email account first. Change its password and turn on multi-factor authentication (MFA).</li><li><strong>Change passwords everywhere.</strong> Use a new, unique password for Meta, your email, and any account that shares that password. Check whether your company credentials have appeared in breaches: <a href=\"/en/blog/how-to-check-if-your-company-passwords-were-leaked/\">How to Check If Your Company's Passwords Were Leaked and What to Do Next</a>.</li><li><strong>Turn on MFA.</strong> Prefer an authenticator app or a hardware security key over SMS codes. See <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">Multi-factor authentication: where a small business should turn it on first</a>.</li><li><strong>Remove unknown users and apps.</strong> Revoke access for anyone and anything you do not recognize, including third-party apps with posting or ad permissions.</li><li><strong>If you use Business Manager, check ownership.</strong> Confirm your business portfolio has more than one trusted admin, and that the domain is verified in Business Manager.</li></ol><p>If recovery stalls, use Meta's official support and escalation options for business accounts. Keep a written timeline of what you submitted and when.</p>"
+    },
+    {
+      "h2": "Step 3: Stop the bleeding on money, ads and customers",
+      "html": "<p>Recovery can take days. In the meantime, limit the damage.</p><ul><li><strong>Pause ad spend.</strong> Disable or pause campaigns and remove unknown payment methods. Contact your card issuer or bank about unauthorized charges and ask what their dispute process requires.</li><li><strong>Warn your audience.</strong> Post on every channel you still control (website, Google Business Profile, email list, other social accounts) that the page was compromised and that any offer, giveaway or payment request from it is not from you. Keep it short and factual.</li><li><strong>Tell your customers directly.</strong> If the attacker messaged your followers asking for money or credentials, an email to your list is faster and more trustworthy than a social post.</li><li><strong>Watch for impersonation.</strong> Attackers often create a copy of your page to keep scamming your customers. Report the fake profile through Meta's official reporting flow and document it. Our guide on <a href=\"/en/blog/look-alike-domains-detect-impersonation/\">look-alike domains</a> covers the same problem for your website and email.</li><li><strong>Check your other accounts.</strong> If the same password or email was reused, assume other services are at risk: email, banking, e-commerce, your website admin panel.</li></ul>"
+    },
+    {
+      "h2": "Step 4: Report it properly (and know when to involve others)",
+      "html": "<p>Reporting creates a record and, in some cases, legal protection.</p><ul><li><strong>Report the hack to Meta</strong> through the official hacked-account and impersonation reporting flows.</li><li><strong>Report fraud in the US</strong> at <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener\">ReportFraud.ftc.gov</a> (Federal Trade Commission) and at the FBI's Internet Crime Complaint Center, <a href=\"https://www.ic3.gov/\" target=\"_blank\" rel=\"noopener\">ic3.gov</a>. These are the standard places to file a complaint; they also help investigators see patterns.</li><li><strong>In Mexico</strong>, file a complaint with the corresponding state or federal cybercrime authority and keep the case number. Your legal counsel can advise on the right channel.</li><li><strong>Notify your bank</strong> if ad accounts, cards or invoices were involved.</li><li><strong>Check your legal duties.</strong> If customer data was exposed, you may have notification obligations. In the US, the FTC's Safeguards Rule applies to many financial-adjacent businesses; see <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">The FTC Safeguards Rule for small businesses, in plain English</a>.</li><li><strong>Do not pay ransoms or \"recovery fees.\"</strong> Paying an attacker does not restore your account and often leads to more demands.</li></ul>"
+    },
+    {
+      "h2": "Step 5: Fix the root cause so it does not happen again",
+      "html": "<p>Most business page takeovers start with a phishing email, a reused password, a fake login page, or an employee who was tricked into granting app permissions. Fix those, not just the symptom.</p><ul><li><strong>Separate business and personal accounts.</strong> Business pages should be managed through a Business Manager portfolio owned by the company, not by one employee's personal profile.</li><li><strong>Require at least two trusted admins</strong> and remove access immediately when someone leaves.</li><li><strong>Use a password manager</strong> so every account has a unique password.</li><li><strong>Turn on MFA everywhere</strong>, starting with email, banking and social accounts.</li><li><strong>Train staff on phishing.</strong> AI-written phishing no longer has typos: <a href=\"/en/blog/ai-powered-phishing-no-typos/\">AI-Powered Phishing: How to Spot Fake Emails and Texts That No Longer Have Typos</a>.</li><li><strong>Harden your email domain</strong> so attackers cannot send email as your business: <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">How to Set Up SPF, DKIM and DMARC Step by Step</a>.</li><li><strong>Protect the rest of your stack.</strong> Your social accounts are one door into your business. Review <a href=\"/en/blog/google-workspace-security-checklist-small-business/\">Google Workspace</a> and <a href=\"/en/blog/microsoft-365-security-settings-small-businesses-rarely-turn-on/\">Microsoft 365</a> settings, and keep backups of your website and data following <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups</a>.</li></ul>"
+    },
+    {
+      "h2": "Step 6: Write it down so next time takes minutes, not days",
+      "html": "<p>After the fire is out, spend one hour documenting what happened. Record the date and time you noticed the problem, what the attacker changed, which accounts were affected, what you submitted to Meta, and who did what. Then write a one-page playbook: who to call, which passwords to rotate, how to pause ads, and how to reach your customers.</p><p>This is also the moment to look at the bigger picture. A hacked social page is often a symptom: a leaked password, an unmonitored inbox, an exposed admin panel. Our article on <a href=\"/en/blog/cost-of-a-cybersecurity-incident-small-business/\">what a cybersecurity incident really costs a small business</a> explains why the cleanup is rarely the expensive part.</p>"
+    },
+    {
+      "h2": "Where continuous monitoring fits",
+      "html": "<p>Most small businesses find out about a takeover when a customer calls. Continuous monitoring flips that: it watches the signals that show up before and during an attack, such as leaked credentials tied to your domain, suspicious changes in your public-facing accounts, exposed services, and email authentication failures that let attackers impersonate you.</p><p>That does not replace the steps above, and it is not a pentest. It is the routine hygiene layer that catches problems while they are still small. If you want to understand the difference, read <a href=\"/en/blog/when-do-you-need-a-pentest/\">when a small business actually needs a pentest</a> and <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. pentest</a>. If you want to see how we work with small businesses in Mexico and the US, start at <a href=\"/en/\">inspectorhacker.com</a> or review <a href=\"/en/pricing/\">our plans</a>. The goal is simple: know earlier, react faster, and never be the last to find out that your page was compromised.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I get my hacked Facebook or Instagram page back without paying anyone?",
+      "a": "Yes, in most cases. Use Meta's official hacked-account recovery flows from the login screen and the Business Help Center, recover the linked email account first, and remove unknown admins and apps. Never pay individuals who contact you offering recovery services; that is a common follow-up scam against hacked businesses."
+    },
+    {
+      "q": "Should I delete the hacked page and start over?",
+      "a": "Usually no. Deleting the page loses your followers, reviews, history and ad account data, and it does not fix the underlying problem. Try official recovery first, document everything, and only consider a new page if recovery is truly impossible and you have warned your audience."
+    },
+    {
+      "q": "What if the attacker changed the email and phone number on the account?",
+      "a": "That is common. Work through Meta's official recovery process, which includes identity verification options, and recover the original email account if the attacker still controls it. Keep records of every submission, and report impersonation if a copy of your page appears."
+    },
+    {
+      "q": "Do I need to report a hacked business page to the authorities?",
+      "a": "If money was stolen or customers were defrauded, yes, it is worth filing a report. In the US you can file at ReportFraud.ftc.gov and at ic3.gov. In Mexico, file with the corresponding cybercrime authority. Reports help investigators spot patterns and support any insurance or banking claim."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FTC: Report Fraud",
+      "url": "https://reportfraud.ftc.gov/"
+    },
+    {
+      "title": "FBI Internet Crime Complaint Center (IC3)",
+      "url": "https://www.ic3.gov/"
+    },
+    {
+      "title": "Meta Business Help Center",
+      "url": "https://www.facebook.com/business/help"
+    },
+    {
+      "title": "Meta: Hacked account help",
+      "url": "https://www.facebook.com/help/hacked"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
