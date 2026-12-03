@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "slug": "google-workspace-pymes-checklist-seguridad",
+  "pair": null,
+  "topic": "Google Workspace para pymes: checklist de seguridad",
+  "title": "Google Workspace para pymes: checklist de seguridad",
+  "h1": "Google Workspace para pymes: checklist de seguridad que sí puedes aplicar esta semana",
+  "description": "Checklist práctico de seguridad para Google Workspace en pymes: 2FA, roles, recuperación, apps de terceros, correo y respaldo. Sin tecnicismos y en orden.",
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 7,
+  "intro": "<p>Si tu pyme usa Gmail con dominio propio, Drive para todo y tal vez Calendar para las juntas, ya tienes una parte crítica de tu negocio viviendo en Google Workspace. Y así como no dejas la puerta de la bodega abierta, tampoco deberías dejar la consola de administración con la configuración que venía por default.</p><p>La buena noticia: la mayoría de los riesgos en Workspace no se tapan con herramientas caras, sino con decisiones concretas que puedes tomar en una o dos tardes. Esta es una lista de verificación pensada para dueños y gerentes, no para ingenieros. Si quieres ver el panorama completo de lo que revisamos en una pyme, empieza por <a href=\"/servicios/\">nuestros servicios</a>.</p>",
+  "sections": [
+    {
+      "h2": "1. Empieza por las cuentas: quién entra y cómo entra",
+      "html": "<p>Antes de tocar cualquier otra cosa, asegúrate de saber exactamente quién tiene acceso a qué. En Workspace, la mayoría de los incidentes empieza con una cuenta comprometida, no con un hacker rompiendo servidores.</p><ul><li><strong>Activa la verificación en dos pasos (2SV) para todos, sin excepción.</strong> En el Admin console ve a <em>Seguridad &gt; Autenticación &gt; Verificación en dos pasos</em> y ponla como obligatoria para toda la organización. Empieza por los dueños, administradores y quien maneje pagos. Si quieres priorizar bien, lee <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">dónde activar la verificación en dos pasos primero</a>.</li><li><strong>Revisa la lista de superadministradores.</strong> Debe haber dos, máximo tres, y ninguno debe ser una cuenta genérica tipo <em>info@</em> o <em>ventas@</em>. Cada superadmin debe ser una persona real con su propio correo.</li><li><strong>Elimina o suspende cuentas de exempleados el mismo día que salen.</strong> No las dejes \"por si acaso\". Si necesitas conservar el correo, transfiérelo a otra persona y suspende la cuenta.</li><li><strong>Revisa dispositivos y sesiones activas.</strong> En la cuenta de cada usuario, en <em>Seguridad &gt; Tus dispositivos</em>, cierra sesiones que no reconozcas.</li><li><strong>Define quién puede instalar apps de Marketplace.</strong> En el Admin console, restringe la instalación de apps de terceros a administradores o a una lista blanca.</li></ul><p>Si sospechas que alguna contraseña ya se filtró, no esperes: revisa <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</p>"
+    },
+    {
+      "h2": "2. Recuperación: el punto que casi nadie configura",
+      "html": "<p>Cuando alguien pierde el celular o se va de viaje sin el teléfono de respaldo, la recuperación de cuenta se vuelve un dolor de cabeza. Y cuando un atacante logra entrar, lo primero que hace es cambiar los métodos de recuperación para dejarte fuera.</p><ul><li><strong>Configura métodos de recuperación corporativos, no personales.</strong> Define un teléfono y un correo de respaldo que la empresa controle, no el número personal del empleado.</li><li><strong>Usa llaves de seguridad físicas (FIDO) para los superadministradores.</strong> Es la opción más resistente a phishing que ofrece Google. Si no tienes llaves, al menos asegúrate de que los superadmins usen Google Authenticator o una app similar, no SMS.</li><li><strong>Guarda los códigos de respaldo de las cuentas críticas en un lugar seguro y fuera del correo.</strong> Un gestor de contraseñas con bóveda compartida o una caja fuerte física sirven.</li><li><strong>Documenta el procedimiento de recuperación.</strong> Un documento de una página que diga quién puede resetear contraseñas, cómo y con qué autorización.</li></ul><p>Este punto se conecta directo con la protección de tu correo: revisa también <a href=\"/servicios/proteccion-de-correo-y-phishing/\">nuestra área de protección de correo y phishing</a>.</p>"
+    },
+    {
+      "h2": "3. Correo: evita que manden correos a tu nombre",
+      "html": "<p>Uno de los fraudes más comunes en pymes mexicanas es el correo que parece venir de tu propio dominio. Si no configuras los registros de autenticación, cualquiera puede enviar correos que digan ser de tu empresa.</p><ul><li><strong>Configura SPF, DKIM y DMARC en tu dominio.</strong> Es técnico, pero es de las cosas con mejor relación costo-beneficio. Tienes la guía paso a paso en <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">cómo configurar SPF, DKIM y DMARC</a>.</li><li><strong>Activa las alertas de correo sospechoso.</strong> En Gmail, los usuarios pueden reportar phishing con un clic; asegúrate de que sepan hacerlo y de que alguien revise esos reportes.</li><li><strong>Bloquea el reenvío automático a direcciones externas</strong> salvo para casos justificados. En el Admin console, en <em>Apps &gt; Google Workspace &gt; Gmail &gt; Configuración de enrutamiento</em>, puedes restringir el reenvío.</li><li><strong>Revisa las reglas y filtros creados por usuarios.</strong> Un atacante que entra a una cuenta suele crear una regla para ocultar correos de bancos o de proveedores.</li><li><strong>Capacita a tu equipo en phishing.</strong> El phishing con IA ya casi no tiene faltas de ortografía; lee <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">cómo reconocer correos falsos que ya no tienen errores</a>.</li></ul>"
+    },
+    {
+      "h2": "4. Drive y documentos compartidos: que no se te escape la información",
+      "html": "<p>El Drive compartido es maravilloso para trabajar, pero también es la forma más fácil de que una nómina, un contrato o una base de clientes termine con un enlace público que cualquiera puede abrir.</p><ul><li><strong>Define la configuración de uso compartido predeterminada.</strong> En el Admin console, en <em>Apps &gt; Google Workspace &gt; Drive y Documentos &gt; Uso compartido</em>, restringe que los usuarios compartan fuera de la organización.</li><li><strong>Desactiva \"Cualquier persona con el enlace\"</strong> para toda la organización, o al menos para las carpetas con información sensible.</li><li><strong>Revisa periódicamente los archivos compartidos externamente.</strong> En el Admin console hay un reporte de uso compartido externo; revísalo una vez al mes.</li><li><strong>Usa unidades compartidas para información de la empresa, no el Drive personal de cada quien.</strong> Así, cuando alguien sale, los archivos no se van con él.</li><li><strong>Clasifica lo sensible.</strong> Nómina, datos de clientes, contratos y datos fiscales deben estar en carpetas con acceso restringido y con registro de quién entra.</li></ul><p>Si manejas datos personales de clientes o empleados, esto se conecta con tus obligaciones legales: revisa <a href=\"/blog/lfpdppp-ciberseguridad-pymes/\">lo básico de la LFPDPPP para tu pyme</a>.</p>"
+    },
+    {
+      "h2": "5. Apps de terceros y dispositivos: el flanco olvidado",
+      "html": "<p>Cada app que le pides permiso a tu cuenta de Google puede leer tu correo, tus contactos o tu calendario. Y cada dispositivo que se conecta a tu Workspace es una puerta más.</p><ul><li><strong>Audita las apps conectadas.</strong> En la cuenta de cada usuario, en <em>Seguridad &gt; Aplicaciones de terceros con acceso a la cuenta</em>, revisa y revoca lo que no se use.</li><li><strong>Limita el acceso de apps no verificadas.</strong> En el Admin console puedes bloquear apps que no estén verificadas por Google o que pidan permisos excesivos.</li><li><strong>Exige bloqueo de pantalla y cifrado en celulares y laptops.</strong> Si un empleado pierde el celular con Gmail y Drive, el bloqueo es tu última barrera.</li><li><strong>Define qué pasa con los dispositivos personales.</strong> Si tu equipo usa su propio celular para el correo de la empresa, al menos activa la verificación en dos pasos y la posibilidad de borrar la cuenta de la empresa de forma remota.</li><li><strong>Revisa el registro de auditoría.</strong> En el Admin console, en <em>Informes &gt; Registro de auditoría</em>, puedes ver inicios de sesión sospechosos, cambios de configuración y actividad de administradores.</li></ul>"
+    },
+    {
+      "h2": "6. Respaldo y continuidad: que un error no borre tu negocio",
+      "html": "<p>Google es muy confiable, pero eso no te protege de un empleado que borra una carpeta, de un ransomware que cifra archivos sincronizados o de una cuenta comprometida que elimina información. El respaldo es tu responsabilidad, no la de Google.</p><ul><li><strong>Ten un respaldo externo de Drive y Gmail.</strong> Puede ser una herramienta de respaldo especializada o una exportación periódica a otro almacenamiento. Lo importante es que sea independiente de Google.</li><li><strong>Prueba la restauración.</strong> Un respaldo que nunca se ha probado no es un respaldo. Haz una prueba trimestral con una carpeta pequeña.</li><li><strong>Aplica la regla 3-2-1.</strong> Tres copias, en dos medios distintos, una fuera de tu oficina. Te explicamos cómo en <a href=\"/blog/respaldos-3-2-1-pymes-como-hacerlos-y-probar-que-sirven/\">respaldos 3-2-1 para pymes</a>.</li><li><strong>Documenta qué hacer en la primera hora de un incidente.</strong> Quién avisa, a quién se le cambian contraseñas, cómo se aísla la cuenta afectada. Si quieres un plan más completo, revisa <a href=\"/servicios/respuesta-a-incidentes/\">respuesta a incidentes</a>.</li></ul>"
+    },
+    {
+      "h2": "7. Revisión mensual: conviértelo en rutina",
+      "html": "<p>La seguridad no es un proyecto que se hace una vez y se olvida. Es una revisión pequeña y constante. Esta es una lista de 20 minutos al mes:</p><ol><li>Revisa la lista de superadministradores y usuarios activos.</li><li>Confirma que todas las cuentas nuevas tengan 2SV activo.</li><li>Revisa el reporte de uso compartido externo de Drive.</li><li>Revisa las apps de terceros conectadas y revoca lo que no se use.</li><li>Revisa el registro de auditoría en busca de inicios de sesión fallidos o desde países raros.</li><li>Confirma que el respaldo del mes se completó y que la última prueba de restauración salió bien.</li><li>Revisa si hay cuentas de exempleados pendientes de suspender.</li></ol><p>Si haces esto cada mes, vas a detectar la mayoría de los problemas antes de que se conviertan en un incidente. Y si quieres que alguien más lo vigile por ti, en <a href=\"/vigilancia-vs-pentest/\">vigilancia continua vs pentest</a> explicamos por qué la revisión constante suele ser más útil para una pyme que una prueba puntual.</p><p>La configuración de Workspace no es estática: cambian los usuarios, las apps, los permisos y las amenazas. Por eso la vigilancia continua tiene sentido para una pyme: no se trata de hacer una auditoría heroica cada año, sino de tener ojos revisando lo que cambia. En <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a> puedes ver cómo se traduce eso en la práctica, sin necesidad de un pentest caro cada vez que entra alguien nuevo al equipo.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito el plan de pago de Google Workspace para tener buena seguridad?",
+      "a": "No necesariamente. La verificación en dos pasos, la revisión de dispositivos y la configuración de uso compartido están disponibles en los planes básicos. Sin embargo, algunas funciones de administración avanzada, como reglas de seguridad más finas, retención de datos y registros de auditoría más completos, suelen requerir planes superiores. Revisa qué incluye tu plan actual antes de decidir."
+    },
+    {
+      "q": "¿SPF, DKIM y DMARC se configuran en Google Workspace o en mi proveedor de dominio?",
+      "a": "Se configuran en el proveedor donde administras el DNS de tu dominio, que puede ser distinto de Google. Google te da los valores que debes publicar. Si no sabes dónde está tu DNS, pregunta a quien te vendió el dominio o a tu proveedor de hosting."
+    },
+    {
+      "q": "¿Qué hago si detecto un inicio de sesión sospechoso en una cuenta?",
+      "a": "Primero cambia la contraseña de esa cuenta y cierra todas las sesiones activas. Después revisa las reglas de reenvío y los métodos de recuperación, porque un atacante suele modificarlos. Revisa también las apps de terceros conectadas. Si la cuenta es de un administrador, avisa de inmediato a tu responsable de TI o a tu proveedor de confianza."
+    },
+    {
+      "q": "¿Con esto ya estoy protegido contra ransomware?",
+      "a": "No. Workspace es solo una parte de tu superficie de ataque. El ransomware suele entrar por correo, por escritorio remoto abierto a internet o por un proveedor comprometido. Necesitas también respaldos probados, control de accesos en servidores y revisión de tu red. Puedes empezar por entender cómo entra en ransomware en pymes mexicanas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Workspace Admin Help: Turn on 2-Step Verification",
+      "url": "https://support.google.com/a/answer/9176657"
+    },
+    {
+      "title": "Google Workspace Admin Help: Set up SPF, DKIM, and DMARC",
+      "url": "https://support.google.com/a/answer/33786"
+    },
+    {
+      "title": "Google Workspace Admin Help: Manage external sharing for Drive",
+      "url": "https://support.google.com/a/answer/60781"
+    },
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
