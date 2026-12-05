@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "dominios-parecidos-suplantacion-de-marca-pyme",
+  "pair": null,
+  "topic": "Dominios parecidos al tuyo: cómo detectarlos y qué hacer si alguien suplanta tu marca",
+  "title": "Dominios parecidos al tuyo: detecta y actúa",
+  "h1": "Dominios parecidos al tuyo: cómo detectarlos y qué hacer si alguien suplanta tu marca",
+  "description": "Aprende a detectar dominios parecidos al tuyo que suplantan tu marca, cómo revisarlos y qué pasos seguir ante el registrador, el hosting y las autoridades.",
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "category": "Seguridad para pymes",
+  "readingMinutes": 7,
+  "intro": "<p>Alguien registró <strong>tuempresa-mx.com</strong> o <strong>tuernpresa.com</strong> y desde ahí manda correos a tus clientes, pone una tienda falsa o pide pagos con otra CLABE. Eso es <em>typosquatting</em> o suplantación de marca con dominios parecidos, y en una pyme mexicana pasa más de lo que crees porque registrar un dominio cuesta poco y nadie lo revisa.</p><p>La buena noticia: se puede detectar con revisión manual y hay una ruta clara de acción. Aquí tienes el cómo, sin tecnicismos innecesarios y con pasos que puedes delegar a tu proveedor de TI o hacer tú mismo esta semana.</p>",
+  "sections": [
+    {
+      "h2": "Qué es un dominio parecido y por qué te debería importar",
+      "html": "<p>Un dominio parecido es cualquier nombre que se confunde con el tuyo: cambia una letra (<em>tuempresa</em> vs <em>tuernpresa</em>), cambia la extensión (<em>.com</em> por <em>.mx</em>, <em>.net</em>, <em>.shop</em>), agrega palabras (<em>tuempresa-pagos.com</em>, <em>tuempresa-soporte.net</em>) o usa guiones (<em>tu-empresa.com</em>). También entran los dominios con errores de tecleo y los que imitan tu marca en otro idioma.</p><p>El riesgo no es solo que te copien la página. Con un dominio parecido se puede:</p><ul><li>Mandar correos que <strong>parecen tuyos</strong> a clientes, proveedores o al SAT.</li><li>Montar una tienda falsa y cobrar con pasarelas de pago reales.</li><li>Pedir cambios de datos bancarios usando tu nombre (fraude de la factura con otra CLABE).</li><li>Alojar formularios que roban contraseñas de tus clientes.</li><li>Dañar tu marca y tu posicionamiento en Google.</li></ul><p>Si tu dominio principal no tiene SPF, DKIM y DMARC bien configurados, es más fácil que alguien mande correo a tu nombre. Revisa esa base primero en <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">cómo configurar SPF, DKIM y DMARC en tu dominio paso a paso</a>.</p>"
+    },
+    {
+      "h2": "Cómo detectar dominios parecidos a tu marca (revisión manual)",
+      "html": "<p>No necesitas herramientas caras para empezar. Haz esta lista una vez al mes y guarda los resultados en una hoja de cálculo.</p><ol><li><strong>Haz una lista de variantes.</strong> Escribe tu dominio y genera a mano 20 a 30 variantes: sin una vocal, con doble letra, con guion, con <em>-mx</em>, <em>-pagos</em>, <em>-soporte</em>, <em>-facturacion</em>, <em>-envios</em>, y con extensiones <em>.com</em>, <em>.mx</em>, <em>.net</em>, <em>.shop</em>, <em>.store</em>, <em>.online</em>.</li><li><strong>Consulta cada variante en un registrador.</strong> En cualquier registrador (por ejemplo, el panel de tu proveedor de dominios) busca el nombre y revisa si está libre u ocupado. Si está ocupado, anota la fecha y quién es el <em>registrante</em> si es público.</li><li><strong>Revisa el WHOIS/RDAP.</strong> Usa la consulta RDAP oficial del registrador o de la autoridad de tu extensión. Si los datos están ocultos por privacidad, no es delito: solo anota que existe.</li><li><strong>Abre el sitio con cuidado.</strong> Entra desde una computadora sin sesiones abiertas, no descargues nada y no pongas datos. Solo mira si copia tu logo, tus textos o tus datos de contacto.</li><li><strong>Busca en Google.</strong> Busca <em>\"tu marca\"</em> entre comillas y revisa resultados raros. También busca tu marca + <em>pagos</em>, + <em>factura</em>, + <em>soporte</em>.</li><li><strong>Revisa correos sospechosos.</strong> Pide a tu equipo que reenvíe a un buzón único cualquier correo que diga ser tuyo y no venga de tu dominio real. Ahí verás los dominios parecidos en acción.</li><li><strong>Activa alertas de marca.</strong> Google Alerts con tu marca y con variantes te avisa cuando aparecen menciones nuevas. Es gratis y toma 5 minutos.</li></ol><p>Si quieres reforzar la parte de correo, revisa también <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">phishing con IA: cómo reconocer correos y mensajes falsos</a>.</p>"
+    },
+    {
+      "h2": "Señales de que un dominio parecido ya te está suplantando",
+      "html": "<p>No todos los dominios parecidos son un ataque: a veces son competidores, revendedores o gente que solo registró el nombre. Estas señales indican que sí hay suplantación:</p><ul><li>El sitio <strong>usa tu logo, tus fotos o tus textos</strong> sin autorización.</li><li>Pide datos personales, contraseñas o pagos a nombre de tu empresa.</li><li>Manda correos con tu firma, tu dirección o tus teléfonos.</li><li>Publica ofertas que tú no lanzaste y recibes llamadas de clientes confundidos.</li><li>Aparece en anuncios pagados con tu marca (brand bidding).</li><li>Usa formularios que envían a un correo que no es tuyo.</li></ul><p>Documenta todo: capturas de pantalla con fecha y hora, URL completa, correos recibidos con encabezados, y nombres de clientes que reportaron el contacto. Ese expediente te sirve para el registrador, el hosting y, si aplica, para una denuncia.</p>"
+    },
+    {
+      "h2": "Qué hacer paso a paso si ya detectaste suplantación",
+      "html": "<p>Actúa en este orden. No empieces por el abogado; empieza por cortar el canal.</p><ol><li><strong>No respondas al dominio falso.</strong> No escribas al correo del atacante ni llenes sus formularios. Solo guarda evidencia.</li><li><strong>Avisa a tus clientes.</strong> Publica un aviso corto en tu sitio y redes: cuál es tu dominio oficial, qué correos usas y a dónde reportar. Manda un correo a tu base con el mismo mensaje.</li><li><strong>Refuerza tu correo.</strong> Verifica SPF, DKIM y DMARC en modo de rechazo cuando ya tengas confianza en tu configuración. Eso reduce el correo falsificado con tu dominio real, aunque no bloquea el dominio parecido.</li><li><strong>Reporta al registrador.</strong> Busca el abuso del registrador del dominio falso (casi todos tienen un correo de <em>abuse</em>) y manda el expediente: capturas, URL, explicación de tu marca y prueba de que el contenido te imita.</li><li><strong>Reporta al hosting.</strong> Si el sitio está alojado en un proveedor identificable, manda el mismo expediente a su correo de abuso. Muchos bajan el sitio si hay imitación de marca clara.</li><li><strong>Reporta a Google y a los navegadores.</strong> Usa los formularios oficiales de reporte de phishing de Google y de <em>Safe Browsing</em>. Si hay anuncios con tu marca, repórtalos en el centro de ayuda de Google Ads.</li><li><strong>Reporta a las plataformas.</strong> Si el dominio falso se usa en redes sociales, reporta el perfil o el enlace en cada plataforma.</li><li><strong>Considera la vía legal y la denuncia.</strong> En México puedes acudir a la Procuraduría Federal del Consumidor si hay afectación a consumidores y a la autoridad de protección de datos si se usaron datos personales. Para delitos informáticos, la Fiscalía de tu estado o la Fiscalía General de la República. Guarda el expediente completo.</li><li><strong>Si hay clientes afectados, activa tu plan de respuesta.</strong> Cambia contraseñas, revisa accesos y revisa si se filtraron datos. Aquí te sirve <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron y qué hacer</a>.</li></ol><p>Si el ataque incluyó acceso a tus sistemas, no lo manejes solo: revisa <a href=\"/servicios/respuesta-a-incidentes/\">respuesta a incidentes</a>.</p>"
+    },
+    {
+      "h2": "Cómo proteger tu marca antes de que pase",
+      "html": "<p>La mejor defensa es que el dominio parecido no exista o que no sirva. Estas acciones son baratas y se hacen una vez:</p><ul><li><strong>Registra las variantes importantes.</strong> Al menos <em>.com</em> y <em>.mx</em>, y las variantes con guion y con <em>-mx</em>. No necesitas registrar 50; registra las que un cliente escribiría por error.</li><li><strong>Usa un solo dominio oficial para correo.</strong> Define por escrito qué correos existen y prohíbe usar dominios parecidos para comunicación con clientes.</li><li><strong>Configura DMARC con política de rechazo.</strong> Es la forma más efectiva de que nadie mande correo con tu dominio real. La guía está en <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">SPF, DKIM y DMARC paso a paso</a>.</li><li><strong>Capacita a tu equipo.</strong> Que todos sepan cuál es el dominio oficial y que reporten correos raros. Revisa <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">verificación en dos pasos: dónde activarla primero en una pyme</a>.</li><li><strong>Revisa tu marca en el IMPI.</strong> Si tu marca es importante, considera registrarla. Un registro facilita reclamar ante registradores y plataformas.</li><li><strong>Monitorea cada mes.</strong> La detección temprana es la diferencia entre un correo raro y un cliente estafado.</li></ul><p>Si vendes en línea, suma la revisión de tu tienda: <a href=\"/blog/checklist-seguridad-tienda-en-linea-shopify-woocommerce/\">checklist de seguridad para tu tienda en línea en Shopify o WooCommerce</a>.</p>"
+    },
+    {
+      "h2": "Errores comunes que te hacen perder tiempo",
+      "html": "<ul><li><strong>Escribirle al atacante.</strong> Solo le confirmas que diste con él y le das datos.</li><li><strong>Reportar sin evidencia.</strong> Los registradores y hostings responden mejor con capturas, URL y fechas.</li><li><strong>Confundir dominio parecido con hackeo.</strong> Si no entraron a tus sistemas, no hay incidente interno; es suplantación de marca.</li><li><strong>Ignorar el correo.</strong> Muchas veces el dominio parecido solo se usa para mandar correos; el sitio puede estar vacío.</li><li><strong>No avisar a clientes.</strong> El silencio hace que tus clientes confíen en el dominio falso.</li></ul><p>Si no sabes si tu servidor o tu correo están bien configurados, revisa <a href=\"/blog/como-saber-si-tu-servidor-esta-expuesto/\">cómo saber si tu servidor o VPS está expuesto a internet</a> y <a href=\"/servicios/proteccion-de-correo-y-phishing/\">protección de correo y phishing</a>.</p>"
+    },
+    {
+      "h2": "Cómo encaja la vigilancia continua en esto",
+      "html": "<p>Detectar un dominio parecido una vez es fácil. Lo difícil es que alguien lo esté revisando cada semana mientras tú atiendes el negocio. La vigilancia continua con IA revisa señales de tu dominio, tu correo y tu exposición, y te avisa cuando aparece algo nuevo: un dominio parecido, un correo que no cuadra, un cambio raro en tu configuración.</p><p>No sustituye tu criterio ni tu plan de respuesta: lo alimenta. Si quieres ver cómo se compara con un pentest tradicional, revisa <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>. Y si quieres el panorama completo de lo que hacemos, entra a <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo reclamar un dominio parecido que ya registró otra persona?",
+      "a": "No siempre. Si el dominio no imita tu marca registrada ni se usa para engañar, es difícil recuperarlo. Si hay imitación de marca, suplantación o phishing, puedes reportar al registrador y al hosting con evidencia, y acudir a las autoridades. Tener tu marca registrada en el IMPI ayuda, pero no garantiza la recuperación."
+    },
+    {
+      "q": "¿Cuánto tarda en bajar un sitio falso?",
+      "a": "No hay un plazo garantizado. Depende del registrador, del hosting y de la calidad de la evidencia que mandes. Algunos responden en días y otros no responden. Por eso conviene reportar en paralelo al registrador, al hosting, a Google y a las plataformas donde se difunda."
+    },
+    {
+      "q": "¿Debo registrar todas las variantes de mi dominio?",
+      "a": "No todas. Registra las que un cliente escribiría por error y las que un atacante usaría para engañar: el .com y el .mx, las versiones con guion y las que agregan palabras como pagos, facturación o soporte. Registrar 50 variantes no es necesario y cuesta dinero cada año."
+    },
+    {
+      "q": "¿Esto es lo mismo que un hackeo?",
+      "a": "No. Un dominio parecido es suplantación de marca: alguien usa un nombre similar al tuyo para engañar. Un hackeo implica que entraron a tus sistemas. Pueden ocurrir juntos, pero se atienden distinto: la suplantación se reporta al registrador y al hosting; el hackeo requiere respuesta a incidentes, cambio de contraseñas y revisión de accesos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IC3 — Internet Crime Complaint Center (FBI)",
+      "url": "https://www.ic3.gov/"
+    },
+    {
+      "title": "CISA — Cybersecurity and Infrastructure Security Agency",
+      "url": "https://www.cisa.gov/"
+    },
+    {
+      "title": "FTC — Consumer Advice: Phishing",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
