@@ -1,0 +1,86 @@
+{
+  "lang": "en",
+  "slug": "one-page-incident-response-plan-small-business",
+  "pair": null,
+  "topic": "A one-page incident response plan for small businesses: template and steps",
+  "title": "A One-Page Incident Response Plan for Small Business",
+  "h1": "A one-page incident response plan for small businesses: template and steps",
+  "description": "Build a one-page incident response plan your team can actually use. Step-by-step template, roles, contacts, and first-hour actions for small businesses.",
+  "date": "2026-12-06",
+  "updated": "2026-12-06",
+  "category": "Incident Response",
+  "readingMinutes": 6,
+  "intro": "<p>When a laptop is stolen, an inbox starts sending invoices nobody wrote, or a server starts encrypting files, most small businesses lose the first hour to confusion. People ask who to call, whether to unplug the machine, and whether this is \"really\" an incident. A one-page incident response plan removes that hesitation. It is not a binder that sits on a shelf. It is a single sheet that tells anyone in your company what to do in the first 60 minutes, who decides, and who calls whom.</p><p>This article gives you a practical template and the steps to fill it in. It takes about an hour to write and it is the difference between a bad day and a bad quarter. If you want context on why speed matters, see our breakdown of <a href=\"/en/blog/cost-of-a-cybersecurity-incident-small-business/\">what a cybersecurity incident really costs a small business</a>.</p>",
+  "sections": [
+    {
+      "h2": "Why one page beats a 40-page binder",
+      "html": "<p>A plan nobody reads is not a plan. Small teams need something short enough to keep at the front desk, in the shared drive, and printed near the router closet. One page forces you to decide the essentials: what counts as an incident, who leads, what to preserve, and who to notify.</p><p>Keep the plan operational. It should answer four questions in under a minute:</p><ul><li>Is this an incident?</li><li>Who is in charge right now?</li><li>What do we do first, and what must we not do?</li><li>Who do we call, in what order?</li></ul><p>Everything else — forensics, legal review, customer communication — can follow. The one-pager buys you the time to do those things properly.</p>"
+    },
+    {
+      "h2": "Step 1: Define what counts as an incident",
+      "html": "<p>Write a short list of triggers so nobody has to guess. Adapt these to your business:</p><ul><li>Ransomware note, files renamed or encrypted, or a server that suddenly refuses logins.</li><li>A mailbox sending messages you did not write, or rules you did not create (see <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">business email compromise and invoice fraud</a>).</li><li>Lost or stolen device with email, banking, or customer data on it.</li><li>Unexpected password reset emails, MFA prompts you did not trigger, or a locked-out admin account.</li><li>A vendor, bank, or customer telling you they received a suspicious email or payment request from your domain.</li><li>A public defacement, a fake login page using your brand, or a look-alike domain (see <a href=\"/en/blog/look-alike-domains-detect-impersonation/\">look-alike domains</a>).</li></ul><p>Also write what is <em>not</em> an incident: a single spam email, a phishing attempt that was reported and deleted without clicks, a routine password reset. This keeps the plan credible.</p>"
+    },
+    {
+      "h2": "Step 2: Assign three roles, not a committee",
+      "html": "<p>You need three named people and one backup each. Titles matter less than clarity.</p><ol><li><strong>Incident lead.</strong> Makes the call, approves disconnecting systems, and owns the timeline. Usually the owner, GM, or IT lead. This person says \"we are in incident mode\" and everyone else stops debating.</li><li><strong>Technical handler.</strong> Your IT provider, MSP, or internal admin. Preserves evidence, contains the issue, and documents actions with timestamps.</li><li><strong>Communicator.</strong> Handles staff questions, customer and vendor messages, and any required notifications. Drafts statements; does not improvise them.</li></ol><p>Write their names, mobile numbers, and backup contacts directly on the page. Include your insurance broker, legal counsel, bank fraud line, and your monitoring or IT provider. If you use an MSP, review <a href=\"/en/blog/what-to-ask-before-hiring-a-managed-it-provider-msp/\">what to ask before hiring a managed IT provider</a> so the escalation path is in writing.</p>"
+    },
+    {
+      "h2": "Step 3: Write the first-hour checklist",
+      "html": "<p>This is the heart of the page. Keep it to numbered actions anyone can follow.</p><ol><li><strong>Stop and note the time.</strong> Write down what you saw, when, and on which device or account. Screenshot error messages and email headers before deleting anything.</li><li><strong>Do not power off or wipe.</strong> Pulling the plug can destroy evidence in memory. Disconnect from the network instead if instructed by the technical handler.</li><li><strong>Contain the obvious.</strong> Disable the affected account, revoke active sessions, reset the password from a clean device, and turn on MFA if it is missing. See <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a>.</li><li><strong>Check the money path.</strong> Call your bank if any payment, wire, or payroll details may have changed. Do not email — call the number on your card or statement.</li><li><strong>Preserve evidence.</strong> Keep the device, export relevant mailbox rules and login logs, and save copies of suspicious messages with full headers.</li><li><strong>Notify the incident lead.</strong> One call, then follow the contact list in order.</li><li><strong>Brief staff.</strong> A short message: what happened, what to do, what not to do, and where to send questions. Warn them about follow-up phishing.</li><li><strong>Start a timeline.</strong> One shared document. Every action gets a time, a person, and a result.</li></ol><p>Add a short \"never do this\" list: never pay a ransom without the incident lead and counsel; never negotiate with the attacker over email; never delete the compromised mailbox; never post details publicly before the communicator approves.</p>"
+    },
+    {
+      "h2": "Step 4: Prepare the contacts and evidence page",
+      "html": "<p>Half of your one-pager should be contacts and references. Fill in:</p><ul><li>Incident lead, technical handler, communicator, and backups — with mobile numbers.</li><li>IT provider or MSP escalation line; monitoring provider contact.</li><li>Cyber insurance carrier and policy number; broker phone.</li><li>Bank fraud department and your relationship manager.</li><li>Legal counsel, and a note to involve them early if customer data or payments are involved.</li><li>Key vendors: email, hosting, e-commerce platform, payment processor.</li><li>Where backups live and who can restore them. Test this before you need it — see <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups for small businesses</a>.</li></ul><p>Keep a sealed copy offline. If your network is compromised, a plan stored only in the shared drive may be unreachable. Print it, put it in a folder, and give a copy to the incident lead.</p>"
+    },
+    {
+      "h2": "Step 5: Decide notifications before you need them",
+      "html": "<p>Notification rules vary by industry, state, and data type, so do not guess. Write down who decides and who to ask.</p><ul><li>Identify your legal and regulatory obligations with counsel. If you handle health data, review the <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">FTC Safeguards Rule in plain English</a> and confirm current requirements on official sites.</li><li>Decide who speaks to customers and in what channel. Prepare two short templates: an initial holding statement and a follow-up.</li><li>List who must be told internally, and in what order.</li><li>Record the decision and the reasoning in the timeline.</li></ul><p>For official guidance, use <a href=\"https://www.cisa.gov/\" target=\"_blank\" rel=\"noopener\">CISA</a> and <a href=\"https://www.nist.gov/\" target=\"_blank\" rel=\"noopener\">NIST</a>. Report fraud and impersonation to the <a href=\"https://www.ic3.gov/\" target=\"_blank\" rel=\"noopener\">FBI IC3</a> and the <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener\">FTC</a>.</p>"
+    },
+    {
+      "h2": "Step 6: Test it twice a year and fix what breaks",
+      "html": "<p>A plan that has never been read aloud will fail. Put two dates on the calendar each year.</p><ol><li><strong>Tabletop, 30 minutes.</strong> Pick a scenario — stolen laptop, fake invoice from the CEO, ransomware on the file server. Walk through the first-hour checklist out loud. Note where people hesitate.</li><li><strong>Contact check.</strong> Call every number on the page. Confirm the bank fraud line, insurance broker, and IT escalation still work.</li><li><strong>Restore test.</strong> Restore one file and one mailbox from backup and record how long it took.</li><li><strong>Update the page.</strong> New staff, new vendors, new tools — the one-pager changes with them. Keep a version date at the bottom.</li></ol><p>If your team cannot answer \"who leads\" without looking, the plan is not finished.</p>"
+    },
+    {
+      "h2": "Where continuous monitoring fits",
+      "html": "<p>A one-page plan handles the moment something goes wrong. It cannot tell you that an admin account was added at 2 a.m., that a new mailbox rule forwards invoices to an outside address, or that a server port opened to the internet last week. Those signals show up before the incident does — if someone is watching.</p><p>That is the gap continuous monitoring fills. It gives the incident lead something better than a hunch: a record of what changed and when. You can compare approaches in <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. pentest</a>, review <a href=\"/en/services/incident-response/\">incident response support</a>, or see <a href=\"/en/pricing/\">plans and pricing</a>. Start with the one-pager this week. Then make sure the alerts that feed it are actually being read.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long should a one-page incident response plan be?",
+      "a": "One printed page, front and back at most. It should contain incident triggers, three named roles with backups, a first-hour checklist, a contact list, and notification decision rules. Longer documents get filed and forgotten."
+    },
+    {
+      "q": "Do small businesses really need a formal incident response plan?",
+      "a": "Yes. Even a five-person company needs to know who leads, what to preserve, and who to call. Regulators, insurers, and larger customers increasingly ask for one, and having it shortens the time between noticing a problem and containing it."
+    },
+    {
+      "q": "Should we pay a ransom if we get hit?",
+      "a": "That is a decision for the incident lead with legal counsel and your insurer, not a front-line employee. Paying does not guarantee recovery and may carry legal or sanctions considerations. Your plan should say clearly that no one negotiates or pays without approval."
+    },
+    {
+      "q": "What is the first thing to do when we suspect a breach?",
+      "a": "Note the time and what you saw, avoid powering off or wiping devices, and call the incident lead. Then follow the first-hour checklist: contain accounts, check the money path by phone, and preserve evidence with timestamps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA — Incident and Vulnerability Response",
+      "url": "https://www.cisa.gov/"
+    },
+    {
+      "title": "NIST — Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "title": "FBI Internet Crime Complaint Center (IC3)",
+      "url": "https://www.ic3.gov/"
+    },
+    {
+      "title": "FTC — Report Fraud",
+      "url": "https://reportfraud.ftc.gov/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
