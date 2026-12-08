@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "que-hacer-si-te-hackearon-facebook-instagram-negocio",
+  "pair": null,
+  "topic": "Qué hacer si te hackearon la página de Facebook o Instagram del negocio",
+  "title": "Te hackearon Facebook o Instagram: qué hacer hoy",
+  "h1": "Qué hacer si te hackearon la página de Facebook o Instagram del negocio",
+  "description": "Guía paso a paso para recuperar tu página de Facebook o Instagram hackeada: reportar a Meta, asegurar el correo, revisar anuncios y evitar que vuelva a pasar.",
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "category": "Respuesta a incidentes",
+  "readingMinutes": 6,
+  "intro": "<p>Son las 9 de la mañana y tu página de Facebook amaneció publicando cosas que tú no escribiste. O peor: ya no eres administrador de tu propia cuenta de Instagram y el correo de recuperación es uno que no reconoces. No entres en pánico y no empieces a crear cuentas nuevas a lo loco: cada minuto cuenta, pero el orden en que hagas las cosas define si recuperas el acceso o pierdes el historial, los seguidores y el dinero que tengas en anuncios.</p><p>Esta guía es para dueños y gerentes de pymes, no para expertos en ciberseguridad. Son los pasos concretos que debes ejecutar hoy, en orden, y lo que tienes que revisar después para que no vuelva a pasar. Si además del Facebook o Instagram te tumbaron el WhatsApp Business, revisa también <a href=\"/blog/whatsapp-business-hackeado-que-revisar/\">qué revisar cuando te hackean el WhatsApp Business o la cuenta de Meta</a>.</p>",
+  "sections": [
+    {
+      "h2": "Primero: confirma qué te hackearon exactamente",
+      "html": "<p>No es lo mismo que te roben la cuenta personal con la que administras, a que te expulsen de la página del negocio, a que solo hayan publicado algo falso. Antes de tocar botones, identifica el escenario:</p><ul><li><strong>Perdiste el acceso a tu cuenta personal de Facebook o Instagram.</strong> Cambiaron contraseña, correo o teléfono. Es el caso más común y el más urgente.</li><li><strong>Sigues entrando, pero ya no eres administrador de la página.</strong> Alguien con acceso te degradó o te sacó. Revisa en la página: Configuración &gt; Acceso a la página.</li><li><strong>Sigues siendo administrador, pero hay usuarios, roles o apps que no reconoces.</strong> Puede que aún no te hayan sacado, pero ya estén dentro.</li><li><strong>La cuenta está bien, pero publicaron contenido, cambiaron la foto o mandaron mensajes a tus clientes.</strong> Puede ser una sesión abierta o una app conectada con permisos.</li></ul><p>Anota en un papel la hora en que lo detectaste y qué viste. Te va a servir para los reportes y para explicarle a tu equipo qué pasó.</p>"
+    },
+    {
+      "h2": "Paso a paso para recuperar el acceso",
+      "html": "<p>Meta tiene flujos oficiales de recuperación. Úsalos, no caigas en servicios que prometen \"recuperar tu cuenta en 24 horas\" por WhatsApp: casi siempre son estafas.</p><ol><li><strong>Entra al centro de ayuda oficial de Meta</strong> y busca \"Mi cuenta de Facebook fue hackeada\" o \"Mi cuenta de Instagram fue hackeada\". Ahí está el formulario de cuenta comprometida. Si no puedes iniciar sesión, usa la opción \"¿Olvidaste tu contraseña?\" con el correo o teléfono original.</li><li><strong>Si cambiaron el correo o el teléfono</strong>, el flujo te pedirá identificación. Ten a la mano una identificación oficial y paciencia: la revisión puede tardar días.</li><li><strong>Si aún tienes sesión abierta en algún dispositivo</strong> (tu celular, la computadora de la oficina), no cierres sesión. Desde ahí ve a Configuración &gt; Seguridad e inicio de sesión &gt; Dónde iniciaste sesión y cierra todas las sesiones que no reconozcas. Cambia la contraseña inmediatamente.</li><li><strong>Si te sacaron de la página pero conservas tu cuenta</strong>, pide a otro administrador de confianza que te vuelva a agregar. Si no hay otro administrador legítimo, usa el reporte de \"página comprometida\" en el centro de ayuda.</li><li><strong>Reporta el contenido falso</strong> (publicaciones, anuncios, mensajes) como suplantación de identidad desde la misma plataforma, para que quede el registro.</li><li><strong>Documenta todo:</strong> capturas de pantalla con fecha, correos de Meta, folios de reporte. Si después hay fraude a clientes, ese expediente te sirve.</li></ol><p>Mientras recuperas el acceso, avisa a tus clientes por otro canal (tu sitio web, correo, WhatsApp si aún lo tienes) que la cuenta está comprometida y que no hagan caso a mensajes que pidan datos o pagos.</p>"
+    },
+    {
+      "h2": "Asegura la puerta de entrada: correo, contraseñas y 2FA",
+      "html": "<p>En la mayoría de estos hackeos la cuenta de Facebook o Instagram no fue \"hackeada\" por magia: entraron porque tenían acceso al correo asociado, porque la contraseña se reutilizaba en otro sitio filtrado, o porque alguien aceptó un inicio de sesión desde un dispositivo ajeno. Cierra esas puertas:</p><ul><li><strong>Cambia la contraseña del correo asociado</strong> a la cuenta de Meta. Si usas el correo de la empresa, cambia también la de ese buzón y revisa sus reglas de reenvío automático: los atacantes suelen dejar una regla que manda copia de todo a su dirección.</li><li><strong>Activa verificación en dos pasos</strong> en el correo, en Facebook, en Instagram y en el administrador de negocios (Business Manager). Prioriza estos accesos antes que cualquier otra cuenta; lo explicamos en <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">verificación en dos pasos: dónde activarla primero en una pyme</a>.</li><li><strong>Usa contraseñas distintas</strong> para cada servicio. Si tu contraseña de Facebook es la misma del banco o del SAT, cámbiala hoy en todos lados.</li><li><strong>Revisa si tus contraseñas ya circulan</strong> en filtraciones conocidas con <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</li><li><strong>Revisa las apps conectadas</strong> a tu cuenta de Facebook e Instagram y elimina las que no reconozcas. Ahí suelen esconderse los accesos que sobreviven al cambio de contraseña.</li></ul>"
+    },
+    {
+      "h2": "Revisa el daño: anuncios, métodos de pago y mensajes",
+      "html": "<p>Recuperar la cuenta es la mitad. La otra mitad es ver qué hicieron con ella mientras la tuvieron:</p><ul><li><strong>Administrador de anuncios:</strong> revisa campañas activas, métodos de pago agregados y gasto de los últimos días. Si ves cargos que no hiciste, reporta el cargo con tu banco y con Meta.</li><li><strong>Métodos de pago y datos fiscales:</strong> elimina tarjetas o cuentas que no reconozcas y revisa que la información fiscal siga siendo la tuya.</li><li><strong>Mensajes enviados:</strong> revisa la bandeja de mensajes de la página y de Instagram. Es común que usen tu cuenta para pedir dinero a tus contactos con la excusa de \"una promoción\" o \"un préstamo\".</li><li><strong>Publicaciones y perfil:</strong> revisa publicaciones, historias, foto de perfil, enlaces del sitio web y el nombre de usuario. A veces cambian el enlace de la bio para mandar a un sitio falso.</li><li><strong>Roles y socios:</strong> en Business Manager revisa personas, socios y activos asignados. Quita cualquier acceso que no reconozcas.</li></ul><p>Si además usan tu marca para mandar correos o crear dominios parecidos, revisa <a href=\"/blog/dominios-parecidos-suplantacion-de-marca-pyme/\">dominios parecidos al tuyo: cómo detectarlos y qué hacer si alguien suplanta tu marca</a>.</p>"
+    },
+    {
+      "h2": "Protege a tus clientes del fraude que sigue",
+      "html": "<p>Cuando hackean una cuenta de negocio, lo que viene casi siempre es fraude dirigido a tus clientes: mensajes pidiendo transferencias, promociones falsas, o incluso el fraude de la factura con otra CLABE. Actúa rápido:</p><ol><li>Publica un aviso claro en todos tus canales: qué pasó, desde cuándo, y qué no debes hacer (no deposites, no compartas datos).</li><li>Si detectas mensajes pidiendo pagos a nombre de tu negocio, guarda capturas y avisa a tus clientes por correo o por tu sitio web.</li><li>Si alguien ya depositó a una cuenta que no es tuya, oriéntalo a denunciar ante su banco y, si aplica, ante la autoridad correspondiente. Guarda toda la evidencia.</li><li>Refuerza la comunicación de pagos: deja claro en tu sitio y en tus redes cuáles son tus únicos datos bancarios y canales oficiales.</li></ol><p>Si el ataque incluyó correos falsos a nombre de tu dominio, revisa <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">cómo configurar SPF, DKIM y DMARC en tu dominio paso a paso</a> para que nadie mande correos a tu nombre.</p>"
+    },
+    {
+      "h2": "Lo que hay que revisar después para que no se repita",
+      "html": "<p>Recuperar la cuenta no es el final. Estos son los puntos que conviene dejar cerrados en la semana:</p><ul><li><strong>Al menos dos administradores reales</strong> en la página y en Business Manager, con cuentas personales verificadas y 2FA activo.</li><li><strong>Correo corporativo con 2FA</strong> y sin reglas de reenvío raras. Si usas Google Workspace o Microsoft 365, aplica lo básico de <a href=\"/blog/google-workspace-pymes-checklist-seguridad/\">esta checklist de seguridad para Google Workspace</a> o de <a href=\"/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/\">estas configuraciones de Microsoft 365 que casi nadie activa</a>.</li><li><strong>Contraseñas únicas</strong> guardadas en un gestor de contraseñas, no en un archivo de Excel ni en el chat del equipo.</li><li><strong>Revisión mensual</strong> de accesos, apps conectadas y métodos de pago en Meta.</li><li><strong>Procedimiento escrito</strong> de qué hacer si vuelve a pasar: quién reporta, quién avisa a clientes, quién habla con el banco.</li></ul><p>Si el hackeo llegó por un correo de phishing, vale la pena entender cómo reconocerlos ahora que la IA los hace casi perfectos: <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">phishing con IA: cómo reconocer correos y mensajes falsos que ya no tienen faltas de ortografía</a>.</p>"
+    },
+    {
+      "h2": "Cómo detectarlo antes de que te tumben la cuenta",
+      "html": "<p>El patrón se repite: alguien entra, prueba, y si nadie lo nota, toma el control. La diferencia entre una pyme que pierde su página y una que solo recibe un susto suele ser la velocidad con la que alguien detecta una sesión extraña, un cambio de correo de recuperación o un usuario nuevo en Business Manager.</p><p>Eso es justo lo que hacemos en <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a>: vigilancia continua de tus accesos, correo, servidores y presencia digital, con alertas cuando algo se sale de lo normal, sin necesidad de contratar un pentest caro cada año. Si ya te pasó y necesitas ayuda para cerrar el incidente, revisa <a href=\"/servicios/respuesta-a-incidentes/\">respuesta a incidentes</a>. Y si quieres entender por qué la vigilancia continua tiene más sentido para una pyme que una auditoría puntual, lee <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>. Los planes y precios están en <a href=\"/planes/\">/planes/</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Meta cobra por recuperar mi cuenta de Facebook o Instagram?",
+      "a": "No. Los procesos de recuperación de cuenta comprometida en el centro de ayuda de Meta son gratuitos. Cualquier persona o servicio que te pida dinero por WhatsApp o redes para \"recuperar tu cuenta\" es casi siempre una estafa. Usa solo los canales oficiales de Meta."
+    },
+    {
+      "q": "¿Cuánto tarda Meta en devolverme la cuenta?",
+      "a": "Depende del caso y de si puedes comprobar identidad. Puede resolverse en horas si tienes sesión abierta y cambias la contraseña a tiempo, o tardar varios días si necesitas revisión con identificación oficial. Mientras esperas, avisa a tus clientes por otros canales y documenta todo con capturas y folios."
+    },
+    {
+      "q": "¿Debo crear una página nueva mientras recupero la anterior?",
+      "a": "No de inmediato. Crear una página nueva con el mismo nombre puede confundir a tus clientes y complicar la recuperación. Primero agota el reporte de cuenta y página comprometida en Meta. Si tras el proceso oficial no hay solución, entonces evalúa una página nueva y comunícalo claramente."
+    },
+    {
+      "q": "¿Qué hago si usaron mi cuenta para estafar a clientes?",
+      "a": "Guarda capturas de los mensajes y publicaciones, avisa a tus clientes por tus canales oficiales, y orienta a quien haya depositado a reportar con su banco. Conserva toda la evidencia: fechas, montos, cuentas y conversaciones. Si el fraude involucra datos personales de clientes, revisa tus obligaciones bajo la LFPDPPP."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Centro de ayuda de Meta: cuenta de Facebook hackeada",
+      "url": "https://www.facebook.com/help/2030381540288144"
+    },
+    {
+      "title": "Centro de ayuda de Instagram: cuenta hackeada",
+      "url": "https://help.instagram.com/149494825257596"
+    },
+    {
+      "title": "CISA: reconocer y reportar phishing",
+      "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
