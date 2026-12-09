@@ -1,0 +1,70 @@
+{
+  "lang": "en",
+  "slug": "it-provider-vs-security-team-small-business",
+  "pair": null,
+  "topic": "Your IT provider is not your security team: how to work with both",
+  "title": "Your IT Provider Is Not Your Security Team",
+  "h1": "Your IT provider is not your security team: how to work with both",
+  "description": "Your MSP keeps systems running; security keeps attackers out. Learn how to split responsibilities, ask the right questions, and close the gaps between both.",
+  "date": "2026-12-08",
+  "updated": "2026-12-08",
+  "category": "Cybersecurity",
+  "readingMinutes": 7,
+  "intro": "<p>Most small businesses have one person or company they call when technology breaks. That same provider often gets handed the vague instruction to \"handle security too.\" It is an understandable shortcut, and it is also where a lot of risk hides.</p><p>An IT provider and a security function are not the same job. One keeps the business running. The other assumes someone is actively trying to break in. Both matter, and you need to know which one is doing what, in writing, before an incident forces the question.</p><p>This article explains the difference in plain terms, gives you concrete steps to divide the work, and shows where the handoffs usually fail.</p>",
+  "sections": [
+    {
+      "h2": "The two jobs are different, and that is fine",
+      "html": "<p>Your IT provider (often called an MSP, or managed service provider) is typically responsible for uptime and productivity: workstations, servers, networks, email, backups, patching, user accounts, and helpdesk tickets. That is a full workload.</p><p>Security work looks different. It asks: what is exposed to the internet right now? Which accounts have weak or reused passwords? Is anyone logging in from an unusual location at 3 a.m.? Are email authentication records in place so nobody can spoof your domain? Has a new cloud service been connected to your tenant without review?</p><p>Some MSPs do both well. Many do the first well and treat the second as a checkbox. Neither is automatically wrong, but you cannot assume. The fix is not to fire your provider. It is to define the split clearly and verify it.</p><p>If you are still selecting a provider, our guide on <a href=\"/en/blog/what-to-ask-before-hiring-a-managed-it-provider-msp/\">what to ask before hiring a managed IT provider</a> covers the contract questions that matter.</p>"
+    },
+    {
+      "h2": "Write down who owns what",
+      "html": "<p>Ambiguity is the enemy. A simple responsibility table, agreed with your provider, prevents most arguments later. Cover at least these areas:</p><ul><li><strong>Identity and access:</strong> who creates accounts, who removes them when someone leaves, who enforces multi-factor authentication, who reviews admin roles.</li><li><strong>Patching:</strong> which systems are patched, on what schedule, and who confirms it actually happened.</li><li><strong>Backups:</strong> who runs them, who tests restores, and how often. A backup nobody has restored is a hope, not a control. See <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups for small businesses</a>.</li><li><strong>Email security:</strong> SPF, DKIM, DMARC, filtering rules, and who investigates a suspicious message reported by an employee.</li><li><strong>Internet exposure:</strong> who inventories public-facing systems and remote access, and who closes what should not be open.</li><li><strong>Monitoring and alerting:</strong> who watches alerts, during which hours, and what the escalation path is.</li><li><strong>Incident response:</strong> who declares an incident, who communicates with staff and customers, who calls counsel or insurance.</li></ul><p>Put names next to each line, not department names. \"The IT team\" is not an owner.</p>"
+    },
+    {
+      "h2": "Ask your provider these questions directly",
+      "html": "<p>You do not need technical depth to ask good questions. You need to listen for specifics. Vague answers are the signal.</p><ol><li>Which security tasks are included in our current agreement, and which are billed separately?</li><li>Who reviews security alerts, and what is the response time outside business hours?</li><li>How do you detect a compromised mailbox or a new unauthorized admin account?</li><li>When did we last test a restore from backup, and can I see the result?</li><li>Do we have an inventory of everything exposed to the internet? Can I see it?</li><li>What happens, step by step, if ransomware hits a server tonight?</li><li>Are you covered by our cyber insurance requirements, and can you provide the documentation the insurer asks for?</li></ol><p>If the answer to several of these is \"we would look into it,\" that is not a failure of your provider. It is a gap you now know about, and gaps can be assigned.</p>"
+    },
+    {
+      "h2": "Where the handoffs usually break",
+      "html": "<p>Most small-business incidents do not come from a single dramatic failure. They come from a task that fell between two chairs. Common examples:</p><ul><li><strong>Offboarding:</strong> HR tells IT on Friday; the account stays active for a week. Someone with a grudge and a valid login is a serious risk.</li><li><strong>New cloud tools:</strong> a manager connects a third-party app to Microsoft 365 or Google Workspace. Nobody reviews the permissions it requested.</li><li><strong>Remote access:</strong> a vendor or employee opens remote desktop to the internet for convenience. See <a href=\"/en/blog/rdp-exposed-to-internet-ransomware-front-door/\">why exposed RDP is the ransomware front door</a>.</li><li><strong>Phishing reports:</strong> employees forward suspicious emails to a shared inbox nobody monitors.</li><li><strong>Domain and DNS:</strong> nobody owns the registrar account, so a lapsed renewal or a hijacked record goes unnoticed.</li></ul><p>Each of these is cheap to fix once someone owns it. Write the owner into the table from the previous section.</p>"
+    },
+    {
+      "h2": "Build a short, usable incident plan",
+      "html": "<p>When something goes wrong, the first thirty minutes decide how bad it gets. You do not need a fifty-page document. You need one page that answers: who do I call, in what order, and what do I not do?</p><p>At minimum, list your IT provider's emergency contact, your security contact, your insurer's incident line, legal counsel, and the person who speaks to customers. Include the instruction to preserve evidence and not to wipe and rebuild before anyone has looked. Our <a href=\"/en/blog/one-page-incident-response-plan-small-business/\">one-page incident response plan template</a> is a practical starting point, and <a href=\"/en/services/incident-response/\">incident response support</a> exists for the cases that outgrow the page.</p><p>Test the plan once a year with a tabletop exercise. One hour, a plausible scenario, and honest answers about who actually does what.</p>"
+    },
+    {
+      "h2": "Make security visible instead of assumed",
+      "html": "<p>The deepest problem with \"my IT provider handles security\" is that it is invisible. You cannot see whether it is working, so you cannot manage it. The remedy is a short, regular report you can read in five minutes: what was exposed and closed, which accounts were reviewed, which patches are outstanding, which alerts fired and how they were resolved.</p><p>That is the logic behind continuous monitoring. It is not a one-time scan or an annual pentest; it is a recurring check of what your business actually exposes, with findings you can act on and a record you can show an insurer, a client, or your own board. If you are weighing options, <a href=\"/en/monitoring-vs-pentest/\">monitoring versus pentest</a> explains when each makes sense, and our <a href=\"/en/services/cybersecurity-monitoring/\">continuous monitoring service</a> describes what the ongoing work looks like.</p><p>The goal is not to replace your IT provider. It is to give both sides a shared, factual picture of your risk, so the handoffs stop falling through.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I fire my IT provider if they do not do security?",
+      "a": "Not necessarily. Many providers are excellent at keeping systems running and can take on more security work if you ask and pay for it. The important step is to define in writing who owns each security task, then verify it. If your provider cannot or will not cover the gaps, you can add a security-focused service alongside them rather than replacing them."
+    },
+    {
+      "q": "How do I know if my provider is actually doing the security work?",
+      "a": "Ask for evidence, not assurances. Request a current inventory of internet-facing systems, the date of the last successful backup restore test, a list of accounts without multi-factor authentication, and an example of a security alert and how it was resolved. If those artifacts do not exist, the work is probably not happening consistently."
+    },
+    {
+      "q": "Is a pentest the same as continuous monitoring?",
+      "a": "No. A pentest is a point-in-time, deep test of specific systems, usually done before a major change or to satisfy a requirement. Continuous monitoring is recurring and broad: it watches what you expose and what changes over time. Most small businesses benefit from monitoring first and reserve pentests for specific moments."
+    },
+    {
+      "q": "Who is responsible if there is a breach?",
+      "a": "Responsibility depends on your contracts, your insurance, and your legal obligations, so treat this as a question for your lawyer and insurer, not a blog. Practically, the business owner remains accountable for the outcome even when tasks are delegated. That is why written ownership and a tested incident plan matter more than any single vendor relationship."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST — Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "FTC — Cybersecurity for Small Business",
+      "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
