@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "seguridad-camaras-conmutadores-dispositivos-conectados-oficinas-plantas",
+  "pair": null,
+  "topic": "Seguridad de cámaras, conmutadores y dispositivos conectados en oficinas y plantas",
+  "title": "Seguridad de cámaras y dispositivos conectados",
+  "h1": "Seguridad de cámaras, conmutadores y dispositivos conectados en oficinas y plantas",
+  "description": "Cámaras IP, conmutadores y dispositivos IoT abren puertas en tu oficina o planta. Aprende a revisarlos, segmentarlos y vigilarlos sin gastar de más.",
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 7,
+  "intro": "<p>En casi cualquier oficina o planta de México ya hay más dispositivos conectados de los que el dueño cree: cámaras IP, conmutadores (switches), access points, impresoras, control de acceso, sensores, PLC y hasta televisiones “inteligentes”. El problema es que muchos se instalan, se dejan con la contraseña de fábrica y nadie vuelve a revisarlos. Y un dispositivo olvidado es una puerta abierta a tu red.</p><p>Este artículo no es para asustarte: es para que tengas una lista concreta de qué revisar esta semana en tu negocio, sin comprar equipo caro ni contratar un pentest de miles de dólares. Si quieres el panorama completo de cómo se compara la vigilancia continua con un pentest tradicional, revisa <a href=\"/vigilancia-vs-pentest/\">esta comparación</a>.</p>",
+  "sections": [
+    {
+      "h2": "Por qué las cámaras y los conmutadores son un riesgo real",
+      "html": "<p>Una cámara IP es, literalmente, una computadora pequeña con internet. Si está mal configurada, cualquiera puede ver lo que ve ella, usar su procesador para atacar a otros o entrar a tu red por ahí. Los conmutadores administrables, por su parte, controlan el tráfico de toda la oficina: si alguien cambia su configuración o entra a su panel, puede ver y desviar información.</p><p>El riesgo no es teórico. El NIST mantiene una base pública de vulnerabilidades conocidas (NVD) donde puedes buscar el modelo exacto de tu cámara o switch: <a href=\"https://nvd.nist.gov/\" target=\"_blank\" rel=\"noopener\">nvd.nist.gov</a>. Y CISA publica avisos de seguridad de fabricantes de equipo de red y video vigilancia en <a href=\"https://www.cisa.gov/news-events/cybersecurity-advisories\" target=\"_blank\" rel=\"noopener\">cisa.gov</a>. Consultarlas antes de comprar o instalar te evita dolores de cabeza.</p><p>En plantas el riesgo sube porque los dispositivos de piso (sensores, PLC, básculas conectadas) suelen compartir red con las computadoras administrativas. Un solo equipo comprometido puede servir de puente hacia el resto.</p>"
+    },
+    {
+      "h2": "Inventario: el paso que casi nadie hace",
+      "html": "<p>No puedes proteger lo que no sabes que tienes. Antes de tocar configuraciones, haz una lista. Puedes hacerlo con lápiz y papel o con herramientas gratuitas de descubrimiento de red; lo importante es que exista.</p><ol><li>Recorre físicamente oficina y planta y anota cada dispositivo conectado: cámaras, switches, access points, impresoras, NVR/DVR, control de acceso, sensores, pantallas.</li><li>Para cada uno registra: marca, modelo, número de serie, ubicación, quién lo instaló, quién lo administra y si tiene acceso a internet.</li><li>Anota la dirección IP y si usa contraseña de fábrica o una propia.</li><li>Marca los que ya no se usan o están “en el olvido”. Esos son los primeros que debes apagar o desconectar.</li><li>Guarda la lista en un lugar compartido y actualízala cada vez que se instale algo nuevo.</li></ol><p>Este inventario te sirve también para responder rápido si un proveedor te pregunta qué tienes. Si estás por contratar a alguien para instalar o mantener equipo, revisa antes <a href=\"/blog/que-revisar-antes-de-contratar-proveedor-sistemas-ti/\">qué revisar antes de contratar a un proveedor de sistemas o TI</a>.</p>"
+    },
+    {
+      "h2": "Contraseñas, firmware y accesos: lo mínimo que debes cambiar hoy",
+      "html": "<p>La mayoría de los incidentes con cámaras y switches no vienen de un ataque sofisticado, sino de configuraciones por defecto. Esto es lo que puedes corregir tú mismo:</p><ul><li><strong>Cambia la contraseña de fábrica</strong> de cada cámara, switch y NVR. Usa contraseñas largas y distintas por equipo; no reutilices la del correo ni la del WiFi.</li><li><strong>Desactiva servicios que no uses</strong>: Telnet, FTP, UPnP y el acceso remoto directo desde internet si no es indispensable.</li><li><strong>Actualiza el firmware</strong> del fabricante. Si el equipo ya no recibe actualizaciones, considéralo obsoleto y plánchalo para reemplazo.</li><li><strong>Cambia el usuario administrador</strong> cuando el equipo lo permita; no dejes “admin/admin”.</li><li><strong>Revisa quién tiene acceso</strong> a la app o al panel de las cámaras y elimina cuentas de exempleados o proveedores que ya no colaboran.</li><li><strong>Activa verificación en dos pasos</strong> en los paneles que la ofrezcan. Si quieres ordenar prioridades, aquí tienes <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">dónde activarla primero en una pyme</a>.</li></ul><p>Si tienes dudas de si alguna contraseña de tu empresa ya se filtró, revisa <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</p>"
+    },
+    {
+      "h2": "Segmenta la red: separa cámaras de computadoras",
+      "html": "<p>Este es el cambio con más impacto y el que menos se hace. La idea es sencilla: las cámaras y dispositivos de planta no deben estar en la misma red que las computadoras donde se maneja la facturación, la nómina o el correo.</p><ol><li>Pide a tu proveedor de red que cree una VLAN o red separada para cámaras y dispositivos IoT.</li><li>Permite solo el tráfico necesario entre esa red y la administrativa (por ejemplo, que el NVR se vea desde una computadora específica).</li><li>Bloquea la salida a internet de las cámaras, salvo que uses una app en la nube que lo requiera; si la usas, limita a qué direcciones puede conectarse.</li><li>Documenta la configuración y guárdala; si alguien la cambia sin avisar, debes poder detectarlo.</li></ol><p>En plantas, aplica la misma lógica a los equipos de piso: si un sensor o PLC no necesita internet, no lo tenga. Esto reduce muchísimo el daño si un dispositivo es comprometido.</p>"
+    },
+    {
+      "h2": "Monitoreo: cómo enterarte antes de que sea un problema",
+      "html": "<p>Una cámara con la contraseña de fábrica puede llevar meses expuesta sin que nadie lo note. La única forma de saberlo es revisando de forma constante. Esto es lo que puedes hacer sin herramientas caras:</p><ul><li><strong>Revisa semanalmente</strong> los registros de acceso de los paneles de cámaras y switches: busca inicios de sesión desde IPs desconocidas o a horas raras.</li><li><strong>Activa alertas</strong> de nuevos dispositivos en la red; muchos routers y switches administrables lo permiten.</li><li><strong>Verifica los puertos abiertos</strong> de tu red hacia internet. Si no sabes cómo, revisa <a href=\"/blog/como-saber-si-tu-servidor-esta-expuesto/\">cómo saber si tu servidor o VPS está expuesto a internet</a>; la lógica aplica igual a cámaras y switches.</li><li><strong>Revisa los avisos de CISA y del fabricante</strong> cada mes; si tu modelo aparece, actúa.</li><li><strong>Documenta</strong> qué hiciste y cuándo. Ese historial te sirve si algo pasa y necesitas responder.</li></ul><p>Si detectas algo raro, no lo ignores. En <a href=\"/servicios/respuesta-a-incidentes/\">respuesta a incidentes</a> explicamos cómo se ordena la primera hora.</p>"
+    },
+    {
+      "h2": "Errores comunes que debes evitar en oficinas y plantas",
+      "html": "<p>Estos son los tropiezos que vemos con más frecuencia en pymes mexicanas:</p><ul><li>Dejar la cámara con la app del fabricante expuesta a internet “para verla desde el celular” sin contraseña fuerte ni doble factor.</li><li>Instalar switches administrables y nunca cambiar la contraseña del panel web.</li><li>Compartir una sola cuenta de administración entre varios empleados y proveedores.</li><li>No actualizar el firmware porque “así funcionaba bien”.</li><li>Conectar dispositivos de planta a la red administrativa “porque era más fácil”.</li><li>No tener respaldo de la configuración del switch o del NVR; si falla, se pierde todo.</li></ul><p>Si quieres una revisión más amplia de tu operación, revisa el <a href=\"/blog/checklist-seguridad-tienda-en-linea-shopify-woocommerce/\">checklist de seguridad para tu tienda en línea</a> y adáptalo a tu caso; muchos puntos aplican igual a una oficina.</p>"
+    },
+    {
+      "h2": "Cómo encaja la vigilancia continua en todo esto",
+      "html": "<p>Hacer todo lo anterior una vez es bueno; hacerlo cada semana es lo que realmente protege. El problema para una pyme es que nadie tiene tiempo de revisar cámaras, switches y dispositivos nuevos entre las ventas, la nómina y los clientes.</p><p>La vigilancia continua con IA, como la que ofrecemos en <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a>, está pensada justo para eso: revisar de forma constante lo que ya tienes, avisarte cuando algo cambia y darte un orden de prioridades. No sustituye un pentest profundo, pero cubre el día a día que es donde ocurren la mayoría de los descuidos. Si quieres ver cómo se compara con un pentest tradicional, revisa <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a> y los <a href=\"/planes/\">planes</a> disponibles.</p><p>Empieza hoy con el inventario y el cambio de contraseñas. Con eso ya reduces una buena parte del riesgo. Lo demás se puede ordenar por prioridades, sin gastar de más.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo ver mis cámaras desde el celular sin exponerlas a internet?",
+      "a": "Sí, en la mayoría de los casos. La forma más segura es usar la app del fabricante con una cuenta propia, contraseña larga y verificación en dos pasos, y evitar abrir puertos directamente en el router. Si tu proveedor te instaló acceso remoto abriendo puertos, pídele que lo cambie a una solución con VPN o con la nube del fabricante."
+    },
+    {
+      "q": "¿Cada cuánto debo actualizar el firmware de cámaras y switches?",
+      "a": "Revisa los avisos del fabricante y de CISA al menos una vez al mes. Si aparece una actualización de seguridad para tu modelo, aplícala en cuanto puedas. Si el equipo ya no recibe actualizaciones, considéralo obsoleto y planea su reemplazo."
+    },
+    {
+      "q": "¿Necesito un pentest para saber si mis cámaras están seguras?",
+      "a": "No necesariamente. Un pentest es útil para escenarios específicos, pero para el día a día de una pyme suele ser más rentable la vigilancia continua: revisar configuraciones, contraseñas, firmware y accesos de forma constante. Puedes empezar con una revisión interna y luego decidir si necesitas algo más profundo."
+    },
+    {
+      "q": "¿Qué hago si descubro que una cámara o switch estuvo expuesto con contraseña de fábrica?",
+      "a": "Primero cámbiala de inmediato y desconecta el equipo de internet si no lo necesitas. Luego revisa los registros de acceso para ver si hubo conexiones desconocidas, actualiza el firmware y documenta lo ocurrido. Si sospechas que alguien entró a tu red, ordena la respuesta: en respuesta a incidentes explicamos cómo priorizar."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST National Vulnerability Database",
+      "url": "https://nvd.nist.gov/"
+    },
+    {
+      "title": "CISA Cybersecurity Advisories",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories"
+    },
+    {
+      "title": "FTC Consumer Advice: Security",
+      "url": "https://consumer.ftc.gov/scams"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
