@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "inventario-exposicion-internet-pyme",
+  "pair": null,
+  "topic": "Cómo hacer un inventario de lo que tu empresa tiene expuesto a internet",
+  "title": "Inventario de lo expuesto a internet en tu pyme",
+  "h1": "Cómo hacer un inventario de lo que tu empresa tiene expuesto a internet",
+  "description": "Guía práctica para dueños de pymes: cómo listar dominios, correos, servidores, VPN, cámaras y cuentas expuestas a internet, y priorizar qué cerrar primero.",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 7,
+  "intro": "<p>Si te preguntaran ahora mismo qué de tu empresa se puede alcanzar desde internet, ¿podrías contestar sin adivinar? La mayoría de los dueños y gerentes de pyme no puede. Y no es por descuido: nadie te enseña a llevar ese inventario, el proveedor que armó la red se fue, y el sitio web lo hizo un primo hace cinco años.</p><p>El problema es que <strong>no puedes proteger lo que no sabes que tienes</strong>. Un servidor viejo con escritorio remoto abierto, un panel de WordPress sin actualizar, una cámara IP con contraseña de fábrica o un buzón de correo sin verificación en dos pasos son puertas que quizá nadie está mirando. Este artículo te da un método concreto para hacer tu inventario en una o dos sesiones de trabajo, sin herramientas caras y sin ser experto. Si quieres el panorama completo de por qué esto importa más que un pentest anual, revisa <a href=\"/vigilancia-vs-pentest/\">vigilancia continua vs pentest</a>.</p>",
+  "sections": [
+    {
+      "h2": "Qué significa realmente \"expuesto a internet\"",
+      "html": "<p>Expuesto a internet no es solo \"tener página web\". Es cualquier cosa que un desconocido en otro país puede alcanzar, probar o intentar autenticarse contra ella sin estar dentro de tu oficina. Eso incluye mucho más de lo que parece:</p><ul><li><strong>Dominios y subdominios</strong>: el principal, pero también <em>tienda.</em>, <em>portal.</em>, <em>vpn.</em>, <em>mail.</em>, <em>dev.</em> y los que alguien dio de alta y olvidó.</li><li><strong>Servicios en tu red</strong>: escritorio remoto (RDP), SSH, paneles de administración, VPN, servidores de archivos mal publicados.</li><li><strong>Correo</strong>: registros SPF, DKIM y DMARC de tu dominio, más las cuentas de Microsoft 365 o Google Workspace de tu gente.</li><li><strong>Sitios y tiendas</strong>: WordPress, Shopify, WooCommerce, plugins y temas desactualizados.</li><li><strong>Dispositivos conectados</strong>: cámaras IP, conmutadores administrables, impresoras, equipos de videoconferencia, control de acceso.</li><li><strong>Cuentas y accesos</strong>: redes sociales del negocio, panel del banco, SAT, WhatsApp Business, herramientas SaaS donde vive información de clientes.</li></ul><p>La lista asusta, pero se puede ordenar. La idea no es cerrar todo hoy: es <strong>saber qué existe</strong> para decidir qué cerrar primero.</p>"
+    },
+    {
+      "h2": "Paso 1: junta los datos que ya tienes (sin escanear nada)",
+      "html": "<p>Antes de tocar herramientas técnicas, haz trabajo de escritorio. Necesitas una hoja de cálculo con columnas: <em>activo, tipo, responsable, dónde está alojado, quién tiene acceso, estado</em>. Empieza por lo que ya está documentado o se puede preguntar:</p><ol><li><strong>Dominios</strong>: pide al área administrativa o a quien pague las renovaciones la lista de dominios y quién es el contacto registrante. Revisa el correo donde llegan las facturas del registrador.</li><li><strong>Hosting y servidores</strong>: ¿dónde vive tu sitio? ¿Quién tiene la contraseña del panel? ¿Hay un VPS contratado por alguien que ya no trabaja contigo?</li><li><strong>Correo corporativo</strong>: qué plataforma usan (Microsoft 365, Google Workspace, hosting con cPanel) y cuántas cuentas activas hay.</li><li><strong>Redes sociales y cuentas críticas</strong>: Facebook, Instagram, WhatsApp Business, LinkedIn, banco, SAT, facturación.</li><li><strong>Equipos físicos conectados</strong>: cámaras, conmutadores, impresoras, access points, equipos de videollamada.</li><li><strong>Proveedores con acceso</strong>: quien te da soporte de TI, el que hizo el sitio, el de la nómina, el de la tienda en línea.</li></ol><p>Con esto ya tienes el 60% del inventario. Si te trabas en el correo, el artículo sobre <a href=\"/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/\">configuraciones de seguridad de Microsoft 365</a> te ayuda a ubicar qué revisar dentro del tenant.</p>"
+    },
+    {
+      "h2": "Paso 2: descubre los subdominios y servicios que no recuerdas",
+      "html": "<p>Aquí es donde aparecen las sorpresas: subdominios de pruebas, portales de proveedores, paneles olvidados. Puedes hacerlo con herramientas gratuitas y sin instalar nada:</p><ul><li><strong>Certificados SSL públicos</strong>: busca tu dominio en un buscador de transparencia de certificados (Certificate Transparency) y verás subdominios que alguien pidió en algún momento. No todos estarán activos, pero es una pista excelente.</li><li><strong>Búsqueda de DNS</strong>: revisa los registros de tu dominio (A, CNAME, MX, TXT). Los CNAME suelen revelar servicios de terceros: tiendas, helpdesk, formularios.</li><li><strong>Búsqueda en Google</strong>: escribe <em>site:tudominio.com</em> y también <em>site:tudominio.com -www</em>. A veces aparecen rutas internas indexadas por error.</li><li><strong>Pregunta a tu proveedor de hosting</strong>: pide el listado de sitios y subdominios alojados en tu cuenta.</li></ul><p>Anota cada hallazgo con su estado: activo, redirige, no responde, no lo reconozco. Ese último estado es el más importante: <strong>lo que no reconoces es lo que hay que investigar primero</strong>. Si encuentras un servidor que no sabes si está bien configurado, revisa <a href=\"/blog/como-saber-si-tu-servidor-esta-expuesto/\">cómo saber si tu servidor o VPS está expuesto a internet</a>.</p>"
+    },
+    {
+      "h2": "Paso 3: revisa los servicios que sí dan la cara a internet",
+      "html": "<p>Con la lista de dominios y subdominios, toca ver qué está escuchando. No necesitas escanear toda la red: enfócate en lo que ya sabes que existe.</p><ol><li><strong>Paneles de administración</strong>: cPanel, Plesk, WordPress (/wp-admin), paneles de tienda. ¿Están protegidos con contraseña fuerte y verificación en dos pasos? ¿Tienen restricción por IP?</li><li><strong>Escritorio remoto (RDP) y SSH</strong>: si tu proveedor de TI entra por RDP desde fuera, eso es una puerta crítica. Lee por qué en <a href=\"/blog/rdp-abierto-a-internet-puerta-ransomware-pymes/\">RDP abierto a internet</a>.</li><li><strong>VPN</strong>: ¿existe? ¿Quién la administra? ¿Se actualiza?</li><li><strong>Correo</strong>: verifica si tu dominio tiene SPF, DKIM y DMARC. Si no sabes, empieza por <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">configurar SPF, DKIM y DMARC paso a paso</a>.</li><li><strong>Cámaras y dispositivos</strong>: ¿se ven desde internet con usuario y contraseña? ¿Usan la de fábrica? Revisa <a href=\"/blog/seguridad-camaras-conmutadores-dispositivos-conectados-oficinas-plantas/\">seguridad de cámaras y dispositivos conectados</a>.</li><li><strong>Sitios y tiendas</strong>: si vendes en línea, aplica el <a href=\"/blog/checklist-seguridad-tienda-en-linea-shopify-woocommerce/\">checklist de seguridad para tu tienda en línea</a>.</li></ol><p>Marca cada servicio con un semáforo: verde (protegido y con responsable claro), amarillo (existe pero no sabes su estado), rojo (abierto, sin contraseña fuerte o sin actualizar).</p>"
+    },
+    {
+      "h2": "Paso 4: revisa las cuentas, que también están expuestas",
+      "html": "<p>La mitad de los incidentes en pymes no empieza en un servidor: empieza en una contraseña. Tu inventario debe incluir accesos, no solo máquinas.</p><ul><li><strong>Verificación en dos pasos</strong>: actívala primero en correo, banco, SAT y redes sociales. El orden importa; lo detallamos en <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">dónde activarla primero en una pyme</a>.</li><li><strong>Contraseñas filtradas</strong>: comprueba si los correos de tu equipo aparecen en filtraciones conocidas. Aquí te explicamos <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</li><li><strong>Cuentas huérfanas</strong>: exempleados con acceso a correo, hosting, redes o WhatsApp Business. Ciérralas hoy.</li><li><strong>Cuentas compartidas</strong>: la clásica \"info@\" usada por cinco personas sin registro. Cámbiala por accesos individuales.</li><li><strong>e.firma y contraseñas del SAT</strong>: si están en un archivo de Excel en la computadora de recepción, eso también está expuesto. Revisa <a href=\"/blog/proteger-efirma-contrasenas-sat-despacho-empresa/\">cómo proteger la e.firma y las contraseñas del SAT</a>.</li></ul>"
+    },
+    {
+      "h2": "Paso 5: prioriza y documenta (esto es lo que casi nadie hace)",
+      "html": "<p>Un inventario sin prioridades es solo una lista larga que da flojera. Ordena así:</p><ol><li><strong>Rojo con datos de clientes o dinero</strong>: tienda en línea, panel del banco, correo del dueño, servidor con base de datos. Esto se atiende esta semana.</li><li><strong>Rojo sin datos sensibles</strong>: cámara con contraseña de fábrica, impresora publicada, subdominio de pruebas. Se cierra este mes.</li><li><strong>Amarillo</strong>: servicios que existen pero no sabes su estado. Se investigan en las siguientes dos semanas.</li><li><strong>Verde</strong>: documenta quién es el responsable y cuándo se revisó por última vez.</li></ol><p>Guarda el inventario en un lugar al que puedan entrar al menos dos personas de confianza (no solo el proveedor de TI). Actualízalo cada vez que contrates un servicio, cambies de hosting o des de alta a alguien. Un inventario de una sola vez caduca en tres meses.</p><p>Si en el camino encuentras algo que ya no controlas (un sitio hackeado, correos saliendo a tu nombre, una cuenta tomada), no lo \"arregles\" borrando evidencia: sigue el orden de respuesta a incidentes o busca apoyo especializado.</p>"
+    },
+    {
+      "h2": "Por qué el inventario necesita vigilancia continua",
+      "html": "<p>Hacer el inventario una vez es un gran paso, pero el panorama cambia solo: alguien abre un subdominio para una campaña, un proveedor publica un panel nuevo, un empleado instala una cámara, un plugin se queda sin actualizar. En tres meses tu lista ya no refleja la realidad.</p><p>La vigilancia continua resuelve justo eso: revisa de forma periódica qué está expuesto, detecta cambios (nuevos servicios, certificados, configuraciones de correo) y te avisa antes de que alguien más lo encuentre. No sustituye tu inventario: lo mantiene vivo. Si quieres ver cómo encaja con lo que ya haces, revisa <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a> y compara opciones en <a href=\"/planes/\">planes</a>. Y si tu empresa está en el norte del país, tenemos contexto local en <a href=\"/ciberseguridad-monterrey/\">ciberseguridad Monterrey</a> y <a href=\"/ciberseguridad-torreon/\">ciberseguridad Torreón</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito contratar un pentest para hacer este inventario?",
+      "a": "No. El inventario es un trabajo de documentación y revisión básica que puedes hacer con tu equipo y herramientas gratuitas. Un pentest es una prueba de intrusión profunda y suele ser caro para una pyme; primero ordena lo que tienes y cierra lo evidente. Después decides si necesitas algo más profundo."
+    },
+    {
+      "q": "¿Cuánto tiempo toma hacerlo?",
+      "a": "Depende del tamaño, pero una pyme típica puede tener un primer inventario útil en dos sesiones de trabajo de medio día: una para juntar datos con administración y otra para revisar dominios, servicios y cuentas. Lo importante es no dejarlo como proyecto eterno: hazlo por partes y documenta."
+    },
+    {
+      "q": "¿Qué hago si encuentro un subdominio o servidor que nadie reconoce?",
+      "a": "No lo borres ni lo apagues sin investigar. Primero identifica quién lo dio de alta (revisa facturas, correos del registrador, conversaciones con proveedores), luego determina qué contiene y si tiene datos de clientes. Si sospechas que está comprometido, aísla el acceso y sigue un proceso de respuesta a incidentes."
+    },
+    {
+      "q": "¿Con qué frecuencia debo actualizar el inventario?",
+      "a": "Como mínimo cada trimestre y cada vez que contrates un servicio, cambies de hosting, des de alta a alguien o publiques un sitio nuevo. Si no tienes disciplina para hacerlo manualmente, la vigilancia continua te ayuda a detectar cambios sin depender de la memoria de una persona."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST: Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "OWASP: Top 10 Web Application Security Risks",
+      "url": "https://owasp.org/www-project-top-ten/"
+    },
+    {
+      "title": "FTC: Cybersecurity for Small Business",
+      "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
