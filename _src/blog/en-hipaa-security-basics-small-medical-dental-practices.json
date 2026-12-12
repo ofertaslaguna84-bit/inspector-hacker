@@ -1,0 +1,78 @@
+{
+  "lang": "en",
+  "slug": "hipaa-security-basics-small-medical-dental-practices",
+  "pair": null,
+  "topic": "HIPAA security basics for small medical and dental practices",
+  "title": "HIPAA Security Basics for Small Medical and Dental Practices",
+  "h1": "HIPAA Security Basics for Small Medical and Dental Practices",
+  "description": "A plain-English HIPAA Security Rule guide for small medical and dental practices: risk analysis, access controls, encryption, backups and what to do first.",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "category": "Compliance",
+  "readingMinutes": 7,
+  "intro": "<p>If you run a small medical or dental practice, you already handle protected health information (PHI) every day: charts, X-rays, insurance claims, appointment reminders, billing emails. HIPAA is not only a hospital problem. The Security Rule applies to any covered entity or business associate that creates, receives, maintains or transmits electronic PHI, and small practices are expected to meet the same standards as large ones.</p><p>The good news is that HIPAA security is mostly disciplined basics done consistently. This article walks through what the rule actually asks for, in plain English, and gives you a concrete order of operations you can start this week.</p>",
+  "sections": [
+    {
+      "h2": "What the HIPAA Security Rule actually requires",
+      "html": "<p>The Security Rule (45 CFR Part 164, Subpart C) covers three kinds of safeguards: <strong>administrative</strong>, <strong>physical</strong> and <strong>technical</strong>. You do not have to buy a specific product, but you do have to show that you assessed risk and put reasonable protections in place.</p><ul><li><strong>Administrative:</strong> a documented risk analysis, assigned security responsibility, workforce training, sanction policy, contingency planning and periodic review.</li><li><strong>Physical:</strong> locked areas where servers and paper records live, workstation placement, device and media disposal, and visitor control.</li><li><strong>Technical:</strong> unique user IDs, access controls, audit logs, integrity controls, transmission security and encryption where reasonable.</li></ul><p>Two words matter more than any other in the rule: <em>risk analysis</em>. It is the first required implementation specification, and it is the first thing an investigator asks for. If you cannot produce a written, dated risk analysis that identifies where ePHI lives and what could go wrong, everything else is hard to defend.</p><p>If you also handle consumer financial data, the <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">FTC Safeguards Rule</a> overlaps with HIPAA in useful ways, and the same controls usually satisfy both.</p>"
+    },
+    {
+      "h2": "Step 1: Do a real risk analysis (not a checklist)",
+      "html": "<p>A risk analysis is an inventory plus a judgment call. Do it in writing and keep it. A practical version for a small practice:</p><ol><li><strong>List every system that touches ePHI.</strong> Practice management software, imaging and X-ray systems, the EHR, email, scheduling, billing and clearinghouse portals, the phone system, backup drives, laptops, tablets and any cloud service a staff member signed up for on their own.</li><li><strong>List every place ePHI lives.</strong> Servers, cloud accounts, shared drives, local folders, paper files, USB drives, personal phones used for work messages.</li><li><strong>Identify threats and current controls.</strong> For each system: who can access it, how they log in, whether it is encrypted, whether it is backed up, and what would happen if it were lost, stolen or encrypted by ransomware.</li><li><strong>Rate likelihood and impact</strong> as high, medium or low. You are not doing statistics; you are prioritizing.</li><li><strong>Write a remediation list</strong> with an owner and a date. Review it at least annually and whenever you add a system.</li></ol><p>Keep the document. A one-page-per-system format is fine. What matters is that it is specific to your practice and dated.</p>"
+    },
+    {
+      "h2": "Step 2: Lock down access",
+      "html": "<p>Most small-practice incidents start with a credential problem: a shared login, a reused password, no multi-factor authentication, or an ex-employee account that was never disabled.</p><ul><li><strong>Give every person their own account.</strong> No shared front-desk logins. Shared accounts destroy your audit trail and make offboarding impossible.</li><li><strong>Apply least privilege.</strong> Front desk does not need billing administrator rights. Hygienists do not need the full chart export.</li><li><strong>Turn on multi-factor authentication</strong> for email, the EHR, the billing portal and any remote access. Start with email and remote access, which are the most attacked. Our guide on <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a> gives you the order.</li><li><strong>Use a password manager</strong> and check whether staff credentials have appeared in known breaches. See <a href=\"/en/blog/how-to-check-if-your-company-passwords-were-leaked/\">how to check if your passwords were leaked</a>.</li><li><strong>Write an offboarding checklist.</strong> Same-day disable, device return, mailbox forwarding removed, badge collected.</li></ul><p>If you use Microsoft 365 or Google Workspace, several important protections are off by default. Review <a href=\"/en/blog/microsoft-365-security-settings-small-businesses-rarely-turn-on/\">Microsoft 365 settings small businesses rarely turn on</a> and the <a href=\"/en/blog/google-workspace-security-checklist-small-business/\">Google Workspace security checklist</a>.</p>"
+    },
+    {
+      "h2": "Step 3: Encrypt devices and email, and close the open doors",
+      "html": "<p>Encryption is an addressable specification under HIPAA, which in practice means: if you decide not to encrypt, document why. For a small practice, full-disk encryption on every laptop, tablet and phone is cheap and expected. It also matters legally, because encrypted lost devices generally do not trigger breach notification.</p><ul><li><strong>Full-disk encryption</strong> on all endpoints, with recovery keys stored securely.</li><li><strong>Encrypted email</strong> for anything containing PHI, or a secure portal instead of attachments.</li><li><strong>No remote desktop exposed to the internet.</strong> RDP open to the internet is a leading ransomware entry point; read <a href=\"/en/blog/rdp-exposed-to-internet-ransomware-front-door/\">why RDP is the ransomware front door</a>.</li><li><strong>Inventory what you expose.</strong> Old imaging servers, test portals and vendor login pages are common blind spots. Use our guide to <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">inventory everything your business exposes to the internet</a>.</li><li><strong>Email authentication.</strong> Set up SPF, DKIM and DMARC so nobody can send email as your practice. Follow <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">the step-by-step SPF, DKIM and DMARC guide</a>.</li></ul><p>Phishing is the most common way attackers get in, and AI-written messages no longer have obvious typos. Train staff with <a href=\"/en/blog/ai-powered-phishing-no-typos/\">how to spot AI-powered phishing</a>, and treat any payment change request as fraud until verified by phone. See <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">business email compromise and invoice fraud</a>.</p>"
+    },
+    {
+      "h2": "Step 4: Backups, contingency and a one-page incident plan",
+      "html": "<p>HIPAA requires a data backup plan, a disaster recovery plan and an emergency mode operations plan. Ransomware makes this urgent: if your practice management system is encrypted on a Monday morning, you need to know exactly what happens next.</p><ul><li><strong>Follow the 3-2-1 rule:</strong> three copies, two media types, one off-site. Our <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backup guide</a> explains how to set it up and prove it works.</li><li><strong>Keep one backup offline or immutable.</strong> Ransomware hunts connected backups first.</li><li><strong>Test restores quarterly</strong> and write down the result. An untested backup is a hope, not a control.</li><li><strong>Write a one-page incident response plan</strong> covering who calls whom, how you keep seeing patients, how you notify patients and HHS, and who talks to the press. Our <a href=\"/en/blog/one-page-incident-response-plan-small-business/\">one-page incident response template</a> is a good starting point.</li><li><strong>Know your breach notification duties.</strong> The HHS breach notification rule sets timelines and thresholds; confirm current requirements on hhs.gov before you need them.</li></ul>"
+    },
+    {
+      "h2": "Step 5: Train staff and make security a monthly habit",
+      "html": "<p>Your staff are the control that either works or fails. HIPAA requires workforce training and a sanction policy, but the practical goal is simple: people recognize a phishing email, know not to text PHI, and know who to call when something looks wrong.</p><ul><li><strong>Onboard with a short security briefing</strong> and repeat it at least annually, plus after any incident.</li><li><strong>Run a quarterly phishing simulation</strong> and coach the people who click. Do not punish reporting; reward it.</li><li><strong>Ban personal email, personal cloud drives and personal messaging apps for PHI.</strong> If staff need to share files, give them an approved tool.</li><li><strong>Set a rule for lost devices:</strong> report within the hour, no exceptions.</li><li><strong>Keep a written sanction policy</strong> and apply it consistently. A policy nobody enforces is worse than no policy.</li></ul><p>Your IT provider is not automatically your security team. Read <a href=\"/en/blog/it-provider-vs-security-team-small-business/\">IT provider vs security team</a> to understand the split, and use <a href=\"/en/blog/what-to-ask-before-hiring-a-managed-it-provider-msp/\">these questions before hiring an MSP</a>.</p>"
+    },
+    {
+      "h2": "Step 6: Verify your business associates and review quarterly",
+      "html": "<p>Every vendor that touches ePHI needs a signed business associate agreement (BAA): the EHR vendor, the billing service, the answering service, the IT provider, the shredding company, the cloud backup provider. No BAA, no ePHI.</p><ul><li><strong>Keep a vendor list</strong> with the BAA date, the contact, and what data they can see.</li><li><strong>Ask for their security summary annually.</strong> A real vendor can answer basic questions about encryption, MFA and breach history.</li><li><strong>Review access quarterly.</strong> Remove accounts for departed staff and unused vendor logins.</li><li><strong>Re-run a short risk review</strong> whenever you add software, open a new location or change how patients communicate with you.</li></ul><p>HIPAA compliance is not a one-time project. It is a set of controls that have to keep working after the consultant leaves. That is why continuous monitoring fits small practices well: it catches the exposed RDP port, the missing MFA, the expired certificate and the leaked credential between your annual reviews, not months later. If you want to understand how ongoing monitoring differs from a one-time pentest, read <a href=\"/en/blog/when-do-you-need-a-pentest/\">when a small business actually needs a pentest</a> and <a href=\"/en/monitoring-vs-pentest/\">monitoring vs pentest</a>. You can also see our <a href=\"/en/services/cybersecurity-monitoring/\">continuous cybersecurity monitoring service</a> and <a href=\"/en/pricing/\">plans and pricing</a> if you want a second set of eyes on the controls above.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does HIPAA apply to a small dental or medical practice with only a few employees?",
+      "a": "Yes. The HIPAA Security Rule applies to covered entities and their business associates regardless of size. Small practices are expected to meet the same standards, though the scale and cost of the controls can reasonably match the size and risk of the practice. The key requirement is a documented risk analysis and reasonable safeguards."
+    },
+    {
+      "q": "Do we need a pentest to be HIPAA compliant?",
+      "a": "No. HIPAA does not require a penetration test. It requires a risk analysis and reasonable administrative, physical and technical safeguards. A pentest can be useful evidence for larger or higher-risk environments, but it is not a substitute for access controls, encryption, backups and training."
+    },
+    {
+      "q": "What happens if a laptop with patient data is lost or stolen?",
+      "a": "If the device is properly encrypted and the encryption keys are not compromised, the loss generally does not count as a reportable breach under the HHS breach notification rule. If it is unencrypted, you must assess and likely notify affected patients and HHS. This is one reason full-disk encryption is a priority."
+    },
+    {
+      "q": "How often should we review our HIPAA security program?",
+      "a": "At minimum annually, and whenever you add a system, change vendors, open a new location or have an incident. Access reviews should be quarterly, and backup restore tests should be run on a regular schedule you can document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HHS — HIPAA Security Rule",
+      "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html"
+    },
+    {
+      "title": "HHS — HIPAA Breach Notification Rule",
+      "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+    },
+    {
+      "title": "NIST — Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
