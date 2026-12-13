@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "slug": "cybersecurity-walmart-retail-suppliers-what-partners-ask-for",
+  "pair": null,
+  "topic": "Cybersecurity for Walmart and retail suppliers: what partners ask for",
+  "title": "Cybersecurity for Walmart and Retail Suppliers",
+  "h1": "Cybersecurity for Walmart and Retail Suppliers: What Partners Ask For",
+  "description": "What Walmart and large retailers expect from supplier cybersecurity: the questions you will get, the evidence to prepare, and the fixes to make first.",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "category": "Cybersecurity",
+  "readingMinutes": 9,
+  "intro": "<p>If you sell to Walmart, Sam's Club, or another large retailer, you are part of a supply chain that the retailer treats as part of its own attack surface. That does not mean you need an enterprise security department. It means you need to answer a short set of questions with real evidence, and fix the obvious gaps before someone asks.</p><p>This article covers what retail partners typically ask for, what documents and settings to prepare, and the order to do the work in. It applies whether you are a Bentonville-area vendor, a logistics provider, a co-packer, a marketing agency, or a small manufacturer shipping into a retail DC.</p>",
+  "sections": [
+    {
+      "h2": "Why a retailer cares about your security",
+      "html": "<p>Large retailers connect with hundreds or thousands of suppliers through email, portals, EDI systems, shared files, and sometimes direct network links. Each of those connections is a way in. A compromised supplier mailbox is a well-documented path to invoice fraud, and a compromised supplier portal account can expose pricing, shipment data, and personal information.</p><p>The retailer's security team is not trying to audit you for fun. They are trying to answer one question: if your business is breached, what can the attacker reach on our side, and how fast would we know?</p><p>That framing helps you prepare. You are not proving you are unhackable. You are showing that you have basic controls, that you can detect problems, and that you have a plan for the first 24 hours.</p><p>If you are new to this, start with our overview of <a href=\"/en/cybersecurity-for-small-business/\">cybersecurity for small business</a> and the <a href=\"/en/blog/cost-of-a-cybersecurity-incident-small-business/\">real cost of a cybersecurity incident</a>.</p>"
+    },
+    {
+      "h2": "The questions retail partners actually ask",
+      "html": "<p>Questionnaires vary by retailer, but the themes repeat. Expect some version of the following:</p><ul><li><strong>Access control:</strong> Who has accounts on your email, file sharing, and any system that touches our data? Is multi-factor authentication on? Do you remove access when someone leaves?</li><li><strong>Email security:</strong> Do you have SPF, DKIM, and DMARC configured so nobody can send email as your domain? Do you train staff on phishing and invoice fraud?</li><li><strong>Endpoint protection:</strong> Are workstations and laptops running current antivirus or endpoint detection, with automatic updates?</li><li><strong>Patching:</strong> How often do you patch operating systems, browsers, and internet-facing systems? Who owns it?</li><li><strong>Backups:</strong> Do you back up critical data, and have you tested a restore?</li><li><strong>Network exposure:</strong> What do you expose to the internet? Is remote desktop open? Are there forgotten admin panels?</li><li><strong>Incident response:</strong> Who do we call if something happens, and how quickly?</li><li><strong>Third parties:</strong> Which IT providers or vendors have access to your systems, and how is that access controlled?</li><li><strong>Data handling:</strong> What personal or confidential data do you hold from us, where is it stored, and who can see it?</li></ul><p>Many of these map to the FTC Safeguards Rule if you handle consumer financial information. Our plain-English guide to the <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">FTC Safeguards Rule</a> explains what that requires.</p>"
+    },
+    {
+      "h2": "The evidence to prepare before you are asked",
+      "html": "<p>You do not need a certification to answer these questions credibly. You need documents and screenshots that show the control exists today. Build a single folder you can send or upload.</p><ol><li><strong>A one-page security summary.</strong> Your name, the systems you use (Microsoft 365 or Google Workspace, your file sharing, your accounting system), who manages them, and your security contact.</li><li><strong>MFA proof.</strong> Screenshots showing MFA is enforced on email, file sharing, and remote access. See our guide on <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a>.</li><li><strong>Email authentication records.</strong> A screenshot of your SPF, DKIM, and DMARC DNS records, or a report from a DNS tool. Our <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">SPF, DKIM, and DMARC walkthrough</a> shows what good looks like.</li><li><strong>Backup evidence.</strong> Not just a policy, but a recent restore test with a date and result. Use the <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backup method</a>.</li><li><strong>Patch and update status.</strong> A short statement of how updates are applied and how often, plus who is responsible.</li><li><strong>Internet exposure list.</strong> A list of what you publish to the internet and why. Our guide on <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">inventorying your internet exposure</a> gives you a format.</li><li><strong>Incident response contact and plan.</strong> A one-page plan with names, phone numbers, and the first steps. Start from our <a href=\"/en/blog/one-page-incident-response-plan-small-business/\">one-page incident response template</a>.</li><li><strong>Vendor and IT provider list.</strong> Who has admin access to what. Our article on <a href=\"/en/blog/it-provider-vs-security-team-small-business/\">your IT provider vs. your security team</a> helps you separate the roles.</li></ol><p>Keep this folder current. A stale document with last year's dates is worse than a short honest one.</p>"
+    },
+    {
+      "h2": "The fixes that answer most of the questionnaire",
+      "html": "<p>Most supplier questionnaires can be answered with a small set of concrete changes. Do these in order.</p><ol><li><strong>Enforce MFA everywhere it matters.</strong> Email, file sharing, accounting, remote access, and any portal that touches retailer data. This single control blocks a large share of account takeovers.</li><li><strong>Close remote desktop to the internet.</strong> RDP exposed to the internet is a common ransomware entry point. Read <a href=\"/en/blog/rdp-exposed-to-internet-ransomware-front-door/\">why RDP is the ransomware front door</a> and put it behind a VPN or a zero-trust access tool.</li><li><strong>Publish DMARC and move toward enforcement.</strong> Start with monitoring, then move to a policy that rejects or quarantines spoofed mail. This directly reduces invoice fraud risk against your retail customers.</li><li><strong>Harden your email platform.</strong> Turn on the settings most small businesses leave off. See our checklists for <a href=\"/en/blog/microsoft-365-security-settings-small-businesses-rarely-turn-on/\">Microsoft 365</a> and <a href=\"/en/blog/google-workspace-security-checklist-small-business/\">Google Workspace</a>.</li><li><strong>Patch on a schedule.</strong> Pick a monthly window, assign an owner, and keep a simple log. Include browsers, operating systems, and any internet-facing software such as WordPress or your e-commerce platform.</li><li><strong>Test a backup restore.</strong> Restore one critical file and one system, record the date, and keep the note. If you run a store, see the <a href=\"/en/blog/shopify-woocommerce-security-checklist/\">Shopify and WooCommerce checklist</a>.</li><li><strong>Train staff on invoice and wire fraud.</strong> One short session and a written rule that any change to bank details is verified by phone using a known number. Read <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">how business email compromise works</a>.</li><li><strong>Write the one-page incident plan.</strong> Names, numbers, and the first five steps. Test it once with a tabletop exercise.</li></ol><p>If you handle payment card data, your acquirer or payment processor will also have requirements. Keep those separate from the retailer questionnaire but in the same evidence folder.</p>"
+    },
+    {
+      "h2": "What to do when the questionnaire is longer than you expected",
+      "html": "<p>Some retailers send a full security assessment with dozens of questions, sometimes based on a standard framework. Do not guess or overstate. Answer honestly, mark what is not yet in place, and attach a short remediation plan with dates.</p><ul><li><strong>Answer in plain language.</strong> \"MFA is enforced on email and file sharing for all staff; remote access uses MFA through our VPN\" is better than a vague \"yes.\"</li><li><strong>Separate what you control from what your provider controls.</strong> If your IT provider manages patching, say so and name them.</li><li><strong>Show progress.</strong> A dated plan with three or four items and owners is credible. A claim of full compliance with no evidence is not.</li><li><strong>Ask what the retailer actually needs.</strong> Sometimes a short call with their security contact clarifies that they need two documents, not fifty.</li><li><strong>Do not send sensitive details you do not need to send.</strong> Share screenshots and summaries, not admin credentials or full network diagrams.</li></ul><p>If the retailer asks for a penetration test, read <a href=\"/en/blog/when-do-you-need-a-pentest/\">when a small business actually needs a pentest</a> before you buy one. Many supplier questionnaires can be satisfied with monitoring and documented controls instead.</p>"
+    },
+    {
+      "h2": "Where continuous monitoring fits",
+      "html": "<p>Most of the items above are point-in-time: a screenshot, a policy, a restore test. The harder question is what happens on the other 364 days. A new exposed service appears, a mailbox rule is created, a password shows up in a breach dump, a domain is registered that looks like yours.</p><p>Continuous monitoring is the practical way to keep the answers true between questionnaires. It watches what you expose to the internet, checks for leaked credentials, and flags changes that deserve a look. That is different from a pentest, which is a snapshot. Our comparison of <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. pentest</a> explains the trade-off.</p><p>For a retail supplier, the useful outcome is simple: when the next questionnaire arrives, or when a customer calls about a suspicious email, you already know your exposure and you have a plan. You can see how our <a href=\"/en/services/cybersecurity-monitoring/\">continuous monitoring service</a> works and what it covers, and review <a href=\"/en/pricing/\">plans and pricing</a> if you want to compare options. If you are in the Bentonville area, our <a href=\"/en/cybersecurity-bentonville-ar/\">local cybersecurity page</a> covers the retail-supplier context directly.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a certification to sell to Walmart or another large retailer?",
+      "a": "Not necessarily. Retailers vary in what they require. Many supplier questionnaires can be answered with documented basic controls: MFA, email authentication, patching, backups with a tested restore, an exposure inventory, and a one-page incident response plan. Check the specific requirements in your supplier agreement or portal, and answer honestly with a dated remediation plan for gaps."
+    },
+    {
+      "q": "What is the first thing a retail partner will ask about?",
+      "a": "Usually access control and email security. They want to know who can reach their data and whether someone can send email as your domain. Enforce multi-factor authentication on email, file sharing, and remote access, and publish SPF, DKIM, and DMARC records. Those two areas answer a large share of typical questionnaires."
+    },
+    {
+      "q": "Is a penetration test required for supplier onboarding?",
+      "a": "Sometimes, but not always. Many questionnaires can be satisfied with documented controls and continuous monitoring. A pentest is a point-in-time deep test and is most useful when you have a specific internet-facing application or a contractual requirement. Read the requirement carefully and ask the retailer's security contact what evidence they accept before spending money."
+    },
+    {
+      "q": "How do I prove my backups work?",
+      "a": "Restore something and write down the date and result. A policy document is not proof. Restore one critical file and one system, record how long it took and whether it succeeded, and keep that note in your evidence folder. Repeat it on a schedule so the evidence stays current."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Cyber Guidance for Small Businesses",
+      "url": "https://www.cisa.gov/cyber-guidance-small-businesses"
+    },
+    {
+      "title": "NIST Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "CISA: Ransomware Guide",
+      "url": "https://www.cisa.gov/stopransomware/ransomware-guide"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
