@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://inspectorhacker.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -166,6 +166,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/proteger-efirma-contrasenas-sat-despacho-empresa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/blog/proteger-efirma-contrasenas-sat-despacho-empresa/"/>
+  </url>
+  <url>
+    <loc>https://inspectorhacker.com/blog/proveedor-de-sistemas-no-es-tu-ciberseguridad/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/proveedor-de-sistemas-no-es-tu-ciberseguridad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/blog/proveedor-de-sistemas-no-es-tu-ciberseguridad/"/>
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/que-hacer-si-te-hackearon-facebook-instagram-negocio/</loc>
@@ -1508,7 +1516,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>

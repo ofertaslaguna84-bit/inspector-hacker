@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "proveedor-de-sistemas-no-es-tu-ciberseguridad",
+  "pair": null,
+  "topic": "Por qué tu proveedor de sistemas no es tu área de ciberseguridad (y cómo trabajar con ambos)",
+  "title": "Tu proveedor de sistemas no es tu ciberseguridad",
+  "h1": "Por qué tu proveedor de sistemas no es tu área de ciberseguridad (y cómo trabajar con ambos)",
+  "description": "Tu proveedor de sistemas mantiene la operación; la ciberseguridad vigila, detecta y responde. Aprende a repartir responsabilidades y a trabajar con ambos.",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 6,
+  "intro": "<p>Si tu empresa depende de un proveedor de sistemas para el correo, el servidor, la página web o la red, es fácil pensar que él ya cubre la seguridad. No es así, y no porque trabaje mal: su trabajo es que la operación funcione, no vigilar amenazas todos los días. Cuando esa diferencia no queda clara, nadie revisa lo que nadie tiene asignado. Aquí te explico cómo repartir responsabilidades y cómo hacer que tu proveedor de sistemas y tu área de ciberseguridad trabajen juntos sin pisarse.</p>",
+  "sections": [
+    {
+      "h2": "Qué hace tu proveedor de sistemas (y qué no)",
+      "html": "<p>Tu proveedor de sistemas resuelve disponibilidad y funcionamiento: que el correo llegue, que el servidor prenda, que la web cargue, que la impresora imprima. Eso es valioso y necesario. Pero la seguridad tiene otro ritmo y otras preguntas:</p><ul><li><strong>Disponibilidad:</strong> ¿el servicio está arriba? <strong>Seguridad:</strong> ¿alguien no autorizado puede entrar a ese servicio?</li><li><strong>Configuración:</strong> ¿quedó funcionando? <strong>Seguridad:</strong> ¿quedó con contraseñas fuertes, doble factor y accesos mínimos?</li><li><strong>Incidentes:</strong> se atienden cuando algo se cae. <strong>Seguridad:</strong> se busca lo que todavía no se cae, pero ya está expuesto.</li></ul><p>El problema típico no es la falta de capacidad técnica, sino la falta de tiempo y de mandato. Un proveedor que cobra por hora de soporte no va a revisar cada semana si apareció un acceso nuevo, si se filtró una contraseña o si un dominio parecido al tuyo empezó a mandar correos. Eso no está en su contrato. Y si no está en ningún contrato, no pasa.</p><p>Si quieres ordenar esta conversación con tu proveedor, empieza por <a href=\"/blog/que-revisar-antes-de-contratar-proveedor-sistemas-ti/\">qué revisar antes de contratar a un proveedor de sistemas o de TI</a>.</p>"
+    },
+    {
+      "h2": "Los cuatro puntos ciegos más comunes",
+      "html": "<p>En pymes estos son los huecos que más se repiten cuando la seguridad no tiene dueño claro:</p><ol><li><strong>Lo expuesto a internet.</strong> Servicios que se abrieron para una necesidad puntual y se quedaron abiertos: escritorio remoto, paneles de administración, puertos de cámaras. Nadie los revisa porque “así funcionaba”.</li><li><strong>Correo y suplantación.</strong> Sin SPF, DKIM y DMARC bien configurados, cualquiera puede mandar correos a tu nombre. Es configuración, no mantenimiento.</li><li><strong>Accesos y contraseñas.</strong> Cuentas de exempleados activas, contraseñas compartidas, doble factor sin activar en correo, banco o SAT.</li><li><strong>Respaldos sin probar.</strong> Tener respaldo no es lo mismo que poder restaurar. Si nadie ha probado la restauración, no sabes si sirve.</li></ol><p>Ninguno de estos puntos requiere un pentest caro para detectarse. Requiere alguien que los revise con método y de forma periódica. Puedes empezar con <a href=\"/blog/inventario-exposicion-internet-pyme/\">cómo hacer un inventario de lo que tu empresa tiene expuesto a internet</a>.</p>"
+    },
+    {
+      "h2": "Cómo repartir responsabilidades sin pleitos",
+      "html": "<p>La forma más práctica de trabajar con ambos es poner por escrito quién hace qué. No necesitas un documento de cien páginas: una tabla de una hoja basta. Así se ve en la práctica:</p><ul><li><strong>Proveedor de sistemas:</strong> mantiene la infraestructura, aplica parches cuando se le pide, ejecuta cambios, atiende caídas y respalda. Debe entregar evidencia: qué cambió, cuándo y con qué autorización.</li><li><strong>Ciberseguridad:</strong> define el estándar mínimo (doble factor, contraseñas, respaldos, correo), revisa exposiciones, vigila accesos y filtraciones, y coordina la respuesta cuando hay un incidente.</li><li><strong>Tu empresa:</strong> decide el nivel de riesgo aceptable, autoriza cambios, define quién aprueba accesos y es dueña de los datos.</li></ul><p>Un detalle que evita muchos problemas: que el proveedor de sistemas no sea el único que revisa su propio trabajo. No por desconfianza, sino porque quien opera no siempre ve lo que dejó abierto. La revisión independiente es una práctica normal, igual que en contabilidad.</p>"
+    },
+    {
+      "h2": "Un plan de trabajo en cuatro pasos",
+      "html": "<p>Si hoy no tienes claridad de quién cubre qué, haz esto en orden:</p><ol><li><strong>Haz el inventario.</strong> Lista dominios, correos, servidores, paneles, cámaras y accesos remotos. Anota quién administra cada uno y con qué cuenta.</li><li><strong>Pide al proveedor un reporte de configuración.</strong> Que confirme por escrito qué tiene doble factor, qué respaldos existen, cuándo se probaron por última vez y qué servicios están abiertos a internet.</li><li><strong>Define el estándar mínimo.</strong> Doble factor en correo, banco, SAT y accesos administrativos; contraseñas únicas; respaldos probados; SPF, DKIM y DMARC. Puedes apoyarte en <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">dónde activar la verificación en dos pasos primero</a> y en <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">cómo configurar SPF, DKIM y DMARC paso a paso</a>.</li><li><strong>Agenda la revisión.</strong> Un repaso mensual de accesos, exposiciones y respaldos, con un responsable con nombre y fecha. Sin fecha, no pasa.</li></ol><p>Si quieres ver cómo se conecta esto con la operación diaria, revisa nuestros <a href=\"/servicios/\">servicios</a>.</p>"
+    },
+    {
+      "h2": "Qué esperar cuando hay un incidente",
+      "html": "<p>En el momento del incidente es donde se nota si el reparto funcionó. La regla es simple: el proveedor de sistemas restaura y estabiliza; ciberseguridad investiga cómo entraron, qué se vio afectado y qué hay que cerrar para que no vuelvan a entrar. Tu empresa decide si se paga un rescate, si se notifica a clientes o si se para la operación.</p><p>Tener esto escrito antes evita discutir en caliente. Una plantilla útil es el <a href=\"/blog/plan-respuesta-incidentes-pyme-una-pagina/\">plan de respuesta a incidentes de una página para pymes</a>. Y si el incidente ya está pasando, estos son los primeros pasos según el tipo: <a href=\"/blog/ransomware-pymes-mexico/\">ransomware</a>, <a href=\"/blog/rdp-abierto-a-internet-puerta-ransomware-pymes/\">escritorio remoto abierto</a> o <a href=\"/blog/que-hacer-si-te-hackearon-facebook-instagram-negocio/\">cuenta de Facebook o Instagram del negocio</a>.</p>"
+    },
+    {
+      "h2": "Errores que te van a costar caro",
+      "html": "<p>Estos son los que más veo en pymes y son fáciles de evitar:</p><ul><li><strong>Contratar seguridad solo cuando ya pasó algo.</strong> Sale más caro y llega tarde.</li><li><strong>Pedirle al proveedor de sistemas que “también vea la seguridad” sin pagarlo ni definirlo.</strong> No lo va a hacer bien y nadie podrá reclamarle.</li><li><strong>Confundir un pentest con vigilancia.</strong> Un pentest es una foto de un día; la vigilancia es revisar todos los días. No son lo mismo y no se sustituyen. Lo explico a detalle en <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>.</li><li><strong>No documentar.</strong> Si no queda por escrito quién aprueba accesos y qué se cambió, cada incidente empieza de cero.</li></ul>"
+    },
+    {
+      "h2": "Cómo encaja la vigilancia continua",
+      "html": "<p>Con el reparto claro, aparece una necesidad que ningún proveedor cubre solo: alguien que revise de forma constante lo que cambia. Un acceso nuevo, una contraseña filtrada, un dominio parecido al tuyo, un servicio que se abrió a internet, un respaldo que dejó de correr. Eso no se detecta con una revisión anual ni con una llamada cuando algo falla.</p><p>La vigilancia continua con IA es justamente esa capa: revisa todos los días lo que tu proveedor de sistemas mantiene y te avisa cuando algo se sale del estándar, para que tú decidas y tu proveedor ejecute. No reemplaza a tu proveedor ni a un pentest; cubre el espacio entre ambos. Si quieres ver cómo se acomoda en tu operación, revisa los <a href=\"/planes/\">planes</a> o escríbenos para revisar tu caso.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Mi proveedor de sistemas ya hace ciberseguridad?",
+      "a": "Puede hacer algo de seguridad básica, pero su contrato normalmente cubre disponibilidad y soporte, no vigilancia continua. La diferencia se nota cuando hay que revisar accesos, filtraciones o exposiciones que no están causando una caída. Si no está escrito en el contrato, no lo asumas."
+    },
+    {
+      "q": "¿Necesito un pentest si ya tengo vigilancia?",
+      "a": "No son lo mismo. Un pentest es una prueba puntual que busca vulnerabilidades en un momento dado. La vigilancia revisa de forma continua lo que cambia: accesos, configuraciones, filtraciones y exposiciones. Se complementan; uno no sustituye al otro."
+    },
+    {
+      "q": "¿Quién debe aprobar los accesos en mi empresa?",
+      "a": "Tu empresa, no el proveedor. Define por escrito quién autoriza altas y bajas de usuarios, con nombre y puesto. El proveedor ejecuta, pero la decisión y el registro quedan de tu lado."
+    },
+    {
+      "q": "¿Qué pasa si el proveedor de sistemas y el área de ciberseguridad se contradicen?",
+      "a": "Por eso conviene tener el estándar mínimo por escrito y un responsable de decidir. Cuando hay conflicto, gana el estándar acordado y la decisión queda documentada. Si no existe ese documento, cualquier discusión se vuelve personal y no técnica."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA — Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    },
+    {
+      "title": "NIST — Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "title": "OWASP — Top 10",
+      "url": "https://owasp.org/www-project-top-ten/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
