@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "slug": "how-to-answer-a-customer-security-questionnaire-small-company",
+  "pair": null,
+  "topic": "How to answer a customer's security questionnaire as a small company",
+  "title": "How to Answer a Customer Security Questionnaire",
+  "h1": "How to Answer a Customer's Security Questionnaire as a Small Company",
+  "description": "A practical, step-by-step guide for small businesses to answer customer security questionnaires honestly, quickly, and without overpromising.",
+  "date": "2026-12-16",
+  "updated": "2026-12-16",
+  "category": "Cybersecurity for Small Business",
+  "readingMinutes": 6,
+  "intro": "<p>A large customer sends you a spreadsheet with 150 security questions and a two-week deadline. You are a 12-person company. Nobody on your team has the title \"security officer.\" This is normal, and it is not a reason to panic or to guess.</p><p>Security questionnaires are now standard in vendor onboarding. Buyers use them to check whether you can be trusted with their data, their logins, or access to their systems. Answering one well is a sales skill as much as a technical one. Answering one carelessly, by claiming controls you do not have, creates a written record you may have to defend later.</p><p>This guide gives you a repeatable process: how to read the questionnaire, what evidence to gather, how to answer truthfully, and how to turn the whole exercise into something you can reuse next time.</p>",
+  "sections": [
+    {
+      "h2": "1. Read the questionnaire before you answer anything",
+      "html": "<p>Most questionnaires are a mix of four things: questions about your company, questions about your infrastructure, questions about your people and processes, and questions about a specific service you are providing. Separate them before you start typing.</p><ul><li><strong>Find the scope.</strong> Does the customer want to know about your whole company, or only the system that touches their data? Answer for the stated scope, and say so in your cover note.</li><li><strong>Flag the questions you cannot answer.</strong> Mark anything that requires a policy, a log, or a document you do not have. Those are your real work items.</li><li><strong>Identify mandatory vs. optional fields.</strong> Many questionnaires mark certain answers as required for approval. Prioritize those.</li><li><strong>Check for a deadline and a contact.</strong> If the deadline is tight, ask the customer which sections matter most. Buyers usually prefer an honest partial answer over a rushed guess.</li></ul><p>If the questionnaire asks for a certification you do not hold, do not leave it blank and do not imply you have it. Write \"Not certified. Here is what we do instead\" and describe your actual controls.</p>"
+    },
+    {
+      "h2": "2. Build a small evidence folder before you write answers",
+      "html": "<p>Good answers point to something real. You do not need a compliance department; you need a folder with a handful of documents. Create it once and update it every few months.</p><ul><li><strong>Access control:</strong> who has admin access to your email, cloud, and servers, and how access is granted and removed.</li><li><strong>Multi-factor authentication:</strong> which systems require it. If you have not turned it on everywhere, start with email and remote access. See <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a>.</li><li><strong>Backups:</strong> what is backed up, how often, where copies live, and when you last tested a restore. A short written summary is enough; see <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups for small businesses</a>.</li><li><strong>Email authentication:</strong> whether SPF, DKIM, and DMARC are configured for your domain. This comes up in almost every questionnaire.</li><li><strong>Device management:</strong> whether company laptops require disk encryption, screen lock, and automatic updates.</li><li><strong>Incident response:</strong> a one-page plan with who calls whom. See <a href=\"/en/blog/one-page-incident-response-plan-small-business/\">a one-page incident response plan</a>.</li><li><strong>Vendor list:</strong> the cloud providers and tools that store customer data.</li></ul><p>If a document does not exist, write a short one. A two-page policy that reflects reality is worth more than a template nobody follows.</p>"
+    },
+    {
+      "h2": "3. Answer in plain language, with specifics",
+      "html": "<p>Questionnaires reward specificity. \"We take security seriously\" tells the buyer nothing. \"All company laptops use full-disk encryption and require a password plus a code from an authenticator app to sign in\" tells them exactly what they are getting.</p><p>Use this pattern for each answer:</p><ol><li><strong>State the control.</strong> What you actually do.</li><li><strong>State the coverage.</strong> Everywhere, or only some systems? Say which.</li><li><strong>State the gap, if any.</strong> \"Not yet in place; planned for this quarter\" is an acceptable answer when it is true.</li><li><strong>Point to evidence.</strong> \"See attached backup summary\" or \"documented in our access policy.\"</li></ol><p>Three phrases to avoid: \"best in class,\" \"fully compliant,\" and \"industry standard.\" They are vague and can be read as promises. Instead, name the framework or rule you are actually following, and only if you are.</p><p>If a question asks about a specific regulation, answer for that regulation only. Do not volunteer that you are \"HIPAA compliant\" unless you have done the risk analysis and have the documentation to show it. For a plain-English starting point, see <a href=\"/en/blog/hipaa-security-basics-small-medical-dental-practices/\">HIPAA security basics for small practices</a> and <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">the FTC Safeguards Rule in plain English</a>.</p>"
+    },
+    {
+      "h2": "4. Handle the questions small companies struggle with",
+      "html": "<p>A few questions come up in almost every questionnaire and trip up small teams. Here is how to answer them honestly.</p><h3>\"Do you have a dedicated security team?\"</h3><p>No, and that is fine. Say who is responsible for security, even if it is a part-time role or an outside provider. Buyers want to know a name and a process, not a headcount.</p><h3>\"Do you perform vulnerability scans or penetration tests?\"</h3><p>Answer exactly what you do. A one-time pentest is a snapshot; it does not tell the buyer what your posture looks like next month. If you have never had a test, say so and describe what you do instead, such as continuous monitoring of your exposed systems. For the difference, see <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. pentest</a>.</p><h3>\"How do you detect and respond to incidents?\"</h3><p>Describe monitoring, alerting, and who responds. If you rely on an IT provider, say that and explain how security is separated from routine IT support. See <a href=\"/en/blog/it-provider-vs-security-team-small-business/\">your IT provider is not your security team</a>.</p><h3>\"Where is data stored and who can access it?\"</h3><p>List the actual platforms and the roles that can reach customer data. If you use subcontractors, name them or describe the category.</p><h3>\"Do you have cyber insurance?\"</h3><p>Answer yes or no. If yes, provide the certificate only if asked. Do not describe coverage limits you are unsure of.</p>"
+    },
+    {
+      "h2": "5. Write a short cover note and submit cleanly",
+      "html": "<p>The spreadsheet is not the whole answer. A short cover note frames it and prevents misunderstandings.</p><ul><li><strong>Scope statement:</strong> what the answers cover and what they do not.</li><li><strong>Known gaps:</strong> two or three items you are actively fixing, with a rough timeline.</li><li><strong>Evidence list:</strong> the documents attached and what each one shows.</li><li><strong>Contact:</strong> one person the customer can ask follow-up questions.</li></ul><p>Before you send, do a consistency check. If one answer says MFA is required everywhere and another says it is optional for contractors, fix it. Inconsistencies are what trigger follow-up calls and erode trust.</p><p>Keep a copy of what you submitted. The next questionnaire will ask many of the same questions, and you will want to know what you told the last customer.</p>"
+    },
+    {
+      "h2": "6. Turn one questionnaire into a reusable security file",
+      "html": "<p>The first questionnaire is the expensive one. After that, the work should shrink. Build a master answer library organized by topic: company, access, endpoints, email, backups, incident response, vendors, and data handling.</p><p>For each question, store the answer, the evidence file, the date it was last verified, and the owner. Review the library every quarter or whenever something changes, such as a new cloud tool or a new hire with admin access.</p><p>This library also becomes your internal checklist. If a customer asks whether you inventory what you expose to the internet, and the honest answer is no, that is a signal to fix it. A practical starting point is <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">how to inventory everything your business exposes to the internet</a>. The same logic applies to leaked passwords and email spoofing, which are common questionnaire topics.</p><p>Over time, the questionnaire stops being a fire drill and becomes a report on work you are already doing.</p>"
+    },
+    {
+      "h2": "7. Where continuous monitoring fits",
+      "html": "<p>Questionnaires ask about point-in-time facts, but customers are really asking whether you will still be in good shape six months from now. That is the gap a one-time assessment leaves open.</p><p>Continuous monitoring means someone is watching your exposed services, your email authentication, your endpoints, and your cloud settings on an ongoing basis, and alerting you when something changes. It does not replace a pentest when a customer or regulation specifically requires one, and it does not replace your own policies. It does fill the space between annual reviews.</p><p>If you are answering questionnaires regularly, it helps to know what your current posture actually is before you write it down. Our <a href=\"/en/services/cybersecurity-monitoring/\">continuous cybersecurity monitoring service</a> is built for small businesses that need ongoing visibility without a full-time security team. You can also review <a href=\"/en/pricing/\">plans and pricing</a> to see whether it fits your size and budget. Either way, start with the evidence folder. Honest answers backed by real documents will do more for your next questionnaire than any wording.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I just say yes to everything to win the deal?",
+      "a": "No. A questionnaire is a written representation. If you claim a control you do not have and an incident later exposes the gap, you may face contract, insurance, or legal consequences. Buyers generally accept honest gaps with a remediation plan far more often than they accept vague or inflated answers."
+    },
+    {
+      "q": "We are too small to have security policies. What do we do?",
+      "a": "Write short ones. A one-page access policy, a backup summary, and a one-page incident response plan cover many of the questions you will receive. They should describe what you actually do, not an ideal state you have not reached."
+    },
+    {
+      "q": "Do we need a penetration test to answer these questionnaires?",
+      "a": "Usually not. Many questionnaires ask whether you test, and \"not currently\" is an acceptable answer if you describe what you do instead. A pentest is most useful when a specific customer or regulation requires it, or when you need to validate a major change. See our article on when a small business actually needs a pentest."
+    },
+    {
+      "q": "How long should it take to answer a questionnaire?",
+      "a": "The first one can take many hours because you are building evidence as you go. Once you have an answer library and an evidence folder, most repeat questionnaires should take a fraction of that time, mostly spent confirming nothing has changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "title": "OWASP Top Ten",
+      "url": "https://owasp.org/www-project-top-ten/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}

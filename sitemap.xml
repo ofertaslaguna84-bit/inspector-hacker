@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://inspectorhacker.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -1516,7 +1516,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -1596,6 +1596,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://inspectorhacker.com/en/blog/hipaa-security-basics-small-medical-dental-practices/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/en/blog/hipaa-security-basics-small-medical-dental-practices/"/>
+  </url>
+  <url>
+    <loc>https://inspectorhacker.com/en/blog/how-to-answer-a-customer-security-questionnaire-small-company/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://inspectorhacker.com/en/blog/how-to-answer-a-customer-security-questionnaire-small-company/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/en/blog/how-to-answer-a-customer-security-questionnaire-small-company/"/>
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/how-to-check-if-your-company-passwords-were-leaked/</loc>
