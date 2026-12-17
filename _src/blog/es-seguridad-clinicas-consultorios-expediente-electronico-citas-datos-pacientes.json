@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "seguridad-clinicas-consultorios-expediente-electronico-citas-datos-pacientes",
+  "pair": null,
+  "topic": "Seguridad para clínicas y consultorios: expediente electrónico, citas en línea y datos de pacientes",
+  "title": "Seguridad para clínicas y consultorios",
+  "h1": "Seguridad para clínicas y consultorios: expediente electrónico, citas en línea y datos de pacientes",
+  "description": "Protege el expediente electrónico, las citas en línea y los datos de pacientes en tu clínica o consultorio con medidas concretas y sin gastar de más.",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 6,
+  "intro": "<p>Tu clínica o consultorio ya no vive solo en el papel. El expediente electrónico, la agenda de citas en línea, el WhatsApp para confirmar, el correo con resultados de laboratorio y la facturación conviven en el mismo lugar: tu red, tus computadoras y tus cuentas en la nube. Eso te da eficiencia, pero también abre puertas que un atacante puede tocar.</p><p>El problema no es solo que te roben información. Si alguien entra a tu sistema de citas y borra la agenda del día, pierdes consultas. Si entra al expediente y lo cifra con ransomware, no puedes atender. Si suplanta tu correo y pide pagos a nombre de la clínica, dañas la confianza de tus pacientes. Y todo eso ocurre en negocios pequeños, sin ejército de TI. Aquí tienes un plan realista para ordenar lo básico, con pasos que puedes ejecutar esta semana.</p>",
+  "sections": [
+    {
+      "h2": "1. Empieza por saber qué datos tienes y dónde viven",
+      "html": "<p>Antes de comprar herramientas, haz un inventario simple. Si no sabes dónde está la información, no la puedes proteger.</p><ul><li><strong>Expediente electrónico:</strong> ¿está en un sistema local en una computadora del consultorio, en un servidor propio o en un proveedor en la nube? Anota el nombre del sistema, quién lo administra y cómo se accede.</li><li><strong>Agenda y citas en línea:</strong> ¿qué plataforma usas? ¿Quién tiene cuenta de administrador? ¿Se conecta con tu sitio web o con redes sociales?</li><li><strong>Comunicación con pacientes:</strong> correo, WhatsApp, formularios web, llamadas. Revisa qué datos pides en cada canal.</li><li><strong>Facturación y cobros:</strong> sistemas de facturación, terminales, transferencias y correos donde llegan comprobantes.</li><li><strong>Equipos y accesos:</strong> computadoras de recepción, consultorios, laptops de médicos, impresoras, cámaras y el módem/router.</li></ul><p>Haz una tabla con tres columnas: dato, sistema donde vive y responsable. Con eso ya puedes priorizar. Si quieres una guía para ordenar lo que tienes expuesto a internet, revisa <a href=\"/blog/inventario-exposicion-internet-pyme/\">cómo hacer un inventario de lo que tu empresa tiene expuesto a internet</a>.</p>"
+    },
+    {
+      "h2": "2. Contraseñas, accesos y verificación en dos pasos",
+      "html": "<p>La mayoría de los incidentes en consultorios pequeños empiezan con una contraseña débil, reutilizada o compartida. El expediente electrónico suele tener una cuenta de administrador que todos conocen y nadie cambia.</p><ol><li><strong>Una cuenta por persona.</strong> Nada de \"recepcion\" compartida entre tres personas. Si necesitas roles, usa los permisos del sistema.</li><li><strong>Contraseñas largas y únicas.</strong> Usa un gestor de contraseñas para el equipo. No las guardes en un archivo de Excel en el escritorio.</li><li><strong>Verificación en dos pasos</strong> en el correo, el sistema de citas, la facturación y cualquier panel de administración. Empieza por las cuentas que más daño harían si se filtran. Aquí tienes el orden recomendado: <a href=\"/blog/verificacion-en-dos-pasos-donde-activarla-pyme/\">dónde activarla primero en una pyme</a>.</li><li><strong>Revisa si tus contraseñas ya se filtraron.</strong> Si el correo de la clínica aparece en una filtración, cámbiala hoy. Te explico cómo revisarlo en <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</li><li><strong>Da de baja accesos</strong> de médicos, recepcionistas o practicantes que ya no están. Es una fuga silenciosa muy común.</li></ol>"
+    },
+    {
+      "h2": "3. Citas en línea y formularios web sin regalar datos",
+      "html": "<p>El formulario de citas es la puerta de entrada más visible. Ahí llegan pacientes nuevos y también bots. Si tu sitio está en WordPress, revisa lo mínimo cada mes: actualizaciones, plugins, usuarios y respaldos. Tienes una guía en <a href=\"/blog/seguridad-wordpress-pymes-revision-mensual/\">seguridad de WordPress para pymes</a>.</p><ul><li><strong>Pide solo lo necesario.</strong> Nombre, teléfono, motivo de consulta y fecha. No pidas CURP, diagnóstico ni número de tarjeta en el formulario inicial.</li><li><strong>No envíes datos clínicos por correo sin protección.</strong> Si mandas resultados, usa el portal del paciente o un enlace con contraseña, no un PDF abierto.</li><li><strong>Revisa quién recibe las notificaciones.</strong> Muchos formularios envían copia a correos personales de empleados. Quita esas copias.</li><li><strong>Instala un captcha o filtro antispam</strong> para reducir bots que llenan la agenda.</li><li><strong>Revisa el certificado del sitio</strong> (el candado) y que el proveedor de citas tenga página oficial de ayuda y política de privacidad.</li></ul><p>Si tu sitio web es parte del negocio, conviene revisar también la <a href=\"/servicios/auditoria-de-seguridad-web/\">auditoría de seguridad web</a> para detectar formularios expuestos, plugins viejos o accesos débiles.</p>"
+    },
+    {
+      "h2": "4. Correo, phishing y suplantación de la clínica",
+      "html": "<p>El correo es donde más intentos de fraude vas a ver: facturas falsas de proveedores, supuestos resultados de laboratorio con archivos adjuntos, o mensajes que dicen venir del IMSS o de una aseguradora. Con IA, estos correos ya no tienen faltas de ortografía. Aprende a reconocerlos en <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">phishing con IA</a>.</p><ol><li><strong>Configura SPF, DKIM y DMARC</strong> en el dominio de la clínica para que nadie mande correos a tu nombre. Sigue el paso a paso en <a href=\"/blog/configurar-spf-dkim-dmarc-dominio-paso-a-paso/\">cómo configurar SPF, DKIM y DMARC</a>.</li><li><strong>Capacita a recepción y administración</strong> para que no abran adjuntos inesperados ni hagan pagos por WhatsApp sin verificar por teléfono.</li><li><strong>Usa el correo institucional</strong> para todo lo relacionado con pacientes y proveedores. Evita mezclar correos personales.</li><li><strong>Activa alertas de inicio de sesión</strong> en el correo y en el sistema de citas.</li></ol><p>Si usas Google Workspace o Microsoft 365, hay configuraciones de seguridad que casi nadie activa. Revisa la checklist de <a href=\"/blog/google-workspace-pymes-checklist-seguridad/\">Google Workspace para pymes</a> o la de <a href=\"/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/\">Microsoft 365 para pymes</a>.</p>"
+    },
+    {
+      "h2": "5. Respaldos que sí sirvan y plan para la primera hora",
+      "html": "<p>Un respaldo que nunca has probado no es un respaldo. En una clínica, perder el expediente o la agenda del día es una emergencia operativa.</p><ul><li><strong>Regla 3-2-1:</strong> tres copias, en dos medios distintos, una fuera del consultorio. Te explico cómo hacerlo y probarlo en <a href=\"/blog/respaldos-3-2-1-pymes-como-hacerlos-y-probar-que-sirven/\">respaldos 3-2-1 para pymes</a>.</li><li><strong>Prueba la restauración</strong> al menos una vez al trimestre. Anota cuánto tardaste y si los datos estaban completos.</li><li><strong>Define quién decide</strong> si se apaga el sistema, se llama al proveedor o se avisa a los pacientes.</li><li><strong>Ten un plan de una página</strong> con teléfonos del proveedor del expediente, del proveedor de internet y de tu soporte. Puedes usar esta <a href=\"/blog/plan-respuesta-incidentes-pyme-una-pagina/\">plantilla de plan de respuesta a incidentes</a>.</li><li><strong>No pagues rescates</strong> sin asesoría. Si hay ransomware, desconecta el equipo afectado de la red y busca apoyo. Aquí tienes qué hacer en la primera hora: <a href=\"/blog/ransomware-pymes-mexico/\">ransomware en pymes mexicanas</a>.</li></ul>"
+    },
+    {
+      "h2": "6. Proveedores, dispositivos y datos personales",
+      "html": "<p>Tu proveedor de sistemas no es automáticamente tu área de ciberseguridad. Y el módem, las cámaras y la impresora también son parte de la superficie de ataque.</p><ul><li><strong>Pregunta a tu proveedor del expediente:</strong> ¿dónde están los datos, quién tiene acceso, cómo respaldan, qué pasa si te vas? Deja por escrito quién es responsable de qué.</li><li><strong>Cambia las contraseñas de fábrica</strong> del router, cámaras y equipos conectados. No dejes la administración abierta a internet.</li><li><strong>Separa la red de invitados</strong> del área administrativa y del expediente. Si tu router lo permite, usa una red para pacientes y otra para el consultorio.</li><li><strong>Revisa el escritorio remoto (RDP)</strong> si alguien se conecta desde fuera. Es una de las puertas más usadas por ransomware. Te explico por qué en <a href=\"/blog/rdp-abierto-a-internet-puerta-ransomware-pymes/\">RDP abierto a internet</a>.</li><li><strong>Cumple lo básico de protección de datos personales.</strong> En México aplica la LFPDPPP; revisa lo esencial en <a href=\"/blog/lfpdppp-ciberseguridad-pymes/\">protección de datos personales en México</a>.</li></ul><p>Si necesitas apoyo externo, revisa qué preguntar antes de contratar: <a href=\"/blog/que-revisar-antes-de-contratar-proveedor-sistemas-ti/\">qué revisar antes de contratar a un proveedor de sistemas o de TI</a>.</p>"
+    },
+    {
+      "h2": "7. Cómo saber si algo anda mal sin esperar al incidente",
+      "html": "<p>No necesitas un pentest caro para detectar lo obvio. Necesitas revisar de forma constante lo que ya tienes expuesto y actuar cuando cambia.</p><ul><li><strong>Revisa semanalmente</strong> intentos de inicio de sesión fallidos, usuarios nuevos y cambios de permisos en el expediente y en las citas.</li><li><strong>Revisa mensualmente</strong> actualizaciones del sitio, plugins, sistema operativo y respaldos.</li><li><strong>Vigila tu dominio</strong> para detectar dominios parecidos que suplanten a la clínica. Aquí tienes cómo: <a href=\"/blog/dominios-parecidos-suplantacion-de-marca-pyme/\">dominios parecidos al tuyo</a>.</li><li><strong>Ten un canal claro</strong> para que recepción reporte correos raros o accesos extraños sin miedo.</li></ul><p>La vigilancia continua con IA no reemplaza tus controles básicos: los complementa. Sirve para detectar a tiempo señales como accesos anómalos, servicios expuestos, correos sospechosos o cambios en tu dominio, antes de que se conviertan en un incidente que te obligue a cerrar el consultorio. Si quieres entender la diferencia entre vigilancia y un pentest, revisa <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>. Y si buscas un esquema mensual para tu clínica, conoce los <a href=\"/planes/\">planes de Inspector Hacker</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito un pentest si mi consultorio es pequeño?",
+      "a": "No necesariamente. Un pentest es una prueba puntual y puede ser útil si vas a lanzar un sistema nuevo o si manejas un volumen alto de datos. Para la mayoría de consultorios pequeños, primero conviene ordenar accesos, contraseñas, respaldos, correo y formularios web. Después, si hace falta, se evalúa una prueba más profunda."
+    },
+    {
+      "q": "¿Puedo usar WhatsApp para enviar resultados de laboratorio?",
+      "a": "WhatsApp puede ser práctico, pero no es un canal diseñado para datos clínicos sensibles. Si lo usas, limita la información al mínimo, evita enviar estudios completos y considera un portal del paciente o un enlace protegido. Lo importante es que el paciente sepa cómo se comparte su información y que tú tengas control de quién la recibe."
+    },
+    {
+      "q": "¿Qué hago primero si sospecho que me hackearon el expediente o las citas?",
+      "a": "Desconecta de la red el equipo afectado, no borres evidencia, cambia contraseñas desde un equipo limpio, avisa a tu proveedor del sistema y activa tu plan de respuesta. Si hay datos de pacientes comprometidos, documenta lo ocurrido y revisa tus obligaciones de protección de datos personales. No pagues rescates sin asesoría."
+    },
+    {
+      "q": "¿La vigilancia continua sustituye a mi proveedor de sistemas?",
+      "a": "No. Tu proveedor de sistemas administra la operación diaria; la vigilancia continua te ayuda a detectar señales de riesgo y a priorizar qué revisar. Son funciones distintas y conviene que trabajen coordinadas. Lo explico con más detalle en por qué tu proveedor de sistemas no es tu ciberseguridad."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI)",
+      "url": "https://home.inai.org.mx/"
+    },
+    {
+      "title": "Cybersecurity and Infrastructure Security Agency (CISA)",
+      "url": "https://www.cisa.gov/"
+    },
+    {
+      "title": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
