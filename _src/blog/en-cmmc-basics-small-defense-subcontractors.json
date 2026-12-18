@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "slug": "cmmc-basics-small-defense-subcontractors",
+  "pair": null,
+  "topic": "CMMC basics for small defense subcontractors",
+  "title": "CMMC Basics for Small Defense Subcontractors",
+  "h1": "CMMC Basics for Small Defense Subcontractors: What You Need to Know",
+  "description": "A plain-English guide to CMMC for small defense subcontractors: what the levels mean, what you must do, and how to get ready without overspending.",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "category": "Cybersecurity Compliance",
+  "readingMinutes": 6,
+  "intro": "<p>If you supply parts, services, or software to the US Department of Defense, you have probably heard about <strong>CMMC</strong> — the Cybersecurity Maturity Model Certification. It is not optional paperwork. It is a requirement that flows down from the DoD to primes and then to subcontractors like you.</p><p>This article explains CMMC in plain English: what it is, which level likely applies to you, what you actually have to do, and how a small company can prepare without hiring a large consulting firm. We will not promise you a certification or a timeline — those depend on your contracts and your assessor — but we will give you a clear, practical starting point.</p>",
+  "sections": [
+    {
+      "h2": "What CMMC Is and Why It Reached You",
+      "html": "<p>CMMC is the DoD's framework for verifying that defense contractors protect <strong>Controlled Unclassified Information (CUI)</strong> and <strong>Federal Contract Information (FCI)</strong>. FCI is information a contractor generates or receives under a federal contract that is not public. CUI is more sensitive unclassified government information that requires safeguarding.</p><p>The program is run by the DoD's Cyber AB-accredited ecosystem, and the requirements are published by NIST. The core technical requirements come from <strong>NIST SP 800-171</strong>, which describes 110 security practices for protecting CUI. CMMC wraps those practices in an assessment and certification process.</p><p>Why does it reach a small subcontractor? Because primes must flow the requirement down. If your customer's contract requires CMMC, your subcontract likely does too. Ignoring it can cost you the work — or put your customer's compliance at risk.</p><p>If you are new to security questionnaires in general, our guide on <a href=\"/en/blog/how-to-answer-a-customer-security-questionnaire-small-company/\">how to answer a customer's security questionnaire</a> is a useful companion to this article.</p>"
+    },
+    {
+      "h2": "The CMMC Levels, in Plain English",
+      "html": "<p>CMMC has three levels. Most small subcontractors will fall into Level 1 or Level 2.</p><ul><li><strong>Level 1 (Foundational):</strong> 17 basic safeguarding practices. It applies to companies that handle FCI but not CUI. Think of it as good hygiene: access control, awareness training, incident handling, maintenance, media protection, physical protection, and system integrity.</li><li><strong>Level 2 (Advanced):</strong> The 110 practices from NIST SP 800-171. It applies when you handle CUI. This is the level most primes push down to subcontractors who touch sensitive data.</li><li><strong>Level 3 (Expert):</strong> A smaller set of enhanced practices for the most sensitive programs. Most small businesses will not need this.</li></ul><p>The key question is: <em>do you handle CUI, or only FCI?</em> If you only make a part from a public drawing and never receive sensitive data, you may be at Level 1. If you receive technical data, schematics, or controlled documents, you are likely at Level 2. Ask your prime customer in writing — do not guess.</p>"
+    },
+    {
+      "h2": "What Level 1 Actually Requires",
+      "html": "<p>Level 1 is achievable for a small company. The 17 practices map to a handful of concrete actions:</p><ol><li><strong>Limit access.</strong> Only give employees access to the systems and data they need. Use individual accounts, not shared logins.</li><li><strong>Turn on multi-factor authentication.</strong> Start with email and remote access. Our guide on <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a> walks through the order.</li><li><strong>Patch and update.</strong> Keep operating systems, browsers, and applications current. Set a monthly patch routine.</li><li><strong>Use antivirus and endpoint protection.</strong> Make sure it is actually running and reporting.</li><li><strong>Train employees.</strong> Basic phishing and security awareness training, at least annually.</li><li><strong>Control removable media.</strong> Know who uses USB drives and why.</li><li><strong>Have a basic incident response plan.</strong> A one-page plan is enough to start. See our <a href=\"/en/blog/one-page-incident-response-plan-small-business/\">one-page incident response plan template</a>.</li><li><strong>Back up data.</strong> Follow the 3-2-1 rule. Our <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backup guide</a> explains how to set it up and prove it works.</li></ol><p>Document what you do. An assessor will ask for evidence, not just answers.</p>"
+    },
+    {
+      "h2": "What Level 2 Adds — and Where Small Companies Struggle",
+      "html": "<p>Level 2 is a bigger lift. The 110 NIST SP 800-171 practices cover access control, awareness, audit and accountability, configuration management, identification and authentication, incident response, maintenance, media protection, physical protection, risk assessment, security assessment, system and communications protection, and system and information integrity.</p><p>In practice, small subcontractors struggle with a few areas:</p><ul><li><strong>System security plans (SSPs).</strong> You need a written plan describing how you meet each practice. This is often the biggest documentation task.</li><li><strong>Plans of action and milestones (POA&amp;Ms).</strong> If you are not fully compliant yet, you document what is missing and when you will fix it.</li><li><strong>Audit logging and review.</strong> You need logs turned on and someone actually reviewing them.</li><li><strong>Boundary control.</strong> You must know where CUI lives and who can reach it. This is where an inventory of internet-facing systems helps. See <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">how to inventory everything your business exposes to the internet</a>.</li><li><strong>Email security.</strong> SPF, DKIM, and DMARC are expected. Our <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">step-by-step SPF, DKIM and DMARC guide</a> covers setup.</li></ul><p>You do not need to be perfect on day one, but you do need a credible plan and evidence of progress.</p>"
+    },
+    {
+      "h2": "A Practical Roadmap for a Small Subcontractor",
+      "html": "<p>Here is a sequence that works for most small companies:</p><ol><li><strong>Confirm your obligation in writing.</strong> Ask your prime customer which CMMC level applies and whether you handle FCI or CUI. Keep the answer.</li><li><strong>Define the boundary.</strong> Identify which systems, devices, and people touch CUI or FCI. Everything else is out of scope — but you must be able to prove the separation.</li><li><strong>Close the easy gaps first.</strong> MFA, patching, backups, antivirus, and employee training. These are cheap and high-impact.</li><li><strong>Write the SSP.</strong> Use the NIST SP 800-171 practices as a checklist. Describe what you do for each one. Be honest about gaps.</li><li><strong>Build the POA&amp;M.</strong> For every gap, write what you will do, who owns it, and when it will be done.</li><li><strong>Test your plan.</strong> Run a tabletop exercise. Can you detect and respond to a phishing email or a lost laptop?</li><li><strong>Get an outside review.</strong> Before an assessment, have someone independent check your evidence. A fresh set of eyes catches what you miss.</li></ol><p>If you want a broader view of how monitoring fits alongside assessments, see <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. pentest</a>.</p>"
+    },
+    {
+      "h2": "Common Mistakes That Cost Small Subcontractors",
+      "html": "<p>These are the mistakes we see most often:</p><ul><li><strong>Assuming the prime will handle it.</strong> The requirement flows down. You are responsible for your own environment.</li><li><strong>Treating CMMC as a one-time project.</strong> It is a practice, not a certificate on the wall. Controls drift, people leave, systems change.</li><li><strong>Buying tools without a plan.</strong> A tool that nobody reviews does not satisfy an audit requirement.</li><li><strong>Skipping documentation.</strong> If it is not written down, an assessor cannot verify it.</li><li><strong>Ignoring email and phishing.</strong> Most incidents start with a message. Our article on <a href=\"/en/blog/ai-powered-phishing-no-typos/\">AI-powered phishing without typos</a> explains why the old advice no longer works.</li><li><strong>Letting your IT provider and your security needs blur.</strong> Your IT provider keeps systems running; security is a separate discipline. See <a href=\"/en/blog/it-provider-vs-security-team-small-business/\">your IT provider is not your security team</a>.</li></ul>"
+    },
+    {
+      "h2": "How Continuous Monitoring Fits CMMC",
+      "html": "<p>CMMC is not a one-time event. The controls you document must keep working after the assessment. That is where continuous monitoring helps: it gives you ongoing visibility into what is exposed, what changed, and what needs attention — so your evidence stays current between reviews.</p><p>For small defense subcontractors, the practical goal is simple: know what you have, know what is exposed, and know when something changes. Whether you handle that internally or with outside help, the habit matters more than the tool. If you want to understand how continuous monitoring compares to a point-in-time test, read <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. pentest</a> and explore our <a href=\"/en/services/cybersecurity-monitoring/\">cybersecurity monitoring service</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need CMMC if I am only a subcontractor?",
+      "a": "Possibly. The requirement flows down from the DoD through primes to subcontractors. If your contract or your prime customer requires it, you need to comply. Ask your prime in writing which level applies and whether you handle FCI or CUI."
+    },
+    {
+      "q": "What is the difference between FCI and CUI?",
+      "a": "FCI is Federal Contract Information — information you generate or receive under a federal contract that is not public. CUI is Controlled Unclassified Information — more sensitive unclassified government information that requires safeguarding. Level 1 covers FCI; Level 2 covers CUI."
+    },
+    {
+      "q": "Can a small company do CMMC without a big consulting budget?",
+      "a": "Yes, especially at Level 1. Start with the basics: MFA, patching, backups, antivirus, training, and a one-page incident response plan. Document what you do. For Level 2, the documentation and evidence work is heavier, so plan for it and consider an independent review before assessment."
+    },
+    {
+      "q": "Is CMMC a one-time certification?",
+      "a": "No. CMMC requires ongoing compliance. Controls drift, systems change, and people leave. You need to keep your system security plan, evidence, and monitoring current between assessments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-171: Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations",
+      "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final"
+    },
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    }
+  ],
+  "related": [],
+  "generated": true
+}

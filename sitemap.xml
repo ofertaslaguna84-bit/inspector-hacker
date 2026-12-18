@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://inspectorhacker.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -1524,7 +1524,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -1563,6 +1563,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://inspectorhacker.com/en/blog/business-email-compromise-invoice-wire-fraud/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/en/blog/business-email-compromise-invoice-wire-fraud/"/>
+  </url>
+  <url>
+    <loc>https://inspectorhacker.com/en/blog/cmmc-basics-small-defense-subcontractors/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://inspectorhacker.com/en/blog/cmmc-basics-small-defense-subcontractors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/en/blog/cmmc-basics-small-defense-subcontractors/"/>
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/cost-of-a-cybersecurity-incident-small-business/</loc>
