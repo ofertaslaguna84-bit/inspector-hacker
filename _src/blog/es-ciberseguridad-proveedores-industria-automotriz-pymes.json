@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "slug": "ciberseguridad-proveedores-industria-automotriz-pymes",
+  "pair": null,
+  "topic": "Ciberseguridad para proveedores de la industria automotriz: lo que piden los clientes corporativos",
+  "title": "Ciberseguridad para proveedores automotrices",
+  "h1": "Ciberseguridad para proveedores de la industria automotriz: lo que piden los clientes corporativos",
+  "description": "Qué te van a pedir las armadoras y clientes corporativos en ciberseguridad, cómo prepararte sin gastar de más y qué revisar antes de firmar un contrato.",
+  "date": "2026-12-19",
+  "updated": "2026-12-19",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 7,
+  "intro": "<p>Si tu pyme le vende piezas, servicios, logística o ingeniería a una armadora o a un proveedor de primer nivel, ya no basta con cumplir calidad y entrega. Cada vez más, el área de compras te va a pedir evidencia de que proteges la información que compartes con ellos: planos, especificaciones, precios, datos de contacto, accesos a sus portales. No es un trámite: es una condición para seguir en la cadena de suministro.</p><p>La buena noticia es que no necesitas un departamento de ciberseguridad ni un pentest caro para pasar la mayoría de estas revisiones. Necesitas orden, evidencia y constancia. Aquí te explico qué suelen pedir, cómo prepararte y qué revisar antes de firmar.</p>",
+  "sections": [
+    {
+      "h2": "Por qué tu cliente corporativo te está preguntando esto",
+      "html": "<p>Las armadoras y los proveedores de primer nivel operan bajo esquemas de gestión de riesgo de proveedores. Su lógica es simple: si un atacante entra a tu empresa y desde ahí alcanza sus sistemas, el problema es de ellos también. Por eso te piden controles, no porque desconfíen de ti, sino porque tu red es parte de su cadena de suministro.</p><p>En la práctica esto se traduce en tres cosas que vas a ver en contratos y cuestionarios:</p><ul><li><strong>Confidencialidad:</strong> que los planos, cotizaciones y especificaciones no se filtren ni se compartan por canales informales.</li><li><strong>Continuidad:</strong> que un ransomware no te deje sin poder surtir durante semanas.</li><li><strong>Trazabilidad:</strong> que puedas decir quién tuvo acceso a qué y cuándo.</li></ul><p>Si nunca has llenado un cuestionario de seguridad de cliente, empieza por aquí: <a href=\"/blog/inventario-exposicion-internet-pyme/\">cómo hacer un inventario de lo que tu empresa tiene expuesto a internet</a>. Sin ese inventario, cualquier respuesta que des será a ciegas.</p>"
+    },
+    {
+      "h2": "La evidencia que sí convence a un auditor de cliente",
+      "html": "<p>Un cuestionario no se responde con «sí, lo tenemos». Se responde con algo que el cliente pueda verificar. Prepara una carpeta, aunque sea en la nube, con estos documentos:</p><ul><li>Lista de activos y responsables, con fecha de actualización.</li><li>Política de contraseñas y de acceso, en una página.</li><li>Captura de la configuración de MFA en los sistemas críticos.</li><li>Resultado de la configuración de SPF, DKIM y DMARC.</li><li>Bitácora de respaldos con la última prueba de restauración.</li><li>Plan de respuesta a incidentes con contactos.</li><li>Registro de capacitación de tu personal, aunque sea una sesión al año con lista de asistencia.</li></ul><p>Si usas Microsoft 365 o Google Workspace, hay configuraciones que casi nadie activa y que responden varias preguntas del cuestionario de un jalón: <a href=\"/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/\">Microsoft 365</a> y <a href=\"/blog/google-workspace-pymes-checklist-seguridad/\">Google Workspace</a>.</p>"
+    },
+    {
+      "h2": "Qué revisar antes de firmar el contrato con tu cliente",
+      "html": "<p>Antes de aceptar una cláusula de ciberseguridad, entiende qué te están obligando a hacer. Estos son los puntos que más problemas causan a pymes proveedoras:</p><ul><li><strong>Obligación de notificar incidentes en un plazo corto.</strong> Verifica que puedas cumplirlo. Si el plazo es de horas, necesitas un plan y un responsable con teléfono disponible.</li><li><strong>Derecho de auditoría.</strong> Es razonable, pero acota el alcance y pide aviso previo.</li><li><strong>Requisitos de certificación.</strong> No aceptes comprometerte a una certificación que no tienes ni tienes presupuesto para obtener. Pregunta si aceptan un plan de trabajo con fechas.</li><li><strong>Responsabilidad por incidentes.</strong> Revisa topes y exclusiones con tu abogado. No firmes responsabilidad ilimitada.</li><li><strong>Accesos que te dan.</strong> Si el cliente te da acceso a su portal, ese acceso también es tu responsabilidad. Usa cuentas propias, no compartidas.</li></ul><p>Y si tu cliente te comparte datos personales, revisa tus obligaciones bajo la ley mexicana: <a href=\"/blog/lfpdppp-ciberseguridad-pymes/\">lo básico de la LFPDPPP</a>.</p>"
+    },
+    {
+      "h2": "Errores que te pueden costar el contrato",
+      "html": "<p>Estos son los que vemos con más frecuencia en pymes proveedoras:</p><ul><li>Responder el cuestionario con «cumplimos» sin anexar evidencia.</li><li>Tener una sola cuenta de administrador compartida entre varias personas.</li><li>Respaldos que nunca se han restaurado.</li><li>Correo sin DMARC, lo que permite que suplanten tu dominio ante el cliente.</li><li>No tener a nadie identificado para atender un incidente en fin de semana.</li><li>Dejar que el proveedor de sistemas sea también el único que audita la seguridad.</li></ul><p>Ninguno de estos requiere una inversión enorme para corregirse. Requiere alguien con tiempo y método.</p>"
+    },
+    {
+      "h2": "Cómo se ve esto cuando lo vigilas de forma continua",
+      "html": "<p>La mayoría de las pymes proveedoras resuelven el cuestionario una vez, entregan la carpeta y vuelven a la operación. El problema es que la configuración se degrada: alguien abre un puerto para una prueba, se va un empleado y su cuenta queda activa, un certificado vence, aparece un dominio parecido al tuyo. El día que el cliente vuelve a preguntar, ya no es cierto lo que respondiste.</p><p>Por eso la vigilancia continua tiene sentido en este contexto: no se trata de un pentest anual, sino de revisar de forma permanente lo que tienes expuesto, si tus controles siguen activos y si apareció algo nuevo que te ponga en riesgo frente a tu cliente. Puedes ver la diferencia entre ambos enfoques en <a href=\"/vigilancia-vs-pentest/\">vigilancia vs. pentest</a> y cómo funciona el <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a>.</p><p>Si tu cliente te pide evidencia cada trimestre, la vigilancia continua te da justo eso: un registro de lo que se revisó y cuándo. Y si algo pasa, llegas a la conversación con datos, no con suposiciones. Eso, en la cadena de suministro automotriz, es lo que te mantiene en la lista de proveedores aprobados.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito una certificación para venderle a una armadora?",
+      "a": "Depende del cliente y del tipo de información que compartas. Algunos piden certificaciones formales y otros aceptan un cuestionario de seguridad con evidencia y un plan de trabajo. Antes de comprometerte, pregunta por escrito qué aceptan y no firmes una obligación de certificación que no puedas cumplir en el plazo."
+    },
+    {
+      "q": "¿Un pentest resuelve el cuestionario de seguridad de mi cliente?",
+      "a": "Un pentest te da una foto de un momento y sirve para detectar vulnerabilidades, pero no responde por sí solo preguntas sobre accesos, respaldos, correo o respuesta a incidentes. La mayoría de los cuestionarios piden controles operando de forma constante, no solo una prueba puntual."
+    },
+    {
+      "q": "¿Qué hago si mi cliente me pide notificar incidentes en menos de 24 horas?",
+      "a": "Antes de aceptar, define quién será el responsable de detectar y avisar, con qué medios y con qué respaldo si esa persona no está. Un plan de una página con contactos y pasos te permite cumplir plazos cortos sin improvisar."
+    },
+    {
+      "q": "¿Puedo empezar con lo básico si tengo presupuesto limitado?",
+      "a": "Sí. Cerrar accesos remotos abiertos, activar autenticación de dos factores, publicar SPF, DKIM y DMARC y probar un respaldo son acciones de bajo costo que responden buena parte de los cuestionarios. Lo importante es documentar lo que hiciste y mantenerlo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "title": "OWASP Top Ten",
+      "url": "https://owasp.org/www-project-top-ten/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
