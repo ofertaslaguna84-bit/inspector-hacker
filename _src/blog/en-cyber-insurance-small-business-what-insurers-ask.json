@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "slug": "cyber-insurance-small-business-what-insurers-ask",
+  "pair": null,
+  "topic": "Cyber insurance for small businesses: what insurers will ask before covering you",
+  "title": "Cyber insurance: what insurers ask small businesses",
+  "h1": "Cyber insurance for small businesses: what insurers will ask before covering you",
+  "description": "Before a cyber insurer quotes you, it will ask about backups, MFA, email security, incident response and more. Here is what to prepare and how to answer.",
+  "date": "2026-12-20",
+  "updated": "2026-12-20",
+  "category": "Cybersecurity",
+  "readingMinutes": 6,
+  "intro": "<p>If you are shopping for cyber insurance, the application is not a formality. Insurers are underwriting a risk: they want to know how likely you are to have an incident, and how well you would contain it. For a small business, that means questions about backups, multi-factor authentication, email security, remote access, employee training and what you would actually do if a laptop were stolen or a payment were redirected.</p><p>The good news: most of what insurers ask is basic security hygiene you should already have. The bad news: if you cannot show it, you may get a higher premium, a higher deductible, exclusions, or a denial. This article walks through the questions you are likely to face, how to prepare evidence, and what to fix before you apply.</p>",
+  "sections": [
+    {
+      "h2": "1. What insurers are really trying to find out",
+      "html": "<p>Underwriters are not testing whether you are a security expert. They are estimating three things: how an attacker would get in, how far they could get, and how fast you could recover. Every question on the application maps to one of those.</p><ul><li><strong>Entry points:</strong> email, remote desktop, weak or reused passwords, unpatched software, exposed servers, third-party vendors.</li><li><strong>Blast radius:</strong> whether one compromised account can reach finance, customer data or backups.</li><li><strong>Recovery:</strong> whether you have tested backups, a written plan and someone accountable for responding.</li></ul><p>Answer honestly and specifically. An application that says \"we have strong security\" with no detail is weaker than one that says \"MFA is enforced on email and remote access; backups run nightly and we restore-test quarterly.\" If you are unsure what you currently expose, start with <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">how to inventory everything your business exposes to the internet</a>.</p>"
+    },
+    {
+      "h2": "2. The core questions: backups, MFA and access",
+      "html": "<p>These three areas come up on almost every small-business cyber application.</p><h3>Backups</h3><ul><li>Do you back up critical systems and data? How often?</li><li>Are backups encrypted and stored separately from your production network?</li><li>Are backups immutable or offline, so ransomware cannot encrypt them?</li><li>When did you last test a restore, and who did it?</li></ul><p>Insurers increasingly ask whether backups are isolated. A backup that sits on the same network with the same admin credentials is not much protection. Our guide to <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups for small businesses</a> explains how to set this up and prove it works.</p><h3>Multi-factor authentication</h3><ul><li>Is MFA enabled on email, VPN, remote desktop, banking and admin accounts?</li><li>Is it enforced for all users, or optional?</li><li>Are there shared accounts or exceptions?</li></ul><p>Be precise about where MFA is on and where it is not. If you have gaps, fix the highest-risk accounts first: see <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">multi-factor authentication: where to turn it on first</a>.</p><h3>Access and remote work</h3><ul><li>Who has administrator rights?</li><li>Do you use remote desktop or VPN, and is it exposed to the internet?</li><li>Do you revoke access when employees leave?</li><li>Do you have a list of accounts and who owns them?</li></ul><p>Exposed remote desktop is a common ransomware entry point. If you are unsure, read <a href=\"/en/blog/rdp-exposed-to-internet-ransomware-front-door/\">why RDP exposed to the internet is the ransomware front door</a>.</p>"
+    },
+    {
+      "h2": "3. Email, phishing and payment fraud questions",
+      "html": "<p>Email is where most small-business incidents start, so expect detailed questions.</p><ul><li>Do you use SPF, DKIM and DMARC to stop spoofed email?</li><li>Do you have phishing or spam filtering, and who manages it?</li><li>Do you train employees on phishing, and how often?</li><li>Do you have a documented process to verify payment or bank-detail changes?</li><li>Have you had a business email compromise or wire fraud attempt in the past few years?</li></ul><p>If you cannot answer the DMARC question, fix it before you apply. Our step-by-step guide to <a href=\"/en/blog/spf-dkim-dmarc-step-by-step-small-business/\">SPF, DKIM and DMARC</a> covers the setup. For the payment side, <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">how invoice and wire fraud works</a> gives you a process you can describe to an underwriter.</p>"
+    },
+    {
+      "h2": "4. Incident response, vendors and regulatory questions",
+      "html": "<p>Insurers want to know what happens after an incident, not just whether you can prevent one.</p><ul><li>Do you have a written incident response plan? Who activates it?</li><li>Do you have contact details for legal counsel, IT support and your insurer's breach hotline?</li><li>Do you know your notification obligations to customers, regulators or partners?</li><li>Which vendors or cloud providers hold your data, and do you review their security?</li><li>Do you have cyber coverage in your general liability policy, or is this a standalone policy?</li></ul><p>A one-page plan is enough to start. Use our <a href=\"/en/blog/one-page-incident-response-plan-small-business/\">one-page incident response plan template</a>. If you are in a regulated sector, mention the specific rule you follow, such as the <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">FTC Safeguards Rule</a> or <a href=\"/en/blog/hipaa-security-basics-small-medical-dental-practices/\">HIPAA security basics</a>.</p>"
+    },
+    {
+      "h2": "5. How to prepare evidence before you apply",
+      "html": "<p>Do not wait for the application to start collecting proof. Build a small folder now.</p><ol><li><strong>Backup evidence:</strong> a screenshot or report showing backup schedule, storage location and the date of the last successful restore test.</li><li><strong>MFA evidence:</strong> a list of systems with MFA enforced, and any exceptions with a reason.</li><li><strong>Email evidence:</strong> your DMARC record and filtering configuration summary.</li><li><strong>Access evidence:</strong> a current list of admin accounts and remote access methods.</li><li><strong>Plan evidence:</strong> your incident response plan and the name of the person who owns it.</li><li><strong>Training evidence:</strong> dates of the last phishing training and who completed it.</li></ol><p>Keep it factual. If a control is missing, say so and describe the date you will fix it. Underwriters respond better to a clear remediation plan than to vague claims.</p>"
+    },
+    {
+      "h2": "6. Common mistakes that raise premiums or cause denials",
+      "html": "<ul><li><strong>Claiming MFA everywhere when it is not.</strong> A single exception can become a coverage dispute after a claim.</li><li><strong>Backups that were never tested.</strong> Insurers ask for restore dates because untested backups fail.</li><li><strong>No written plan.</strong> \"We would figure it out\" is not an answer.</li><li><strong>Ignoring third parties.</strong> If a vendor holds your data, the insurer will ask how you vet them.</li><li><strong>Not reading exclusions.</strong> Check what is excluded, such as funds transfer fraud, social engineering or unencrypted devices.</li></ul><p>If your IT provider handles security, clarify who owns each control. Our article on <a href=\"/en/blog/it-provider-vs-security-team-small-business/\">your IT provider versus your security team</a> helps you split responsibilities before the insurer asks.</p>"
+    },
+    {
+      "h2": "7. Where continuous monitoring fits",
+      "html": "<p>Insurance is a snapshot: it reflects what you could show on the day you applied. Your actual risk changes every week as new devices, accounts, domains and software appear. That is why many small businesses pair insurance with ongoing visibility: regular checks of what is exposed to the internet, whether MFA and email protections are still on, whether new look-alike domains target your brand, and whether backups are still running.</p><p>You do not need a large security team for that. You need a repeatable process and someone accountable for it. Start with the basics on our <a href=\"/en/cybersecurity-for-small-business/\">cybersecurity for small business</a> page, and review what continuous monitoring covers compared with a one-time test in <a href=\"/en/monitoring-vs-pentest/\">monitoring versus pentest</a>. The goal is simple: when the next insurance renewal or customer questionnaire arrives, your answers are already true.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need cyber insurance if I already have good security?",
+      "a": "Insurance and security solve different problems. Security reduces the chance and impact of an incident; insurance transfers some of the financial cost that remains. Most insurers will still ask detailed security questions, and good controls usually improve your terms."
+    },
+    {
+      "q": "What if I cannot answer yes to every question on the application?",
+      "a": "Say so honestly and describe your plan and timeline to fix the gap. Underwriters often prefer a clear remediation plan over vague claims. Fix the highest-risk items first, such as MFA on email and remote access, tested backups and DMARC."
+    },
+    {
+      "q": "Will a cyber insurer ask about my IT provider or cloud vendors?",
+      "a": "Yes. Insurers want to know who manages your systems, which vendors hold your data and how you review their security. Have a list ready and be clear about which controls your IT provider owns and which you own."
+    },
+    {
+      "q": "How often should I review my cyber insurance application answers?",
+      "a": "At every renewal and whenever something changes: new staff, new cloud tools, new remote access, a new vendor or a move to a new office. Keep your evidence folder updated so the answers stay accurate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST: Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "SBA: Cybersecurity for small businesses",
+      "url": "https://www.sba.gov/business-guide/manage-your-business/strengthen-your-cybersecurity"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
