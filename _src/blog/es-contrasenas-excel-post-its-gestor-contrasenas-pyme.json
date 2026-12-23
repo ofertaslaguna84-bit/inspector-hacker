@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "contrasenas-excel-post-its-gestor-contrasenas-pyme",
+  "pair": null,
+  "topic": "Contraseñas en Excel y post-its: cómo pasar a un gestor de contraseñas en la empresa",
+  "title": "De Excel y post-its a un gestor de contraseñas",
+  "h1": "Contraseñas en Excel y post-its: cómo pasar a un gestor de contraseñas en la empresa",
+  "description": "Guía práctica para pymes: cómo dejar Excel y los post-its y migrar a un gestor de contraseñas con orden, reglas claras y sin frenar la operación.",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 6,
+  "intro": "<p>Si en tu empresa las contraseñas viven en un archivo de Excel en la carpeta compartida, en un cuaderno o en post-its pegados al monitor, el problema no es la comodidad: es que cualquiera con acceso a esa carpeta, a esa foto o a esa oficina tiene las llaves de tu correo, tu banco, tu facturación y tu sistema. Y cuando alguien se va de la empresa, nadie sabe qué contraseñas tenía ni cuáles hay que cambiar.</p><p>La buena noticia es que migrar a un gestor de contraseñas no requiere un proyecto de meses ni un presupuesto enorme. Requiere orden, una decisión clara de quién administra qué y una tarde de trabajo bien planeada. Aquí tienes el camino completo, con pasos que puedes ejecutar esta semana.</p>",
+  "sections": [
+    {
+      "h2": "Por qué Excel y los post-its son un riesgo real (no un tema de cultura)",
+      "html": "<p>Un archivo de Excel con contraseñas tiene tres fallas de fondo:</p><ul><li><strong>No hay control de quién lo ve.</strong> Se comparte por correo, se sube a la nube con permisos abiertos o se copia a una USB. No sabes cuántas copias existen.</li><li><strong>No hay rastro de uso.</strong> Si alguien entra a tu correo o a tu portal bancario con la contraseña correcta, no hay forma de saber si fue un empleado, un exempleado o un atacante.</li><li><strong>Se vuelve obsoleto.</strong> Nadie actualiza el Excel cuando cambia una contraseña, así que el archivo termina con datos falsos y la gente vuelve al post-it.</li></ul><p>El post-it es peor porque está a la vista de visitas, proveedores, personal de limpieza y cualquiera que pase frente al escritorio. Y una foto del escritorio compartida en un chat de trabajo ya es una fuga.</p><p>Si sospechas que alguna de esas contraseñas ya se filtró, revisa primero <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron y qué hacer</a> antes de migrar: no tiene sentido mover credenciales comprometidas a un gestor nuevo.</p>"
+    },
+    {
+      "h2": "Qué hace un gestor de contraseñas y qué no hace",
+      "html": "<p>Un gestor de contraseñas es una bóveda cifrada donde se guardan credenciales, notas seguras y, en algunos casos, llaves de acceso. Cada persona entra con una contraseña maestra (o con biometría) y ve solo lo que le corresponde.</p><p>Lo que sí resuelve:</p><ul><li>Genera contraseñas largas y únicas por servicio.</li><li>Comparte credenciales sin enviarlas por correo ni por WhatsApp.</li><li>Registra quién vio o usó cada credencial, según el plan.</li><li>Permite revocar accesos cuando alguien sale de la empresa.</li><li>Rellena contraseñas en el navegador y en el celular.</li></ul><p>Lo que no resuelve por sí solo:</p><ul><li>Un correo comprometido por phishing. Para eso necesitas revisar <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">cómo reconocer phishing con IA</a>.</li><li>Un servidor con escritorio remoto abierto a internet. Eso se atiende aparte, como explicamos en <a href=\"/blog/rdp-abierto-a-internet-puerta-ransomware-pymes/\">RDP abierto a internet</a>.</li><li>La falta de reglas internas sobre quién debe tener qué acceso.</li></ul><p>El gestor es una herramienta; el control de accesos es una decisión de gestión.</p>"
+    },
+    {
+      "h2": "Antes de migrar: inventario y limpieza en una hoja",
+      "html": "<p>No vacíes el Excel tal cual dentro del gestor. Primero limpia. Haz una lista con estas columnas: servicio, URL, usuario, quién lo necesita, si tiene doble factor (2FA) y si la contraseña actual se reutiliza en otro lado.</p><ol><li><strong>Lista los servicios críticos primero:</strong> correo corporativo, banca en línea, facturación, SAT, plataformas de nómina, tienda en línea, redes sociales del negocio y accesos de administrador de tu proveedor de TI.</li><li><strong>Marca los que comparten varias personas.</strong> Esos son los que más urge sacar del Excel.</li><li><strong>Detecta contraseñas repetidas.</strong> Si la misma clave abre el correo y el banco, esa es prioridad uno.</li><li><strong>Identifica cuentas huérfanas.</strong> Correos de exempleados, cuentas de agencias que ya no trabajan contigo, accesos de practicantes.</li><li><strong>Anota quién debe conservar cada acceso</strong> después de la migración. Si nadie lo necesita, se elimina.</li></ol><p>Este inventario te sirve también para revisar qué tienes expuesto a internet, tema que tratamos en <a href=\"/blog/inventario-exposicion-internet-pyme/\">cómo hacer un inventario de lo que tu empresa tiene expuesto a internet</a>.</p>"
+    },
+    {
+      "h2": "Elegir el gestor sin complicarte",
+      "html": "<p>Para una pyme, la decisión se reduce a tres preguntas:</p><ul><li><strong>¿Tu equipo ya vive en Microsoft 365 o Google Workspace?</strong> Ambos tienen opciones empresariales de gestión de contraseñas que se integran con el inicio de sesión que ya usas. Si estás en Microsoft 365, revisa también <a href=\"/blog/microsoft-365-pymes-configuraciones-seguridad-que-nadie-activa/\">las configuraciones de seguridad que casi nadie activa</a>.</li><li><strong>¿Necesitas compartir credenciales entre áreas?</strong> Si sí, busca un gestor con carpetas compartidas y permisos por grupo, no solo bóvedas personales.</li><li><strong>¿Tienes personal en planta o en campo?</strong> Necesitas que funcione bien en celular y que permita acceso sin conexión.</li></ul><p>No elijas por precio solamente. Elige por facilidad de uso: si tu equipo no lo adopta, en dos semanas vuelven los post-its. Y no inventes un proceso de recuperación improvisado: define desde el día uno quién es el administrador y cómo se recupera el acceso si esa persona no está.</p>"
+    },
+    {
+      "h2": "Plan de migración en cinco pasos",
+      "html": "<p>Este es el orden que funciona en empresas pequeñas:</p><ol><li><strong>Día 1: crea la bóveda y define administradores.</strong> Nombra a una persona responsable y a un respaldo. Esa persona no debe ser la misma que administra todo el TI si puedes evitarlo.</li><li><strong>Día 2: migra primero las cuentas críticas.</strong> Correo, banca, facturación y accesos de administrador. Cambia cada contraseña por una nueva, larga y única, generada por el gestor. Activa 2FA donde se pueda.</li><li><strong>Día 3: migra las cuentas compartidas.</strong> Crea carpetas por área (administración, ventas, operaciones) y da acceso solo a quien lo necesita. Deja de mandar contraseñas por WhatsApp desde ese día.</li><li><strong>Día 4: capacita en 30 minutos.</strong> Muestra cómo entrar, cómo buscar una credencial, cómo compartirla y qué hacer si alguien la pide por mensaje. Enfatiza que nadie debe pedir la contraseña maestra.</li><li><strong>Día 5: borra el Excel y los post-its.</strong> Elimina el archivo de la carpeta compartida, de la nube y de las USB conocidas. Revisa que no queden copias en correos viejos. Si el archivo estaba en una carpeta con historial de versiones, borra también esas versiones.</li></ol><p>Después de la migración, establece una regla simple: <strong>toda credencial nueva se crea directamente en el gestor</strong>. Si alguien pide una contraseña por chat, la respuesta es compartirla desde el gestor, no escribirla.</p>"
+    },
+    {
+      "h2": "Reglas mínimas para que no se regrese al Excel",
+      "html": "<ul><li><strong>Una contraseña maestra fuerte y con 2FA.</strong> Sin excepciones, incluso para dirección.</li><li><strong>Nadie comparte su usuario personal.</strong> Las cuentas compartidas se comparten desde el gestor, no con la clave maestra.</li><li><strong>Altas y bajas con checklist.</strong> Cuando alguien entra, se le dan accesos por grupo. Cuando sale, se revocan el mismo día. Esto aplica también a proveedores y agencias.</li><li><strong>Revisión trimestral.</strong> Una hora cada tres meses para revisar quién tiene acceso a qué y eliminar cuentas que ya no se usan.</li><li><strong>Prohibido guardar contraseñas en el navegador del equipo compartido.</strong> Si se usa, que sea con el perfil de la empresa y no en equipos de recepción o mostrador.</li></ul><p>Si tu proveedor de sistemas administra accesos, aclara por escrito quién tiene la contraseña maestra y cómo se te entrega el control. Ese punto lo desarrollamos en <a href=\"/blog/proveedor-de-sistemas-no-es-tu-ciberseguridad/\">por qué tu proveedor de sistemas no es tu área de ciberseguridad</a>.</p>"
+    },
+    {
+      "h2": "Después de migrar: qué revisar cada mes",
+      "html": "<p>Migrar es el primer paso; mantenerlo es lo que evita recaídas. Cada mes, revisa tres cosas:</p><ul><li><strong>Cuentas nuevas fuera del gestor.</strong> Pregunta al equipo si alguien creó una cuenta y guardó la contraseña en otro lado.</li><li><strong>Accesos de personas que ya no están.</strong> Compara la lista de empleados activos contra los grupos del gestor.</li><li><strong>Alertas de inicio de sesión.</strong> Revisa si hay accesos desde ubicaciones o dispositivos que no reconoces en correo, banca y plataformas críticas.</li></ul><p>Ese último punto es donde entra la vigilancia continua: un gestor de contraseñas protege el acceso, pero no te avisa si alguien ya entró con una credencial válida desde otro país, si tu dominio apareció en una lista de credenciales filtradas o si un servidor tuyo quedó expuesto. Esa capa de monitoreo es la que complementa el trabajo de ordenar las contraseñas. Si quieres ver cómo se compara con un pentest tradicional, revisa <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>; y si quieres entender qué incluye un servicio de este tipo para una pyme, entra a <a href=\"/servicios/monitoreo-de-ciberseguridad/\">monitoreo de ciberseguridad</a>.</p><p>No se trata de comprar más herramientas, sino de que las que ya usas tengan dueño, reglas y alguien que las revise. Empieza por el inventario y la bóveda; el resto se acomoda.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo usar un gestor de contraseñas gratuito en mi empresa?",
+      "a": "Puedes empezar con una versión gratuita para probar, pero para uso empresarial necesitas funciones de administración, carpetas compartidas, control de accesos y registro de actividad. Revisa que el plan que elijas permita dar de baja a un empleado y revocar sus accesos sin perder las credenciales de la empresa."
+    },
+    {
+      "q": "¿Qué hago si alguien de mi equipo se niega a usar el gestor?",
+      "a": "Primero entiende por qué: casi siempre es miedo a perder acceso o flojera de aprender. Resuelve con una capacitación corta, un responsable claro y una regla simple: si la contraseña no está en el gestor, no es una contraseña válida de la empresa. No negocies el uso de post-its."
+    },
+    {
+      "q": "¿Necesito cambiar todas las contraseñas el mismo día?",
+      "a": "No. Empieza por las críticas: correo, banca, facturación, SAT y accesos de administrador. Esas son las que más daño hacen si se filtran. Las demás las puedes migrar por área en los siguientes días, pero no dejes pasar más de dos semanas para borrar el Excel."
+    },
+    {
+      "q": "¿Un gestor de contraseñas me protege de ransomware?",
+      "a": "Te ayuda a que las credenciales no estén a la vista y a revocar accesos rápido, pero no impide que alguien entre por un escritorio remoto abierto o por un correo de phishing. Para eso necesitas revisar tus accesos expuestos y tu plan de respuesta; puedes empezar con nuestro artículo sobre RDP abierto a internet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: More than a Password",
+      "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords"
+    },
+    {
+      "title": "NIST: Digital Identity Guidelines (SP 800-63B)",
+      "url": "https://pages.nist.gov/800-63-3/sp800-63b.html"
+    },
+    {
+      "title": "OWASP: Authentication Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
