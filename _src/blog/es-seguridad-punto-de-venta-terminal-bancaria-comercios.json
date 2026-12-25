@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "seguridad-punto-de-venta-terminal-bancaria-comercios",
+  "pair": null,
+  "topic": "Seguridad del punto de venta y la terminal bancaria en comercios",
+  "title": "Seguridad del punto de venta y la terminal bancaria",
+  "h1": "Seguridad del punto de venta y la terminal bancaria en comercios",
+  "description": "Protege tu punto de venta y terminal bancaria con medidas prácticas: segmentación, contraseñas, cifrado, respaldos y vigilancia continua para pymes en México.",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 6,
+  "intro": "<p>Si tienes un comercio, tu punto de venta (POS) y tu terminal bancaria son la caja registradora y la puerta de entrada a tu dinero. Un descuido —una terminal conectada a la red equivocada, un usuario compartido, una actualización pendiente— puede convertirse en cobros no reconocidos, robo de datos de tarjetas o un fraude que te cueste clientes y confianza. La buena noticia: no necesitas un pentest caro para blindar lo básico. Aquí tienes pasos concretos para dueños y gerentes de pymes, sin tecnicismos innecesarios.</p>",
+  "sections": [
+    {
+      "h2": "Qué es el punto de venta y por qué es un blanco fácil",
+      "html": "<p>El punto de venta incluye la computadora o tableta con el software de caja, la terminal bancaria (la que lee la tarjeta), el lector de código de barras, la impresora de tickets y, muchas veces, la conexión a internet. La terminal bancaria es un dispositivo que se comunica con el banco para autorizar pagos; el POS es el sistema que registra la venta.</p><p>El riesgo aparece cuando todo vive en la misma red del negocio, con contraseñas débiles, sin actualizaciones y con acceso remoto abierto. Un atacante no necesita ser un genio: a veces solo aprovecha que la terminal tiene una contraseña de fábrica o que el Wi-Fi de clientes está conectado a la misma red que la caja.</p><p>Antes de comprar herramientas, entiende tu mapa: ¿qué dispositivos hay, quién los usa, qué red usan y quién los administra? Si no puedes responderlo, empieza por ahí. Te ayuda tener un <a href=\"/blog/inventario-exposicion-internet-pyme/\">inventario de lo que tu empresa tiene expuesto a internet</a>.</p>"
+    },
+    {
+      "h2": "Separa la red de la caja de la red de clientes",
+      "html": "<p>La medida con más impacto y menor costo es segmentar. La red de tu punto de venta y terminal bancaria no debe ser la misma que usan los clientes para Wi-Fi, ni la misma que usa el área administrativa para correo y navegación.</p><ul><li><strong>Red separada para POS y terminal:</strong> usa una VLAN o una red Wi-Fi distinta, con su propia contraseña.</li><li><strong>Wi-Fi de clientes aislado:</strong> activa la opción de \"red de invitados\" y bloquea que esos dispositivos vean la red de caja.</li><li><strong>Sin internet abierto para la terminal:</strong> si la terminal no necesita internet, no la conectes; si lo necesita, limita a los puertos y destinos que el proveedor indique.</li><li><strong>Cambia contraseñas de fábrica:</strong> router, módem, terminal y software de caja. Nada de \"admin/admin\".</li></ul><p>Si tu proveedor de sistemas administra la red, pídele por escrito que confirme la segmentación. Recuerda que <a href=\"/blog/proveedor-de-sistemas-no-es-tu-ciberseguridad/\">tu proveedor de sistemas no es tu área de ciberseguridad</a>; tú necesitas verificar.</p>"
+    },
+    {
+      "h2": "Contraseñas, usuarios y accesos al POS",
+      "html": "<p>El error más común en comercios pequeños es una sola contraseña para todos y usuarios compartidos. Eso hace imposible saber quién hizo qué y facilita el abuso interno o el acceso de un tercero.</p><ol><li><strong>Una cuenta por persona:</strong> cada cajero, gerente o administrador con su propio usuario y contraseña.</li><li><strong>Contraseñas largas y únicas:</strong> mínimo 12 caracteres; no reutilices la del correo o la del banco.</li><li><strong>Bloqueo automático:</strong> activa bloqueo de pantalla a los pocos minutos de inactividad.</li><li><strong>Permisos mínimos:</strong> el cajero no necesita acceso a reportes financieros ni a configuración.</li><li><strong>Baja de usuarios:</strong> cuando alguien deja el negocio, desactiva su acceso el mismo día.</li><li><strong>Gestor de contraseñas:</strong> si hoy usas Excel o post-its, cambia a un gestor; aquí te explico <a href=\"/blog/contrasenas-excel-post-its-gestor-contrasenas-pyme/\">cómo pasar a un gestor de contraseñas en la empresa</a>.</li></ol><p>Y revisa si tus contraseñas ya circulan en filtraciones: <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</p>"
+    },
+    {
+      "h2": "Terminal bancaria: lo que sí puedes controlar",
+      "html": "<p>La terminal bancaria suele ser administrada por el banco o el proveedor de pagos, pero tú controlas su entorno. Estas son acciones concretas:</p><ul><li><strong>No la conectes a redes abiertas:</strong> si usa Wi-Fi, que sea una red dedicada y con contraseña fuerte.</li><li><strong>Actualiza el software:</strong> cuando el proveedor libere actualizaciones, aplícalas; no pospongas.</li><li><strong>Revisa quién la manipula:</strong> solo personal autorizado; si alguien pide \"revisarla\" sin identificación, no la entregues.</li><li><strong>Verifica el recibo y el monto:</strong> capacita a cajeros para detectar dispositivos extraños o etiquetas sobre el lector.</li><li><strong>Reporta anomalías al banco:</strong> cobros duplicados, terminal lenta o mensajes raros; no esperes.</li><li><strong>No compartas el NIP ni contraseñas de la terminal:</strong> ni por WhatsApp ni por teléfono.</li></ul><p>Si tu terminal permite acceso remoto para soporte, pide que sea solo cuando se solicite y con autorización tuya. Un acceso remoto permanente es una puerta abierta; es el mismo problema que explicamos en <a href=\"/blog/rdp-abierto-a-internet-puerta-ransomware-pymes/\">RDP abierto a internet</a>.</p>"
+    },
+    {
+      "h2": "Actualizaciones, respaldos y protección del equipo",
+      "html": "<p>El software de caja y el sistema operativo deben estar actualizados. Un POS sin parches es un blanco fácil. Define una rutina semanal:</p><ol><li><strong>Actualiza el sistema operativo y el software de caja</strong> (idealmente fuera de horario).</li><li><strong>Activa el firewall</strong> del equipo y del router.</li><li><strong>Instala antivirus reconocido</strong> y revisa alertas.</li><li><strong>Respalda la base de ventas</strong> con la regla 3-2-1: tres copias, dos medios, una fuera del local. Aquí tienes <a href=\"/blog/respaldos-3-2-1-pymes-como-hacerlos-y-probar-que-sirven/\">cómo hacer respaldos 3-2-1 y probar que sirven</a>.</li><li><strong>Prueba la restauración</strong> al menos una vez al trimestre; un respaldo que no se prueba no sirve.</li><li><strong>Cifra discos y respaldos</strong> si contienen datos de clientes o ventas.</li></ol><p>Si tu POS corre en Windows, desactiva cuentas innecesarias y no uses el equipo de caja para navegar o revisar correo. Un correo de phishing puede tumbar la caja; revisa <a href=\"/blog/phishing-con-ia-sin-faltas-de-ortografia/\">phishing con IA</a>.</p>"
+    },
+    {
+      "h2": "Fraude, proveedores y respuesta ante incidentes",
+      "html": "<p>El fraude en comercios no siempre es técnico. Puede ser una llamada que pide \"confirmar\" la terminal, un correo con una factura con otra CLABE o un supuesto soporte que pide acceso remoto. Capacita a tu equipo:</p><ul><li><strong>Nadie del banco pide NIP, contraseñas ni acceso remoto por teléfono.</strong></li><li><strong>Verifica pagos y facturas</strong> por un canal conocido antes de transferir; revisa <a href=\"/blog/fraude-factura-otra-clabe-como-protegerte/\">fraude de la factura con otra CLABE</a>.</li><li><strong>Proveedores:</strong> antes de contratar soporte, revisa <a href=\"/blog/que-revisar-antes-de-contratar-proveedor-sistemas-ti/\">qué revisar antes de contratar a un proveedor de sistemas o TI</a>.</li><li><strong>Plan de respuesta:</strong> ten a la mano qué hacer en la primera hora; usa esta <a href=\"/blog/plan-respuesta-incidentes-pyme-una-pagina/\">plantilla de plan de respuesta a incidentes</a>.</li><li><strong>Reporta al banco y a la policía cibernética</strong> si hay cobros no reconocidos o robo de datos.</li></ul><p>Si manejas datos personales de clientes, revisa lo básico de la <a href=\"/blog/lfpdppp-ciberseguridad-pymes/\">LFPDPPP</a> para no exponerte a sanciones.</p>"
+    },
+    {
+      "h2": "Vigilancia continua: detectar lo que no ves a simple vista",
+      "html": "<p>Hacer lo anterior te baja el riesgo, pero no te dice si alguien ya está dentro o si un dispositivo nuevo apareció en tu red. Ahí es donde la vigilancia continua marca diferencia: revisar accesos, cambios de configuración, dispositivos desconocidos y alertas de seguridad sin depender de que alguien \"se acuerde\" de revisar.</p><p>No se trata de comprar la herramienta más cara, sino de tener visibilidad y un responsable. Si quieres entender cómo se compara con un pentest, lee <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>. Y si buscas un punto de partida para tu pyme, revisa <a href=\"/planes/\">nuestros planes</a> o el <a href=\"/servicios/monitoreo-de-ciberseguridad/\">servicio de monitoreo de ciberseguridad</a>. La meta es simple: que un incidente en tu punto de venta se detecte en horas, no en semanas.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito cambiar mi terminal bancaria si mi comercio es pequeño?",
+      "a": "No necesariamente. Primero revisa que la terminal esté en una red separada, con contraseña fuerte, actualizada y manipulada solo por personal autorizado. Si el banco o proveedor ofrece actualizaciones de seguridad, aplícalas. Cambiarla solo tiene sentido si el proveedor lo indica o si detectas anomalías recurrentes."
+    },
+    {
+      "q": "¿Puedo usar el mismo Wi-Fi para clientes y para la caja?",
+      "a": "No es recomendable. La red de clientes debe estar aislada de la red del punto de venta y de la terminal bancaria. Activa una red de invitados y verifica que no pueda ver los dispositivos de caja."
+    },
+    {
+      "q": "¿Qué hago si sospecho un cobro no reconocido o un acceso extraño al POS?",
+      "a": "Desconecta el equipo de la red, no borres evidencia, cambia contraseñas desde un dispositivo limpio, reporta al banco y a tu proveedor de pagos, y sigue tu plan de respuesta a incidentes. Si manejas datos personales, evalúa si debes notificar conforme a la LFPDPPP."
+    },
+    {
+      "q": "¿La vigilancia continua reemplaza al antivirus o al firewall?",
+      "a": "No. Son capas distintas. El antivirus y el firewall ayudan a bloquear; la vigilancia continua te ayuda a detectar y responder. Lo ideal es combinarlas con buenas prácticas de contraseñas, segmentación, actualizaciones y respaldos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    },
+    {
+      "title": "NIST: Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "FTC: Cybersecurity for Small Businesses",
+      "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
