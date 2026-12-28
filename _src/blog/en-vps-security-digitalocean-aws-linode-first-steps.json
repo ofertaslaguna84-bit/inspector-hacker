@@ -1,0 +1,78 @@
+{
+  "lang": "en",
+  "slug": "vps-security-digitalocean-aws-linode-first-steps",
+  "pair": null,
+  "topic": "VPS security on DigitalOcean, AWS or Linode: first steps",
+  "title": "VPS Security on DigitalOcean, AWS or Linode: First Steps",
+  "h1": "VPS Security on DigitalOcean, AWS or Linode: First Steps",
+  "description": "A practical first-day checklist to secure a VPS on DigitalOcean, AWS or Linode: SSH keys, firewall, updates, backups and monitoring.",
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "category": "Cloud Security",
+  "readingMinutes": 6,
+  "intro": "<p>You rented a VPS on DigitalOcean, AWS or Linode and your site or app is live. Good. Now secure it before someone else finds it. This guide gives you the first steps in plain English, with commands and settings you can apply today. No prior security background needed.</p>",
+  "sections": [
+    {
+      "h2": "1. Lock down SSH access",
+      "html": "<p>SSH is how you manage the server. It is also the first thing attackers try. Make it harder to reach.</p><ul><li><strong>Use SSH keys, not passwords.</strong> Generate a key pair on your computer and add the public key to the server. Then disable password login in /etc/ssh/sshd_config by setting PasswordAuthentication no and PermitRootLogin no. Restart SSH and test a new session before closing your current one.</li><li><strong>Change the default port only if you understand the trade-off.</strong> Moving SSH from port 22 reduces noise but is not a security control by itself. Keep key-only auth as the real protection.</li><li><strong>Limit who can connect.</strong> Use your cloud firewall or ufw to allow SSH only from your office IP or a VPN. If your IP changes often, at least restrict to your country if your provider supports it.</li><li><strong>Add a second factor where possible.</strong> Some providers and SSH setups support hardware keys or time-based codes. Use them for admin accounts.</li></ul><p>If you are unsure which accounts have access, start with an inventory. Our guide on <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">inventorying what your business exposes to the internet</a> walks through it.</p>"
+    },
+    {
+      "h2": "2. Turn on a firewall and close unused ports",
+      "html": "<p>A firewall decides which traffic reaches your server. Most VPS images come with services you do not need.</p><ol><li><strong>List listening ports.</strong> Run ss -tulpn or netstat -tulpn. Write down every port and the process using it.</li><li><strong>Close what you do not recognize.</strong> Stop and disable unnecessary services. If you do not use a database remotely, do not expose its port.</li><li><strong>Enable the host firewall.</strong> On Ubuntu, ufw allow OpenSSH, then ufw allow 80 and ufw allow 443 if you run a website, then ufw enable. On other systems, use firewalld or iptables.</li><li><strong>Use the cloud firewall too.</strong> DigitalOcean Cloud Firewalls, AWS Security Groups and Linode Cloud Firewalls sit outside the server. Configure both layers. Allow only the ports you need.</li><li><strong>Do not expose databases or admin panels to the internet.</strong> Bind them to localhost or a private network. If you need remote access, use a VPN or SSH tunnel.</li></ol><p>Remote desktop and database ports are common ransomware entry points. See <a href=\"/en/blog/rdp-exposed-to-internet-ransomware-front-door/\">why RDP exposed to the internet is a ransomware front door</a> for the pattern.</p>"
+    },
+    {
+      "h2": "3. Patch the operating system and applications",
+      "html": "<p>Unpatched software is one of the most common ways attackers get in. Set a routine and stick to it.</p><ul><li><strong>Update now.</strong> On Debian or Ubuntu: sudo apt update && sudo apt upgrade -y. On RHEL-based systems: sudo dnf upgrade --security. Reboot if the kernel or core libraries changed.</li><li><strong>Enable automatic security updates.</strong> Install unattended-upgrades on Ubuntu or use your provider's patch management. Automatic updates for security patches are worth the small risk of an unexpected restart.</li><li><strong>Patch what you installed.</strong> If you run WordPress, a control panel, Docker images or a custom app, update those too. A patched OS with an outdated plugin is still vulnerable.</li><li><strong>Remove software you do not use.</strong> Every extra package is another thing to patch. Uninstall old control panels, test apps and unused language runtimes.</li><li><strong>Track critical vulnerabilities.</strong> Subscribe to your vendor's security advisories. When a critical CVE affects something you run, treat it as urgent. Our explainer on <a href=\"/en/blog/what-a-critical-vulnerability-cve-is-and-why-24-hour-alerts-matter/\">critical vulnerabilities and 24-hour alerts</a> covers why speed matters.</li></ul>"
+    },
+    {
+      "h2": "4. Protect accounts and secrets",
+      "html": "<p>Most VPS breaches do not start with a clever exploit. They start with a leaked password, an exposed API key or an over-privileged account.</p><ul><li><strong>Use a password manager.</strong> Every admin account gets a unique, long password. Our guide on <a href=\"/en/blog/password-managers-small-teams-moving-off-spreadsheets/\">moving small teams off spreadsheets and sticky notes</a> can help you roll one out.</li><li><strong>Turn on multi-factor authentication.</strong> Enable it on your cloud provider account, your domain registrar, your DNS provider and any control panel. Start with email and cloud admin accounts. See <a href=\"/en/blog/multi-factor-authentication-where-to-turn-it-on-first/\">where to turn on MFA first</a>.</li><li><strong>Do not store secrets in code or plain files.</strong> Use environment variables, a secrets manager or your provider's secret store. Remove API keys from repositories and rotate any key that was ever committed.</li><li><strong>Use separate accounts.</strong> Do not share the root or admin login. Give each person their own account with only the permissions they need. Remove access when someone leaves.</li><li><strong>Check for leaked credentials.</strong> Search your business email domains in a breach-check service and reset any exposed passwords. Our post on <a href=\"/en/blog/how-to-check-if-your-company-passwords-were-leaked/\">checking if your company's passwords were leaked</a> shows how.</li></ul>"
+    },
+    {
+      "h2": "5. Back up and test restores",
+      "html": "<p>A backup you have never restored is a hope, not a plan. Set up backups on day one.</p><ol><li><strong>Use provider snapshots plus your own backup.</strong> DigitalOcean, AWS and Linode all offer snapshots or volume backups. Enable them, but do not rely on them alone. If an attacker gets into your cloud account, they can delete snapshots too.</li><li><strong>Copy backups somewhere separate.</strong> Store a second copy in a different account, region or provider. Restrict who can delete it.</li><li><strong>Follow the 3-2-1 rule.</strong> Three copies, two different media or services, one offsite. Our guide on <a href=\"/en/blog/3-2-1-backups-small-business/\">3-2-1 backups for small businesses</a> explains how to set it up and prove it works.</li><li><strong>Test a restore.</strong> Restore a file and, if possible, a full server to a temporary instance. Confirm the site or app comes back. Do this on a schedule, not once.</li><li><strong>Encrypt backups that contain customer data.</strong> Store the encryption key separately from the backup.</li></ol>"
+    },
+    {
+      "h2": "6. Watch logs and set alerts",
+      "html": "<p>You cannot respond to what you cannot see. Basic logging and alerts catch problems early.</p><ul><li><strong>Know where logs are.</strong> Check /var/log/auth.log or /var/log/secure for login attempts, and your web server logs for errors and unusual requests.</li><li><strong>Send logs off the server.</strong> Use your provider's log service or a small log collector. If an attacker compromises the server, local logs may be deleted.</li><li><strong>Alert on the basics.</strong> Failed SSH logins, new admin users, firewall changes, disk usage spikes and service crashes. Your cloud provider's monitoring can send these to email or chat.</li><li><strong>Watch for exposed services.</strong> Set a reminder to re-run your port scan after changes. New services appear when someone installs a panel or opens a test port.</li><li><strong>Review weekly.</strong> A short weekly check of alerts and logs is enough for many small businesses. If you cannot do it consistently, that is a sign you need outside monitoring.</li></ul><p>For a broader view of what to watch, see <a href=\"/en/services/server-security/\">our server security service</a>.</p>"
+    },
+    {
+      "h2": "7. Keep it secure over time",
+      "html": "<p>Security is not a one-time setup. Servers change: new apps, new users, new ports. The first steps above get you to a reasonable baseline. Staying there requires routine.</p><p>Put a monthly task on the calendar: check updates, review users and firewall rules, confirm backups restored, and look at alerts. If you run customer-facing services, consider continuous monitoring so a new exposed port or a critical vulnerability does not sit unnoticed until someone finds it. That is the gap between a one-time setup and ongoing protection.</p><p>If you want a second set of eyes on your VPS, our <a href=\"/en/services/cybersecurity-monitoring/\">continuous cybersecurity monitoring</a> is built for small teams that do not have a security staff. You can also compare <a href=\"/en/monitoring-vs-pentest/\">monitoring vs. a pentest</a> to see which fits your stage.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a firewall if my cloud provider has security groups?",
+      "a": "Yes. Use both. The cloud firewall filters traffic before it reaches the server, and the host firewall adds a second layer if a rule is misconfigured. Keep both lists short and review them after any change."
+    },
+    {
+      "q": "Is it safe to enable automatic updates on a production VPS?",
+      "a": "For security patches, usually yes. Automatic updates reduce the time a known vulnerability stays open. Test major version upgrades separately, and make sure you have backups and a way to roll back if an update causes a problem."
+    },
+    {
+      "q": "How often should I check my VPS for exposed ports?",
+      "a": "Check after every change and at least monthly. New services get installed and test ports get opened. A quick port scan and a review of your firewall rules catches most surprises."
+    },
+    {
+      "q": "My provider offers backups. Is that enough?",
+      "a": "Not by itself. Provider snapshots are useful, but if someone gets into your cloud account they may be able to delete them. Keep a second copy in a separate account or location and test a restore."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    },
+    {
+      "title": "NIST: Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "OWASP: Top Ten",
+      "url": "https://owasp.org/www-project-top-ten/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
