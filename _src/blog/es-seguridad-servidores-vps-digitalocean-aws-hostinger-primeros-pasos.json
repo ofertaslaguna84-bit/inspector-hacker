@@ -1,0 +1,90 @@
+{
+  "lang": "es",
+  "slug": "seguridad-servidores-vps-digitalocean-aws-hostinger-primeros-pasos",
+  "pair": null,
+  "topic": "Seguridad de servidores VPS en DigitalOcean, AWS o Hostinger: primeros pasos",
+  "title": "Seguridad de servidores VPS: primeros pasos",
+  "h1": "Seguridad de servidores VPS en DigitalOcean, AWS o Hostinger: primeros pasos",
+  "description": "Guía práctica para dueños y gerentes de pymes: cómo asegurar un VPS en DigitalOcean, AWS o Hostinger desde el primer día, sin ser experto en sistemas.",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 6,
+  "intro": "<p>Si rentaste un VPS en DigitalOcean, AWS o Hostinger para tu sitio, tu tienda en línea o un sistema interno, ese servidor ya está en internet y alguien lo va a escanear hoy mismo. No es paranoia: es el comportamiento normal de internet. La buena noticia es que los primeros pasos de seguridad son concretos, se hacen una sola vez y reducen muchísimo el riesgo.</p><p>Esta guía es para ti, dueño o gerente de pyme, aunque no seas técnico. Te explico qué revisar, qué pedirle a quien administra el servidor y qué no dejar pasar. Si quieres ver el panorama completo de lo que tienes expuesto, empieza por <a href=\"/blog/como-saber-si-tu-servidor-esta-expuesto/\">cómo saber si tu servidor o VPS está expuesto a internet</a>.</p>",
+  "sections": [
+    {
+      "h2": "1. Antes de tocar nada: inventario y accesos",
+      "html": "<p>El error más común es empezar a configurar sin saber qué hay. Antes de cambiar ajustes, haz una lista corta:</p><ul><li><strong>Qué corre en el VPS:</strong> sitio web, tienda, panel, base de datos, correo, aplicaciones internas.</li><li><strong>Quién entra y cómo:</strong> nombres de personas con acceso, si entran por contraseña o por llave SSH, y si usan el panel del proveedor.</li><li><strong>Qué dominios apuntan ahí:</strong> revisa tu DNS para no dejar subdominios olvidados.</li><li><strong>Quién administra:</strong> ¿tú, un empleado, un proveedor externo? Si es un proveedor, aplica lo que explico en <a href=\"/blog/proveedor-de-sistemas-no-es-tu-ciberseguridad/\">por qué tu proveedor de sistemas no es tu área de ciberseguridad</a>.</li></ul><p>Guarda esa lista en un lugar compartido y actualízala cuando cambie algo. Un inventario desactualizado es tan peligroso como no tenerlo.</p>"
+    },
+    {
+      "h2": "2. Accesos: llaves SSH, contraseñas fuertes y nada de root expuesto",
+      "html": "<p>Este es el punto que más ataques evita. En DigitalOcean, AWS y Hostinger puedes entrar por SSH o por su panel web. Haz esto:</p><ol><li><strong>Desactiva el acceso por contraseña en SSH</strong> y usa llaves SSH. En AWS, además, no dejes el puerto 22 abierto a todo internet: restringe el Security Group a las IP de tu oficina o de tu proveedor.</li><li><strong>No uses el usuario root para el día a día.</strong> Crea un usuario con permisos de administrador y entra con él; usa root solo cuando sea necesario.</li><li><strong>Activa la autenticación en dos pasos (2FA)</strong> en la cuenta del proveedor (DigitalOcean, AWS, Hostinger). Si alguien entra a tu panel, tiene el servidor.</li><li><strong>Cambia contraseñas que vengan por defecto</strong> en paneles como cPanel, Plesk o WordPress.</li><li><strong>Revisa quién tiene llaves SSH.</strong> Cuando alguien sale de la empresa o termina un proyecto, elimina su llave.</li></ol><p>Si tu equipo todavía guarda contraseñas en Excel o post-its, este es el momento de pasarse a un gestor: <a href=\"/blog/contrasenas-excel-post-its-gestor-contrasenas-pyme/\">cómo pasar a un gestor de contraseñas en la empresa</a>.</p>"
+    },
+    {
+      "h2": "3. Cortafuegos y puertos: cierra lo que no usas",
+      "html": "<p>Un VPS recién creado suele tener puertos abiertos que no necesitas. Cada puerto abierto es una puerta. Revisa esto con quien administre el servidor:</p><ul><li><strong>Deja abiertos solo los puertos necesarios:</strong> normalmente 80 y 443 para web, y 22 para administración restringido por IP.</li><li><strong>Cierra paneles y bases de datos al público.</strong> cPanel, Plesk, phpMyAdmin, MySQL o PostgreSQL no deben ser accesibles desde cualquier lugar de internet.</li><li><strong>Nunca dejes RDP (escritorio remoto) abierto.</strong> Es la puerta favorita del ransomware; lo explico en <a href=\"/blog/rdp-abierto-a-internet-puerta-ransomware-pymes/\">RDP abierto a internet</a>.</li><li><strong>Usa el cortafuegos del proveedor</strong> (Security Groups en AWS, Cloud Firewalls en DigitalOcean) además del cortafuegos del sistema.</li></ul><p>Si no sabes qué puertos tienes abiertos, pídele a tu proveedor un escaneo autorizado o revísalo con herramientas de línea de comandos. No publiques los resultados.</p>"
+    },
+    {
+      "h2": "4. Actualizaciones y parches: el trabajo que nunca termina",
+      "html": "<p>La mayoría de los incidentes en servidores ocurren por software sin actualizar. No es un tema de presupuesto, es de disciplina:</p><ol><li><strong>Activa actualizaciones automáticas de seguridad</strong> del sistema operativo (Ubuntu, Debian, Amazon Linux, etc.).</li><li><strong>Actualiza el panel y las aplicaciones</strong> (WordPress, plugins, temas, PHP) al menos una vez por semana.</li><li><strong>Revisa avisos de vulnerabilidades críticas.</strong> Si tu proveedor o el fabricante publica un parche urgente, aplícalo en menos de 24 horas. Te explico qué es una CVE en <a href=\"/blog/que-es-vulnerabilidad-critica-cve-avisar-24-horas/\">qué es una vulnerabilidad crítica</a>.</li><li><strong>No instales software que no uses.</strong> Cada aplicación extra es una superficie de ataque más.</li></ol><p>Si tu sitio es una tienda en línea, complementa esto con el <a href=\"/blog/checklist-seguridad-tienda-en-linea-shopify-woocommerce/\">checklist de seguridad para tu tienda en línea</a>.</p>"
+    },
+    {
+      "h2": "5. Respaldos: la red de seguridad que sí funciona",
+      "html": "<p>Un respaldo mal hecho no sirve. Define tres cosas: qué respaldas, cada cuánto y dónde lo guardas.</p><ul><li><strong>Respalda datos y configuración</strong>, no solo archivos: base de datos, correos, configuraciones del panel.</li><li><strong>Guarda copias fuera del VPS.</strong> Si el respaldo vive en el mismo servidor, un ataque o un fallo lo borra todo. Usa almacenamiento externo o snapshots del proveedor.</li><li><strong>Prueba la restauración</strong> al menos una vez al trimestre. Un respaldo que nunca restauraste es una suposición.</li><li><strong>Limita quién puede borrar respaldos.</strong> Si un atacante entra con permisos de administrador, puede eliminarlos.</li></ul><p>Ten un plan escrito de qué hacer si el servidor se cae o es atacado. Puedes usar esta <a href=\"/blog/plan-respuesta-incidentes-pyme-una-pagina/\">plantilla de plan de respuesta a incidentes de una página</a>.</p>"
+    },
+    {
+      "h2": "6. Monitoreo básico: entérate antes que tu cliente",
+      "html": "<p>No necesitas un centro de operaciones. Necesitas saber cuándo algo cambia:</p><ul><li><strong>Alertas de inicio de sesión</strong> en el panel del proveedor y en SSH.</li><li><strong>Monitoreo de disponibilidad</strong> del sitio y del servidor (si se cae, quieres enterarte tú, no tu cliente).</li><li><strong>Revisión de logs</strong> de accesos y errores al menos una vez por semana.</li><li><strong>Alertas de uso raro</strong>: picos de CPU, tráfico inusual, envíos masivos de correo.</li></ul><p>Si tu equipo no tiene a alguien revisando esto, es justo el hueco que cubre la vigilancia continua. No se trata de comprar más herramientas, sino de que alguien mire lo que ya tienes.</p>"
+    },
+    {
+      "h2": "7. Qué pedirle a tu proveedor o a tu equipo técnico",
+      "html": "<p>Si el servidor lo administra un tercero, no necesitas entender cada comando, pero sí pedir evidencia. Pide por escrito:</p><ol><li>Confirmación de que SSH usa llaves y que el acceso por contraseña está desactivado.</li><li>Lista de puertos abiertos y justificación de cada uno.</li><li>Política de actualizaciones y quién las aplica.</li><li>Dónde se guardan los respaldos y cuándo se probó la última restauración.</li><li>Quién tiene acceso administrativo y cómo se revoca cuando alguien sale.</li><li>Qué pasa si hay un incidente: a quién llamas y en cuánto tiempo responde.</li></ol><p>Si estás respondiendo un cuestionario de un cliente corporativo, esto te va a servir: <a href=\"/blog/como-responder-cuestionario-seguridad-cliente-corporativo/\">cómo responder un cuestionario de seguridad de un cliente corporativo</a>.</p>"
+    },
+    {
+      "h2": "8. Cómo encaja la vigilancia continua",
+      "html": "<p>Los pasos anteriores te dan una base sólida, pero un servidor no es estático: cambian las versiones, se abren puertos, entran y salen personas, aparecen vulnerabilidades nuevas. La vigilancia continua con IA revisa exposición, accesos, cambios y alertas de forma permanente, para que no dependas de acordarte de revisar cada semana.</p><p>No sustituye a tu proveedor de sistemas ni a un pentest: lo complementa. Si quieres entender la diferencia, revisa <a href=\"/vigilancia-vs-pentest/\">vigilancia vs. pentest</a> y, si quieres ver cómo lo aplicamos en servidores, entra a <a href=\"/servicios/seguridad-de-servidores/\">seguridad de servidores</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito contratar a alguien para administrar mi VPS?",
+      "a": "Depende de tu equipo. Si nadie en la empresa puede revisar accesos, parches y respaldos cada semana, sí conviene tener un responsable claro, sea interno o un proveedor. Lo importante es que quede por escrito quién hace qué y cómo se comprueba."
+    },
+    {
+      "q": "¿DigitalOcean, AWS y Hostinger son igual de seguros?",
+      "a": "Los tres ofrecen herramientas de seguridad, pero la configuración por defecto y la responsabilidad compartida cambian. En todos los casos, el proveedor protege la infraestructura y tú (o tu equipo) proteges lo que corre dentro: accesos, puertos, actualizaciones y respaldos."
+    },
+    {
+      "q": "¿Un antivirus o un plugin de seguridad basta?",
+      "a": "No. Un plugin o antivirus ayuda, pero no reemplaza llaves SSH, cortafuegos, actualizaciones y respaldos probados. La seguridad de un servidor es una suma de capas, no una sola herramienta."
+    },
+    {
+      "q": "¿Cada cuánto debo revisar mi servidor?",
+      "a": "Las actualizaciones críticas, en menos de 24 horas. Los accesos, puertos y respaldos, al menos una vez por semana. Y si no tienes a alguien revisando de forma constante, la vigilancia continua cubre ese hueco."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    },
+    {
+      "title": "NIST: Small Business Cybersecurity Corner",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber"
+    },
+    {
+      "title": "OWASP: Top 10",
+      "url": "https://owasp.org/www-project-top-ten/"
+    },
+    {
+      "title": "DigitalOcean: How to Set Up SSH Keys",
+      "url": "https://docs.digitalocean.com/products/droplets/how-to/add-ssh-keys/"
+    },
+    {
+      "title": "AWS: Security Groups",
+      "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html"
+    }
+  ],
+  "related": [],
+  "generated": true
+}

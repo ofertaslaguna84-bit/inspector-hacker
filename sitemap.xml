@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://inspectorhacker.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
@@ -270,6 +270,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/seguridad-punto-de-venta-terminal-bancaria-comercios/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/blog/seguridad-punto-de-venta-terminal-bancaria-comercios/"/>
+  </url>
+  <url>
+    <loc>https://inspectorhacker.com/blog/seguridad-servidores-vps-digitalocean-aws-hostinger-primeros-pasos/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/seguridad-servidores-vps-digitalocean-aws-hostinger-primeros-pasos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inspectorhacker.com/blog/seguridad-servidores-vps-digitalocean-aws-hostinger-primeros-pasos/"/>
   </url>
   <url>
     <loc>https://inspectorhacker.com/blog/seguridad-wordpress-pymes-revision-mensual/</loc>
@@ -1564,7 +1572,7 @@
   </url>
   <url>
     <loc>https://inspectorhacker.com/en/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://inspectorhacker.com/blog/"/>
