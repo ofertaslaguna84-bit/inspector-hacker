@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "slug": "cuidar-whatsapp-business-dispositivos-codigos-estafas",
+  "pair": null,
+  "topic": "Cómo cuidar el WhatsApp Business del negocio: dispositivos vinculados, códigos y estafas comunes",
+  "title": "WhatsApp Business: dispositivos, códigos y estafas",
+  "h1": "Cómo cuidar el WhatsApp Business del negocio: dispositivos vinculados, códigos y estafas comunes",
+  "description": "Aprende a revisar dispositivos vinculados, proteger códigos de verificación y evitar estafas en el WhatsApp Business de tu pyme. Pasos concretos y FAQs.",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "category": "Ciberseguridad para pymes",
+  "readingMinutes": 6,
+  "intro": "<p>El WhatsApp Business de tu negocio es una línea de atención, ventas y hasta cobranza. Si alguien la toma, no solo lee tus conversaciones: puede estafar a tus clientes con tu nombre. La buena noticia es que la mayoría de los ataques se previenen con revisiones sencillas y hábitos claros. Aquí tienes una guía directa para dueños y gerentes de pymes, sin tecnicismos innecesarios.</p>",
+  "sections": [
+    {
+      "h2": "1. Revisa hoy los dispositivos vinculados",
+      "html": "<p>WhatsApp permite usar la misma cuenta en varios dispositivos (computadora, tableta, WhatsApp Web). Cada dispositivo vinculado es una puerta abierta. Si no reconoces uno, ciérralo de inmediato.</p><ul><li><strong>En el teléfono principal:</strong> abre WhatsApp Business &gt; Ajustes &gt; Dispositivos vinculados. Revisa la lista completa.</li><li><strong>Cierra sesión</strong> en cualquier dispositivo que no sea tuyo o que ya no uses. Toca el dispositivo y elige “Cerrar sesión”.</li><li><strong>Activa la verificación en dos pasos</strong> en Ajustes &gt; Cuenta &gt; Verificación en dos pasos. Usa un PIN que no sea fácil de adivinar y no lo compartas por chat.</li><li><strong>Revisa quién tiene acceso físico</strong> a tu teléfono y a la computadora donde abres WhatsApp Web. Un empleado que se va debe perder acceso ese mismo día.</li></ul><p>Haz esta revisión cada semana o al menos una vez al mes. Es un hábito de dos minutos que evita dolores de cabeza.</p>"
+    },
+    {
+      "h2": "2. Protege el código de verificación como si fuera dinero",
+      "html": "<p>El código de 6 dígitos que llega por SMS o llamada es la llave de tu cuenta. Nadie de soporte, de WhatsApp, de tu banco ni de una paquetería debe pedírtelo. Si alguien lo pide, es una estafa.</p><ul><li><strong>Nunca compartas el código</strong> por teléfono, chat, correo o redes sociales. Ni con “soporte técnico”.</li><li><strong>Si recibes un código sin haberlo pedido</strong>, no lo ingreses en ningún lado y avisa a tu equipo. Alguien está intentando entrar a tu cuenta.</li><li><strong>Activa el bloqueo de la app</strong> con huella o rostro en Ajustes &gt; Privacidad &gt; Bloqueo de aplicación. Así, aunque alguien tome tu teléfono, no entra fácil.</li><li><strong>No dejes el teléfono principal sin supervisión</strong> en mostrador, caja o recepción. Mejor usa un dispositivo dedicado al negocio y con contraseña.</li></ul><p>Si tu número está en riesgo, revisa también si tus contraseñas de empresa se filtraron; te lo explicamos en <a href=\"/blog/como-saber-si-contrasenas-empresa-se-filtraron/\">cómo saber si las contraseñas de tu empresa se filtraron</a>.</p>"
+    },
+    {
+      "h2": "3. Estafas comunes en WhatsApp Business y cómo detectarlas",
+      "html": "<p>Los estafadores usan el nombre de tu negocio para pedir pagos, datos o códigos. Estas son las más frecuentes:</p><ul><li><strong>Falso soporte técnico:</strong> te llaman o escriben diciendo que tu cuenta será suspendida si no compartes un código. WhatsApp no pide códigos por chat ni por llamada.</li><li><strong>Suplantación de proveedores:</strong> alguien con foto y nombre parecidos a tu proveedor te pide cambiar la cuenta bancaria. Verifica por teléfono con un número que ya tengas registrado, no con el que aparece en el mensaje.</li><li><strong>Pagos por adelantado:</strong> “clientes” que piden datos bancarios o transferencias urgentes con comprobantes falsos. Confirma siempre en tu banco y no envíes productos sin verificar el pago.</li><li><strong>Enlaces y archivos sospechosos:</strong> mensajes con links para “ver un pedido” o “confirmar una entrega” que piden iniciar sesión. No abras enlaces de remitentes desconocidos.</li><li><strong>Clonación de cuenta:</strong> si tus contactos reciben mensajes raros desde tu número, revisa dispositivos vinculados y cambia tu PIN de verificación.</li></ul><p>Para fraudes de factura con otra CLABE, revisa <a href=\"/blog/fraude-factura-otra-clabe-como-protegerte/\">fraude de la factura con otra CLABE</a>. Y si te hackearon redes sociales, aplica lo de <a href=\"/blog/que-hacer-si-te-hackearon-facebook-instagram-negocio/\">qué hacer si te hackearon Facebook o Instagram del negocio</a>.</p>"
+    },
+    {
+      "h2": "4. Configura la privacidad y el perfil de tu negocio",
+      "html": "<p>Un perfil claro y una privacidad bien ajustada reducen el riesgo de que te suplanten o te roben información.</p><ul><li><strong>Usa el perfil de empresa</strong> con nombre, dirección, horario y sitio web verificables. No pongas datos personales de empleados.</li><li><strong>Ajusta la privacidad</strong> en Ajustes &gt; Privacidad: quién ve tu foto, tu última conexión y si puedes ser agregado a grupos. Para el número del negocio, limita lo más posible.</li><li><strong>Activa notificaciones de inicio de sesión</strong> si tu versión lo permite y revisa accesos extraños.</li><li><strong>Separa el WhatsApp personal del del negocio.</strong> No uses el mismo número para tu vida personal y para atender clientes.</li><li><strong>Capacita a tu equipo</strong> que atiende WhatsApp: que sepan que nunca se comparten códigos y que cualquier cambio de cuenta bancaria se confirma por llamada.</li></ul><p>Si tu operación ya vende en línea, complementa con el <a href=\"/blog/checklist-seguridad-tienda-en-linea-shopify-woocommerce/\">checklist de seguridad para tu tienda en línea</a>.</p>"
+    },
+    {
+      "h2": "5. Qué hacer si te hackean el WhatsApp Business",
+      "html": "<p>Actúa rápido y en este orden:</p><ol><li><strong>Intenta recuperar la cuenta</strong> desde el teléfono principal. Si no puedes, contacta al soporte oficial de WhatsApp desde la app o su sitio de ayuda.</li><li><strong>Avisa a tus clientes</strong> por otro canal (correo, redes, llamadas) que tu número pudo ser usado para estafas y que no compartan códigos ni hagan pagos sin confirmar.</li><li><strong>Cierra sesiones</strong> de dispositivos vinculados en cuanto recuperes el acceso y cambia el PIN de verificación en dos pasos.</li><li><strong>Revisa conversaciones y pagos</strong> recientes para detectar solicitudes falsas. Guarda evidencia (capturas, números, mensajes).</li><li><strong>Denuncia</strong> ante la autoridad correspondiente si hubo fraude. En México puedes usar el portal de la Guardia Nacional o la Fiscalía de tu estado; en EE. UU., el IC3 del FBI.</li></ol><p>Si el incidente tocó correo, servidores o datos de clientes, sigue el <a href=\"/blog/plan-respuesta-incidentes-pyme-una-pagina/\">plan de respuesta a incidentes de una página</a>.</p>"
+    },
+    {
+      "h2": "6. Hábitos semanales para no bajar la guardia",
+      "html": "<p>La seguridad no es un evento, es una rutina. Deja estas tareas asignadas a una persona y anótalas en tu calendario:</p><ul><li><strong>Lunes:</strong> revisar dispositivos vinculados y cerrar sesiones desconocidas.</li><li><strong>Miércoles:</strong> revisar que la verificación en dos pasos siga activa y que el PIN no se haya compartido.</li><li><strong>Viernes:</strong> revisar mensajes reportados como extraños y actualizar la app.</li><li><strong>Mensual:</strong> revisar quién tiene acceso al teléfono del negocio y cambiar contraseñas si alguien salió del equipo.</li><li><strong>Trimestral:</strong> capacitar al equipo en estafas comunes y simular un intento de fraude.</li></ul><p>Si quieres ver el panorama completo de lo que tu empresa tiene expuesto, revisa <a href=\"/blog/inventario-exposicion-internet-pyme/\">cómo hacer un inventario de lo que tu empresa tiene expuesto a internet</a>.</p>"
+    },
+    {
+      "h2": "7. Vigilancia continua: el siguiente nivel sin pentest caro",
+      "html": "<p>Revisar el WhatsApp Business cada semana es básico, pero las estafas cambian de forma. La vigilancia continua con IA monitorea señales de riesgo en tus canales digitales, dominios parecidos, filtraciones de credenciales y exposiciones, para que te enteres antes de que un cliente caiga. No reemplaza tus hábitos, los refuerza. Si quieres entender la diferencia entre vigilancia y un pentest tradicional, lee <a href=\"/vigilancia-vs-pentest/\">vigilancia vs pentest</a>. Y si buscas un plan para tu pyme, revisa <a href=\"/planes/\">nuestros planes</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿WhatsApp me puede pedir el código de verificación por chat?",
+      "a": "No. WhatsApp nunca te pedirá el código de 6 dígitos por chat, llamada, correo o redes sociales. Si alguien lo hace, es una estafa. No lo compartas y repórtalo."
+    },
+    {
+      "q": "¿Cómo sé si alguien más está usando mi WhatsApp Business?",
+      "a": "Revisa Ajustes > Dispositivos vinculados. Si aparece un dispositivo que no reconoces, ciérralo de inmediato. También revisa si tus contactos recibieron mensajes que tú no enviaste."
+    },
+    {
+      "q": "¿Debo usar el mismo número para WhatsApp personal y WhatsApp Business?",
+      "a": "No es recomendable. Separa el número del negocio del personal para reducir el riesgo y facilitar el control de accesos cuando alguien entra o sale de tu equipo."
+    },
+    {
+      "q": "¿Qué hago si me hackean el WhatsApp Business?",
+      "a": "Intenta recuperar la cuenta desde el teléfono principal, contacta al soporte oficial de WhatsApp, avisa a tus clientes por otro canal, cierra sesiones de dispositivos vinculados y cambia tu PIN de verificación en dos pasos. Si hubo fraude, denuncia ante la autoridad correspondiente."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WhatsApp Help Center: Dispositivos vinculados",
+      "url": "https://faq.whatsapp.com/378279804439436"
+    },
+    {
+      "title": "WhatsApp Help Center: Verificación en dos pasos",
+      "url": "https://faq.whatsapp.com/1083713987905924"
+    },
+    {
+      "title": "IC3: Reporta fraude en internet",
+      "url": "https://www.ic3.gov/"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
