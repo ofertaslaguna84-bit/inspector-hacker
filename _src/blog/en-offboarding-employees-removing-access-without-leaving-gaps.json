@@ -1,0 +1,78 @@
+{
+  "lang": "en",
+  "slug": "offboarding-employees-removing-access-without-leaving-gaps",
+  "pair": null,
+  "topic": "Offboarding employees: removing access without leaving gaps",
+  "title": "Offboarding Employees Without Leaving Access Gaps",
+  "h1": "Offboarding employees: removing access without leaving gaps",
+  "description": "A practical offboarding checklist for small businesses: revoke access fast, catch shared and forgotten accounts, and keep evidence you can show.",
+  "date": "2027-01-01",
+  "updated": "2027-01-01",
+  "category": "Cybersecurity",
+  "readingMinutes": 6,
+  "intro": "<p>When an employee leaves, the risk is rarely the goodbye. It is the account nobody disabled, the shared password nobody changed, the mailbox that still forwards to a personal address, and the vendor portal that still lists a former employee as an administrator. Small businesses feel this more than large ones because one person usually holds several roles and the same login is reused across tools.</p><p>Good offboarding is a repeatable process, not a scramble on the last day. This guide gives you a checklist you can run for a resignation, a termination, a contractor whose project ended, or a temporary worker whose contract expired.</p>",
+  "sections": [
+    {
+      "h2": "1. Decide the timeline before the last day",
+      "html": "<p>Offboarding fails when it starts on the final afternoon. Agree in advance on three moments: the day the decision is made, the last working day, and the days after.</p><ul><li><strong>Day of decision:</strong> tell only the people who must know. If the exit is involuntary, restrict access to sensitive systems immediately and quietly.</li><li><strong>Last working day:</strong> disable sign-in and revoke sessions during or right after the exit conversation, not at 5 p.m. when everyone has gone home.</li><li><strong>Days after:</strong> finish the cleanup that requires a handover, such as reassigning files, closing vendor accounts, and rotating shared secrets.</li></ul><p>Write down who owns each step. In a small company that is often the manager, the person who administers email and cloud tools, and whoever handles payroll. If your IT is outsourced, confirm in writing that they will execute the checklist and report back the same day. Our article on <a href=\"/en/blog/it-provider-vs-security-team-small-business/\">your IT provider versus your security team</a> explains why you need a named person accountable for this.</p>"
+    },
+    {
+      "h2": "2. The access inventory: find everything before you remove anything",
+      "html": "<p>You cannot revoke what you cannot list. Before the exit, pull a list of every system the person can reach. Start with what you already pay for and work outward.</p><ol><li><strong>Email and productivity:</strong> Microsoft 365 or Google Workspace account, shared mailboxes, distribution lists, calendar and drive sharing.</li><li><strong>Identity and passwords:</strong> the password manager, single sign-on, and any admin console where they are an owner or billing contact.</li><li><strong>Business applications:</strong> accounting, CRM, payroll, ticketing, project management, HR, inventory, point of sale.</li><li><strong>Infrastructure:</strong> domain registrar, DNS, hosting, cloud consoles, servers, databases, backups, and any remote access tool.</li><li><strong>Devices and physical access:</strong> laptop, phone, tablet, badges, keys, alarm codes, and the office Wi-Fi password.</li><li><strong>Third parties:</strong> bank portals, payment processors, supplier and customer portals, and any tool where they were invited as a guest.</li></ol><p>Two sources catch what memory misses: the password manager's shared folders and the single sign-on admin report of connected applications. If you do not have either, ask the departing person to walk through their bookmarks and browser-saved passwords with you present. Our guide on <a href=\"/en/blog/how-to-inventory-everything-your-business-exposes-to-the-internet/\">inventorying what your business exposes to the internet</a> helps you spot systems you forgot you had.</p>"
+    },
+    {
+      "h2": "3. The day-of checklist: disable, revoke, rotate",
+      "html": "<p>Order matters. Disable first, then revoke, then rotate. Disabling without revoking sessions leaves a phone or browser still logged in.</p><ul><li><strong>Disable the account</strong> in email, single sign-on, and every application. Block sign-in rather than deleting, so you keep the mailbox and audit trail.</li><li><strong>Revoke active sessions and tokens.</strong> In Microsoft 365 and Google Workspace, sign the user out of all devices. Reset the password and invalidate app passwords and connected-app tokens.</li><li><strong>Turn off forwarding and auto-replies</strong> that send mail outside the company, and check for rules that move or delete messages. Mail forwarding rules are a common way former staff keep receiving invoices and customer threads.</li><li><strong>Remove them from shared mailboxes and groups</strong> and reassign ownership of files, folders, and calendars they created.</li><li><strong>Change every shared password they knew.</strong> That includes the Wi-Fi, the alarm code, the generic accounts, and any vendor login passed around on a spreadsheet. Our piece on <a href=\"/en/blog/password-managers-small-teams-moving-off-spreadsheets/\">moving off spreadsheets to a password manager</a> makes this far easier next time.</li><li><strong>Collect devices</strong> and wipe them, or at minimum remove company data and confirm the device is no longer enrolled in your management tools.</li><li><strong>Recover physical items</strong> and deactivate badges and keys.</li></ul><p>If the person had administrator rights anywhere, treat that as urgent. Check for accounts they created, API keys they generated, and payment or billing details they changed.</p>"
+    },
+    {
+      "h2": "4. The gaps most small businesses miss",
+      "html": "<p>The obvious accounts get closed. These are the ones that linger.</p><ul><li><strong>Personal-address recovery.</strong> If a work account can be recovered through a personal phone number or email, the former employee may still be able to reset it. Remove their recovery methods.</li><li><strong>Vendor portals.</strong> Suppliers, banks, and payment processors often keep their own user lists. You must ask them to remove the person, and you must confirm it happened.</li><li><strong>Shared logins.</strong> A generic <em>admin</em> or <em>info@</em> account used by several people cannot be disabled, so it must be rotated and restricted.</li><li><strong>Mobile devices and SIMs.</strong> A company phone number that stays active can receive password resets for accounts you thought were closed.</li><li><strong>Mailbox delegation.</strong> Check who was granted access to the departing person's mailbox, and who they had access to.</li><li><strong>Contractors and seasonal staff.</strong> Their access often has no end date. Set expiry dates when you create accounts.</li></ul><p>Phishing and invoice fraud often start with a mailbox that should have been closed. If a former employee's account stays live, attackers can use it to send convincing messages to your customers. See <a href=\"/en/blog/business-email-compromise-invoice-wire-fraud/\">how business email compromise and invoice fraud work</a>.</p>"
+    },
+    {
+      "h2": "5. Handover without handing over the keys",
+      "html": "<p>You need the work to continue, but you do not need to keep the person's access alive to do it. Separate the two.</p><ol><li><strong>Export what matters</strong> before disabling: files, contact lists, open tickets, and any documentation only they held.</li><li><strong>Transfer ownership</strong> of documents, folders, and calendars to a manager or a shared account.</li><li><strong>Set a mailbox plan.</strong> Either forward incoming mail to a named colleague for a defined period, or keep the mailbox available to one manager for review. Do not leave it open to everyone.</li><li><strong>Document what they knew.</strong> Ask for a short written handover of passwords locations, vendor contacts, and recurring tasks. Do this before the last day.</li><li><strong>Close the loop with customers and vendors</strong> who dealt with that person, so they know who to contact now.</li></ol><p>If the exit is hostile, skip the handover interview and rely on exports and manager review instead.</p>"
+    },
+    {
+      "h2": "6. Keep a record you can show",
+      "html": "<p>Offboarding is also a compliance question. Customers, insurers, and auditors increasingly ask how you remove access when someone leaves. Keep it simple:</p><ul><li>A dated checklist with the name of the person who completed each step.</li><li>A screenshot or export showing the account is disabled and sessions were revoked.</li><li>A note of when shared passwords were rotated and who confirmed it.</li><li>A list of vendor confirmations for third-party account removals.</li></ul><p>Store this with your other security records. If you handle health data, card payments, or work for larger customers, this evidence matters. Our plain-English guides on the <a href=\"/en/blog/ftc-safeguards-rule-small-business/\">FTC Safeguards Rule</a> and <a href=\"/en/blog/hipaa-security-basics-small-medical-dental-practices/\">HIPAA security basics</a> explain what those frameworks expect from access control.</p>"
+    },
+    {
+      "h2": "7. Where continuous monitoring fits",
+      "html": "<p>Offboarding is a point-in-time event, but access gaps are not. Accounts get recreated by mistake, old mailboxes get re-enabled, a vendor portal adds someone back, and a former employee's credentials appear in a breach long after they left. Those are the gaps you cannot see from a checklist.</p><p>Continuous monitoring watches the outside of your business: exposed services, leaked credentials tied to your domains, suspicious sign-in patterns, and changes to your email authentication. It does not replace your offboarding process, but it tells you when something you closed has quietly reopened. If you want to understand how ongoing monitoring differs from a one-time test, read <a href=\"/en/monitoring-vs-pentest/\">monitoring versus a pentest</a>, and see our <a href=\"/en/services/cybersecurity-monitoring/\">cybersecurity monitoring service</a> for what we watch and how we report it.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How fast should we cut off access when an employee leaves?",
+      "a": "For an involuntary exit, disable sign-in and revoke sessions before or during the exit conversation. For a voluntary resignation, disable access at the end of the last working day, and revoke sessions at the same time. Do not wait until the next morning."
+    },
+    {
+      "q": "Should we delete the account or just disable it?",
+      "a": "Disable it first. Disabling preserves the mailbox, files, and audit history you may need for handover or an investigation. Delete only after the retention period you have decided on, and only after you have exported what you need."
+    },
+    {
+      "q": "What if the employee used their personal phone for work email?",
+      "a": "Remove the work account from the device, revoke sessions, and confirm the mail app no longer receives company mail. If you allowed personal devices, make sure your policy says you can require removal of company data at any time."
+    },
+    {
+      "q": "We are a small team and the person who left was our only IT person. What now?",
+      "a": "Assume every shared password and admin credential they knew is compromised. Rotate them, review administrator accounts and billing contacts, check for forwarding rules and new accounts, and consider outside help to verify nothing was left behind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Cybersecurity Best Practices",
+      "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+    },
+    {
+      "title": "NIST Cybersecurity Framework",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "title": "FTC: Cybersecurity for Small Business",
+      "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    }
+  ],
+  "related": [],
+  "generated": true
+}
